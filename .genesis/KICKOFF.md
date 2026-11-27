@@ -6,7 +6,7 @@
 - phase/status: planning/active
 - active task: none
 - blocker: none
-- next action: Create requirement-linked implementation tasks with executable gates, then run genesis plan check.
+- next action: Finish defining requirement-linked tasks, then run genesis plan check.
 - phase instruction: Create requirement-linked implementation tasks with executable gates. Do not write product implementation code.
 
 ## Resume
@@ -15,7 +15,7 @@ Load Genesis and official Ponytail full, then run `genesis brief .` for the curr
 Fetch full records with `genesis context . --id ID` only when needed. Do not load project.json or historical proof wholesale.
 Ask the index before reading code: `genesis query . search|scope|callers|callees|impact|path` (`--json` for parsing). Run `genesis query . impact PATH` before editing shared code. Answers are advisory static analysis; `ambiguous` means candidates were not ruled out, so confirm in source.
 Run `genesis serve .` for a live map of the repository when structure is unclear; it reindexes on save and is read-only. Run `genesis index .` if the index is stale and nothing is watching.
-Context fingerprint: 9545e74da49749289a1583ca70bda9aa3a418b07f6fa4210299e240e246a91f7. Use --since only after receiving that full packet; kickoff is not the packet.
+Context fingerprint: 93b88879c19e31ab87ac7fd11baeb080f5b2cd4f1e9a2ddd1ef401661e21f502. Use --since only after receiving that full packet; kickoff is not the packet.
 - KNOWLEDGE-971b6634: QuickShelf trust conditions
 - ASSUMPTION-bc5992d0: Unless the human requests another stack, use one Python application, SQLite, a lightweight server-re…
 - DECISION-81a67afb: Batch crawler model

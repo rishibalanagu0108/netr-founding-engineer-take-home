@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-11-27T18:09:32.997Z",
-    "updated_at": "2026-11-27T18:39:57.068Z"
+    "updated_at": "2026-11-27T18:42:01.819Z"
   },
   "policy": {
     "ponytail": "full",
@@ -27,7 +27,7 @@
     "status": "active",
     "active_task": null,
     "blocker": null,
-    "next_action": "Create requirement-linked implementation tasks with executable gates, then run genesis plan check."
+    "next_action": "Finish defining requirement-linked tasks, then run genesis plan check."
   },
   "commands": {},
   "workflow": {
@@ -76,7 +76,10 @@
         "NFR-9"
       ]
     },
-    "plan_check": null,
+    "plan_check": {
+      "at": "2026-11-27T18:41:56.642Z",
+      "source_hash": "ab525e968b8934cc78f84ead61926441ac4beb5fa7756f2e24002e2450ea06a4"
+    },
     "plan_approval": null
   },
   "artifacts": [
@@ -211,6 +214,381 @@
       "limitations": [],
       "created_at": "2026-11-27T18:09:32.999Z",
       "updated_at": "2026-11-27T18:39:57.046Z"
+    },
+    {
+      "id": "STAGE-1-ZEPTO",
+      "outcome": "Collect and validate the required real Zepto search data and produce the Part 1 CSV, raw samples, code, and report.",
+      "state": "queued",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "src/netr/zepto.py",
+        "tests/test_zepto.py",
+        "outputs/part1",
+        "docs/part1-report.md"
+      ],
+      "dependencies": [],
+      "requirements": [
+        "FR-1",
+        "FR-2",
+        "FR-3",
+        "NFR-3",
+        "NFR-6",
+        "AC-1",
+        "AC-2"
+      ],
+      "inputs": [
+        "Founding Engineer take-home — brief.docx"
+      ],
+      "environment": [],
+      "scenarios": [
+        {
+          "id": "zepto-batch",
+          "actor": "candidate",
+          "scope": "three Bengaluru localities by ten required keywords",
+          "environment": "networked local machine with a public or user-authenticated Zepto session",
+          "duration": "one finite batch run",
+          "observable": "required CSV columns, saved sanitized raw samples, and explicit failed or unavailable fields",
+          "gate": "stage1-tests"
+        }
+      ],
+      "gates": [
+        {
+          "id": "stage1-tests",
+          "kind": "command",
+          "command": "python -m unittest tests.test_zepto -v",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "independent-review",
+          "kind": "review",
+          "command": "",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "Run the task pre-flight.",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-11-27T18:41:49.914Z",
+      "updated_at": "2026-11-27T18:41:49.915Z"
+    },
+    {
+      "id": "STAGE-2-FOUNDATION",
+      "outcome": "Create the SQLite schema, QuickShelf discovery, durable job ledger, idempotent result storage, and minimal CLI.",
+      "state": "queued",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "src/netr/db.py",
+        "src/netr/cli.py",
+        "src/netr/quickshelf.py",
+        "tests/test_foundation.py"
+      ],
+      "dependencies": [
+        "STAGE-1-ZEPTO"
+      ],
+      "requirements": [
+        "FR-4",
+        "FR-5",
+        "FR-8",
+        "FR-15",
+        "NFR-1",
+        "NFR-2",
+        "NFR-5",
+        "NFR-7",
+        "AC-3",
+        "AC-4"
+      ],
+      "inputs": [
+        "QUICKSHELF_API.md",
+        "quickshelf_mock.py"
+      ],
+      "environment": [],
+      "scenarios": [
+        {
+          "id": "foundation-run",
+          "actor": "developer",
+          "scope": "all discovered stores, keywords, and fourteen supplied days",
+          "environment": "local QuickShelf server and SQLite file",
+          "duration": "initialization and one fetch cycle",
+          "observable": "durable jobs and idempotently stored result rows",
+          "gate": "foundation-tests"
+        }
+      ],
+      "gates": [
+        {
+          "id": "foundation-tests",
+          "kind": "command",
+          "command": "python -m unittest tests.test_foundation -v",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "independent-review",
+          "kind": "review",
+          "command": "",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "Run the task pre-flight.",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-11-27T18:41:50.205Z",
+      "updated_at": "2026-11-27T18:41:50.206Z"
+    },
+    {
+      "id": "STAGE-3-RELIABLE-CRAWL",
+      "outcome": "Complete paginated collection with rate limiting, bounded retries, raw evidence, and verified restart and resume behaviour.",
+      "state": "queued",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "src/netr/quickshelf.py",
+        "src/netr/db.py",
+        "tests/test_crawler_resume.py"
+      ],
+      "dependencies": [
+        "STAGE-2-FOUNDATION"
+      ],
+      "requirements": [
+        "FR-5",
+        "FR-6",
+        "FR-7",
+        "NFR-1",
+        "NFR-2",
+        "NFR-3",
+        "AC-4",
+        "AC-5"
+      ],
+      "inputs": [],
+      "environment": [],
+      "scenarios": [
+        {
+          "id": "kill-restart",
+          "actor": "Netr evaluator",
+          "scope": "partially completed QuickShelf crawl",
+          "environment": "local process terminated between requests and restarted against the same SQLite file",
+          "duration": "two crawler invocations",
+          "observable": "remaining work completes without duplicate rows and completed work is not repeated",
+          "gate": "crawler-tests"
+        }
+      ],
+      "gates": [
+        {
+          "id": "crawler-tests",
+          "kind": "command",
+          "command": "python -m unittest tests.test_crawler_resume -v",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "independent-review",
+          "kind": "review",
+          "command": "",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "Run the task pre-flight.",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-11-27T18:41:50.402Z",
+      "updated_at": "2026-11-27T18:41:50.402Z"
+    },
+    {
+      "id": "STAGE-4-TRUST-METRICS",
+      "outcome": "Classify measurement quality and calculate verified Peakfuel visibility, stock, trend, and competitor metrics.",
+      "state": "queued",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "src/netr/quality.py",
+        "src/netr/metrics.py",
+        "tests/test_quality_metrics.py"
+      ],
+      "dependencies": [
+        "STAGE-3-RELIABLE-CRAWL"
+      ],
+      "requirements": [
+        "FR-9",
+        "FR-10",
+        "NFR-4",
+        "NFR-8",
+        "AC-6",
+        "AC-7",
+        "AC-8"
+      ],
+      "inputs": [],
+      "environment": [],
+      "scenarios": [
+        {
+          "id": "trusted-rollup",
+          "actor": "brand manager",
+          "scope": "one date range, store set, and keyword set containing complete and suspicious measurements",
+          "environment": "completed local crawl database",
+          "duration": "one metrics calculation",
+          "observable": "invalid measurements are excluded, valid empty results remain distinct, and coverage accompanies the aggregate",
+          "gate": "trust-tests"
+        }
+      ],
+      "gates": [
+        {
+          "id": "trust-tests",
+          "kind": "command",
+          "command": "python -m unittest tests.test_quality_metrics -v",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "independent-review",
+          "kind": "review",
+          "command": "",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "Run the task pre-flight.",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-11-27T18:41:50.583Z",
+      "updated_at": "2026-11-27T18:41:50.583Z"
+    },
+    {
+      "id": "STAGE-5-DASHBOARD",
+      "outcome": "Deliver one focused morning page showing Peakfuel changes, causes, stock risks, competitors, and data coverage.",
+      "state": "queued",
+      "risk": "low",
+      "owner": null,
+      "scope": [
+        "src/netr/web.py",
+        "src/netr/templates",
+        "src/netr/static",
+        "tests/test_dashboard.py"
+      ],
+      "dependencies": [
+        "STAGE-4-TRUST-METRICS"
+      ],
+      "requirements": [
+        "FR-11",
+        "NFR-9",
+        "AC-9"
+      ],
+      "inputs": [],
+      "environment": [],
+      "scenarios": [
+        {
+          "id": "morning-view",
+          "actor": "Peakfuel brand manager",
+          "scope": "latest trusted measurement period",
+          "environment": "laptop browser served from the local application",
+          "duration": "thirty-second review",
+          "observable": "main change, drivers, stock, competitors, and coverage are visible on one page",
+          "gate": "dashboard-tests"
+        }
+      ],
+      "gates": [
+        {
+          "id": "dashboard-tests",
+          "kind": "command",
+          "command": "python -m unittest tests.test_dashboard -v",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "Run the task pre-flight.",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-11-27T18:41:50.773Z",
+      "updated_at": "2026-11-27T18:41:50.774Z"
+    },
+    {
+      "id": "STAGE-6-ASKBOX-DELIVERY",
+      "outcome": "Add a constrained evidence-backed ask-box and complete reproducible tests, documentation, scaling notes, chat logs, and final packaging.",
+      "state": "queued",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "src/netr/askbox.py",
+        "tests",
+        "README.md",
+        "docs",
+        "outputs"
+      ],
+      "dependencies": [
+        "STAGE-5-DASHBOARD"
+      ],
+      "requirements": [
+        "FR-12",
+        "FR-13",
+        "FR-14",
+        "FR-15",
+        "NFR-6",
+        "NFR-8",
+        "AC-10",
+        "AC-11",
+        "AC-12",
+        "AC-13"
+      ],
+      "inputs": [],
+      "environment": [],
+      "scenarios": [
+        {
+          "id": "evaluator-question",
+          "actor": "Netr evaluator",
+          "scope": "supported natural-language questions over validated stored measurements",
+          "environment": "local application with evaluator-supplied model key or documented no-key state",
+          "duration": "one question and answer exchange",
+          "observable": "answer includes deterministic values, date range, filters, coverage, and supporting evidence",
+          "gate": "full-tests"
+        }
+      ],
+      "gates": [
+        {
+          "id": "full-tests",
+          "kind": "command",
+          "command": "python -m unittest discover -s tests -v",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        },
+        {
+          "id": "independent-review",
+          "kind": "review",
+          "command": "",
+          "mandatory": true,
+          "status": "pending",
+          "evidence": null
+        }
+      ],
+      "next_action": "Run the task pre-flight.",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-11-27T18:41:50.962Z",
+      "updated_at": "2026-11-27T18:41:50.963Z"
     }
   ],
   "learning_proposals": [],
@@ -221,6 +599,15 @@
   "experiments": [],
   "incidents": [],
   "discovery": null,
-  "checkpoint": null,
+  "checkpoint": {
+    "at": "2026-11-27T18:42:01.779Z",
+    "revision": {
+      "commit": "7e704ac1ea2bfd8c8ad172d8d4ce15d456699a10",
+      "dirty": true,
+      "source_hash": "314b4bfffb1185eac8cc28e1a92806caf98021d74cbc7684ed8962d904e53035"
+    },
+    "active_task": null,
+    "next_action": "Finish defining requirement-linked tasks, then run genesis plan check."
+  },
   "legacy": null
 }

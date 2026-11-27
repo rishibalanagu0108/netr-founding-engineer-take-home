@@ -8,5 +8,51 @@
 
 ## Tasks
 
-- No implementation tasks yet.
+### STAGE-1-ZEPTO — Collect and validate the required real Zepto search data and produce the Part 1 CSV, raw samples, code, and report.
+
+- state/risk: queued / medium
+- requirements: FR-1, FR-2, FR-3, NFR-3, NFR-6, AC-1, AC-2
+- scope: src/netr/zepto.py, tests/test_zepto.py, outputs/part1, docs/part1-report.md
+- gates: stage1-tests: python -m unittest tests.test_zepto -v, independent-review: pending
+- next: Run the task pre-flight.
+
+### STAGE-2-FOUNDATION — Create the SQLite schema, QuickShelf discovery, durable job ledger, idempotent result storage, and minimal CLI.
+
+- state/risk: queued / medium
+- requirements: FR-4, FR-5, FR-8, FR-15, NFR-1, NFR-2, NFR-5, NFR-7, AC-3, AC-4
+- scope: src/netr/db.py, src/netr/cli.py, src/netr/quickshelf.py, tests/test_foundation.py
+- gates: foundation-tests: python -m unittest tests.test_foundation -v, independent-review: pending
+- next: Run the task pre-flight.
+
+### STAGE-3-RELIABLE-CRAWL — Complete paginated collection with rate limiting, bounded retries, raw evidence, and verified restart and resume behaviour.
+
+- state/risk: queued / medium
+- requirements: FR-5, FR-6, FR-7, NFR-1, NFR-2, NFR-3, AC-4, AC-5
+- scope: src/netr/quickshelf.py, src/netr/db.py, tests/test_crawler_resume.py
+- gates: crawler-tests: python -m unittest tests.test_crawler_resume -v, independent-review: pending
+- next: Run the task pre-flight.
+
+### STAGE-4-TRUST-METRICS — Classify measurement quality and calculate verified Peakfuel visibility, stock, trend, and competitor metrics.
+
+- state/risk: queued / medium
+- requirements: FR-9, FR-10, NFR-4, NFR-8, AC-6, AC-7, AC-8
+- scope: src/netr/quality.py, src/netr/metrics.py, tests/test_quality_metrics.py
+- gates: trust-tests: python -m unittest tests.test_quality_metrics -v, independent-review: pending
+- next: Run the task pre-flight.
+
+### STAGE-5-DASHBOARD — Deliver one focused morning page showing Peakfuel changes, causes, stock risks, competitors, and data coverage.
+
+- state/risk: queued / low
+- requirements: FR-11, NFR-9, AC-9
+- scope: src/netr/web.py, src/netr/templates, src/netr/static, tests/test_dashboard.py
+- gates: dashboard-tests: python -m unittest tests.test_dashboard -v
+- next: Run the task pre-flight.
+
+### STAGE-6-ASKBOX-DELIVERY — Add a constrained evidence-backed ask-box and complete reproducible tests, documentation, scaling notes, chat logs, and final packaging.
+
+- state/risk: queued / medium
+- requirements: FR-12, FR-13, FR-14, FR-15, NFR-6, NFR-8, AC-10, AC-11, AC-12, AC-13
+- scope: src/netr/askbox.py, tests, README.md, docs, outputs
+- gates: full-tests: python -m unittest discover -s tests -v, independent-review: pending
+- next: Run the task pre-flight.
 
