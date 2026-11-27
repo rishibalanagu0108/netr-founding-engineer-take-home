@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-11-27T18:09:32.997Z",
-    "updated_at": "2026-11-27T18:42:01.819Z"
+    "updated_at": "2026-11-27T18:42:51.374Z"
   },
   "policy": {
     "ponytail": "full",
@@ -23,11 +23,11 @@
     }
   },
   "lifecycle": {
-    "phase": "planning",
+    "phase": "build",
     "status": "active",
-    "active_task": null,
+    "active_task": "STAGE-1-ZEPTO",
     "blocker": null,
-    "next_action": "Finish defining requirement-linked tasks, then run genesis plan check."
+    "next_action": "Run the task pre-flight."
   },
   "commands": {},
   "workflow": {
@@ -80,7 +80,12 @@
       "at": "2026-11-27T18:41:56.642Z",
       "source_hash": "ab525e968b8934cc78f84ead61926441ac4beb5fa7756f2e24002e2450ea06a4"
     },
-    "plan_approval": null
+    "plan_approval": {
+      "human": "Rishik Kumar",
+      "reason": "Approved the six-stage implementation plan and authorized Stage 1.",
+      "at": "2026-11-27T18:42:51.362Z",
+      "source_hash": "ab525e968b8934cc78f84ead61926441ac4beb5fa7756f2e24002e2450ea06a4"
+    }
   },
   "artifacts": [
     {
@@ -218,7 +223,7 @@
     {
       "id": "STAGE-1-ZEPTO",
       "outcome": "Collect and validate the required real Zepto search data and produce the Part 1 CSV, raw samples, code, and report.",
-      "state": "queued",
+      "state": "active",
       "risk": "medium",
       "owner": null,
       "scope": [
@@ -276,7 +281,15 @@
       "failures": [],
       "limitations": [],
       "created_at": "2026-11-27T18:41:49.914Z",
-      "updated_at": "2026-11-27T18:41:49.915Z"
+      "updated_at": "2026-11-27T18:41:49.915Z",
+      "base_manifest": {
+        ".gitignore": "c2d66dc99c1421b7d7932ae52f71be525cc2c3ba5c9b8c470e07c0d0c9127f56",
+        "BACKGROUND.md": "6ac5fc82d780af75dbadc6faf3838a9c94c82f1306da899d3101f12822399bd2",
+        "Founding Engineer take-home — brief.docx": "daef906d2488ba5f6fac3c6442a1b2181fd141b37e4baadd46173aa718f8d20c",
+        "QUICKSHELF_API.md": "83182b875b821c95f6f2086a264426d55e8ba498fee0b2e21510fa8265511a7e",
+        "SPEC.md": "42df2a683d75a549d9815f2a378f92e4edcba4822f8e222db7ece905a2ca7d96",
+        "quickshelf_mock.py": "faf392012448c7a3444b373875c441795faafe5d4cd4635d0a52648a98cba80d"
+      }
     },
     {
       "id": "STAGE-2-FOUNDATION",
