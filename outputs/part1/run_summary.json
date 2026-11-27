@@ -1,0 +1,26 @@
+{
+  "chosen_brand": "Yoga Bar",
+  "expected_scopes": 30,
+  "failed_scopes": 3,
+  "failures": [
+    {
+      "error": "HTTP 202: AWS WAF challenge received; supply a valid Zepto browser session locally",
+      "keyword": "*",
+      "locality": "Koramangala 5th Block, 560095"
+    },
+    {
+      "error": "HTTP 202: AWS WAF challenge received; supply a valid Zepto browser session locally",
+      "keyword": "*",
+      "locality": "Whitefield (ITPL Main Road), 560066"
+    },
+    {
+      "error": "HTTP 202: AWS WAF challenge received; supply a valid Zepto browser session locally",
+      "keyword": "*",
+      "locality": "Yelahanka New Town, 560064"
+    }
+  ],
+  "generated_at": "2026-11-27T18:57:06.399828+00:00",
+  "raw_samples": 0,
+  "rows": 0,
+  "successful_scopes": 0
+}

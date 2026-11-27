@@ -8,7 +8,7 @@
 - blocker: none
 - next action: Run the task pre-flight.
 - phase instruction: Implement only the active task and prove it against current sources. Check `genesis query . impact PATH` before editing shared code.
-- gates: stage1-tests:pending, independent-review:pending
+- gates: stage1-tests:pass, independent-review:pending
 - recent failures: none
 
 ## Resume
@@ -17,9 +17,9 @@ Load Genesis and official Ponytail full, then run `genesis brief .` for the curr
 Fetch full records with `genesis context . --id ID` only when needed. Do not load project.json or historical proof wholesale.
 Ask the index before reading code: `genesis query . search|scope|callers|callees|impact|path` (`--json` for parsing). Run `genesis query . impact PATH` before editing shared code. Answers are advisory static analysis; `ambiguous` means candidates were not ruled out, so confirm in source.
 Run `genesis serve .` for a live map of the repository when structure is unclear; it reindexes on save and is read-only. Run `genesis index .` if the index is stale and nothing is watching.
-Context fingerprint: 05654ecb5fce6878362bd02bc3c783d18a290591622c734dc8c882dcf37316e6. Use --since only after receiving that full packet; kickoff is not the packet.
+Context fingerprint: 3f8634fae8bfba08b4f028af3200e55706082a9b72c1fe3494b32175a02a613c. Use --since only after receiving that full packet; kickoff is not the packet.
+- KNOWLEDGE-400310f3: Zepto API WAF boundary
+- KNOWLEDGE-d947bfb1: Zepto web request flow
 - KNOWLEDGE-971b6634: QuickShelf trust conditions
-- KNOWLEDGE-45f32a69: Assignment source requirements
-- ASSUMPTION-bc5992d0: Unless the human requests another stack, use one Python application, SQLite, a lightweight server-re…
 Applicable invariants, active rules, authorization and proof references are in the packet. Truncated summaries are retrieval pointers, not the full evidence.
 Reuse fresh gates with --reuse. Reconcile interrupted attempts before replaying commands. Report state → evidence → blocker → next action; checkpoint before stopping.

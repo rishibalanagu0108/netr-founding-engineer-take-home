@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-11-27T18:09:32.997Z",
-    "updated_at": "2026-11-27T18:42:51.374Z"
+    "updated_at": "2026-11-27T18:58:59.577Z"
   },
   "policy": {
     "ponytail": "full",
@@ -183,6 +183,24 @@
       "tags": [],
       "recorded_at": "2026-11-27T18:11:41.768Z",
       "paths": []
+    },
+    {
+      "id": "KNOWLEDGE-d947bfb1",
+      "title": "Zepto web request flow",
+      "text": "Zepto web version 18.2.11 uses https://bff-gateway.zepto.com/. Location resolution calls api/v1/maps/place/autocomplete/, api/v1/maps/place/details/, then serviceability-service/api/v1/serviceability. Search calls search-federator-service/api/v1/search and falls back on HTTP 400 to user-search-service/api/v3/search. Pagination exposes hasReachedEnd.",
+      "source": "Production Zepto JavaScript bundles inspected 2026-11-28",
+      "tags": [],
+      "recorded_at": "2026-11-27T18:58:47.428Z",
+      "paths": []
+    },
+    {
+      "id": "KNOWLEDGE-400310f3",
+      "title": "Zepto API WAF boundary",
+      "text": "Public Zepto location selection and search pages work, but direct HTTP calls from this environment receive HTTP 202 with x-amzn-waf-action: challenge and an empty body. Do not bypass the challenge or fabricate data; complete the 30-scope run only with a valid user-provided local Zepto session.",
+      "source": "Stage 1 live probe 2026-11-28",
+      "tags": [],
+      "recorded_at": "2026-11-27T18:58:47.535Z",
+      "paths": []
     }
   ],
   "tasks": [
@@ -263,8 +281,14 @@
           "kind": "command",
           "command": "python -m unittest tests.test_zepto -v",
           "mandatory": true,
-          "status": "pending",
-          "evidence": null
+          "status": "pass",
+          "evidence": {
+            "path": ".genesis/evidence/STAGE-1-ZEPTO-stage1-tests-f1e78a91-9a18-4638-8e39-669780bf0664.json",
+            "hash": "22133c45a5b1dc9b7adebefa52775ff369de73064b967ac1616923e1fca005e7",
+            "source_hash": "9995031fddcb8be75fb4b1b3c23f608f14ed7928fbe2dfbac3a17171b1f3feb4",
+            "config_hash": "d5ad0ba85a92969100ff8a9766cee3d32fbe05d401d7dde9eb53389f5cbbb71f",
+            "observed_at": "2026-11-27T18:58:59.556Z"
+          }
         },
         {
           "id": "independent-review",
@@ -607,7 +631,32 @@
   "learning_proposals": [],
   "cleanup_proposals": [],
   "controls": [],
-  "attempts": [],
+  "attempts": [
+    {
+      "id": "f1e78a91-9a18-4638-8e39-669780bf0664",
+      "task": "STAGE-1-ZEPTO",
+      "kind": "gate",
+      "command": "python -m unittest tests.test_zepto -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 119530,
+      "child_pid": 119549,
+      "started_at": "2026-11-27T18:58:59.330Z",
+      "status": "passed",
+      "before_hash": "9995031fddcb8be75fb4b1b3c23f608f14ed7928fbe2dfbac3a17171b1f3feb4",
+      "config_hash": "d5ad0ba85a92969100ff8a9766cee3d32fbe05d401d7dde9eb53389f5cbbb71f",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-27T18:58:59.556Z"
+    }
+  ],
   "authorizations": [],
   "experiments": [],
   "incidents": [],
