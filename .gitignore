@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-shm
+*.db-wal
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Local crawl outputs and secrets
+data/
+raw_responses/
+
+# Genesis runtime traces are local; durable project state remains tracked.
+.genesis/local/*
+!.genesis/local/.gitignore

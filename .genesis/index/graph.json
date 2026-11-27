@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 2,
+  "project": "Netr_Founding_Engineer_Take_Home",
+  "revision": null,
+  "sourceHash": "9c6515fab3f7a7f241a92db781715b70f56de2a058de1838b4afb706cd1529ac",
+  "provenance": {
+    "tool": "genesis-graphizer",
+    "method": "static-analysis",
+    "confidenceScale": "0..1"
+  },
+  "nodes": [
+    {
+      "id": "file:quickshelf_mock.py",
+      "type": "file",
+      "label": "quickshelf_mock.py",
+      "path": "quickshelf_mock.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "c902233d89b91d0847c7c5b3c89e2365f79e87b37292ba9e80beb4131a943983"
+    },
+    {
+      "id": "runtime:python:argparse",
+      "type": "runtime",
+      "label": "argparse",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "d2fa5186c8b054cafa49f3f491468bf28aeed4402b6552c06eee4ebb0020d629"
+    },
+    {
+      "id": "runtime:python:base64",
+      "type": "runtime",
+      "label": "base64",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "0bec536de8d30a9859af4d8f96daab44481b8cceadf74d87a64764265ceaae90"
+    },
+    {
+      "id": "runtime:python:http.server",
+      "type": "runtime",
+      "label": "http.server",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "97b0ab388a84eca095b03852ae65a6785b41364133ebbf5b5e14963c69104aaa"
+    },
+    {
+      "id": "runtime:python:json",
+      "type": "runtime",
+      "label": "json",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "6f37f6a05e2fd9821d46f9c71a4ae5642cc4a8392959110f34947e4fecc47d62"
+    },
+    {
+      "id": "runtime:python:random",
+      "type": "runtime",
+      "label": "random",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "b29e818eeed4b48e562dbbd57d9e373fa69711299d0fdbf4dc8977526793b3d9"
+    },
+    {
+      "id": "runtime:python:threading",
+      "type": "runtime",
+      "label": "threading",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "215ed8c5ba8f40533d2453e1761827f0c56f197e01be05dd16fd0c0a10c2449f"
+    },
+    {
+      "id": "runtime:python:time",
+      "type": "runtime",
+      "label": "time",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "014bbce4aa7affa7de55baf15d181f67d84d520282e7128ba1b00ed7e33f1025"
+    },
+    {
+      "id": "runtime:python:urllib.parse",
+      "type": "runtime",
+      "label": "urllib.parse",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "1723d51a355f4e8cebe6794a19c3be8ef1b234daa4e498c9f77e1fc0ad8e4c91"
+    },
+    {
+      "id": "runtime:python:zlib",
+      "type": "runtime",
+      "label": "zlib",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "e90d7501c837a92b62a67bd84daabac17cddc124a1140bee3753754ea38d4991"
+    },
+    {
+      "id": "symbol:quickshelf_mock.py#class:Bucket",
+      "type": "symbol",
+      "kind": "class",
+      "name": "Bucket",
+      "label": "Bucket",
+      "path": "quickshelf_mock.py",
+      "line": 103,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "fbcedebdffae3e5ff1aa797eff320c6bdd672a6eb0453dfebc2cb356510e28a2"
+    },
+    {
+      "id": "symbol:quickshelf_mock.py#class:H",
+      "type": "symbol",
+      "kind": "class",
+      "name": "H",
+      "label": "H",
+      "path": "quickshelf_mock.py",
+      "line": 124,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "1703dc0b5ba45b517f7b87e03cdf4177f5457077b206df06669daeeedcff3720"
+    },
+    {
+      "id": "symbol:quickshelf_mock.py#function:_cfg",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_cfg",
+      "label": "_cfg",
+      "path": "quickshelf_mock.py",
+      "line": 19,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "fbf0d44eb1bb16ee6380139beab0330dabcb0b5ad64eaeca420139d3fe0b57d6"
+    },
+    {
+      "id": "symbol:quickshelf_mock.py#function:_products",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_products",
+      "label": "_products",
+      "path": "quickshelf_mock.py",
+      "line": 48,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "eba3e96de485b37bcfcda0229453eba5c4d59a0b823961ce7ba769f4efcca48c"
+    },
+    {
+      "id": "symbol:quickshelf_mock.py#function:Bucket.__init__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "Bucket.__init__",
+      "label": "Bucket.__init__",
+      "path": "quickshelf_mock.py",
+      "line": 104,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b07dc0e02de8efa5c614fbd468fd6d3f71e23d9697df2d9fe843b0068780b6f3"
+    },
+    {
+      "id": "symbol:quickshelf_mock.py#function:Bucket.take",
+      "type": "symbol",
+      "kind": "function",
+      "name": "Bucket.take",
+      "label": "Bucket.take",
+      "path": "quickshelf_mock.py",
+      "line": 107,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "a5a6f98fd49aa5bd5ac766e37ec503bfa65adee1d3223f282ff9696b47c1d31b"
+    },
+    {
+      "id": "symbol:quickshelf_mock.py#function:H.do_GET",
+      "type": "symbol",
+      "kind": "function",
+      "name": "H.do_GET",
+      "label": "H.do_GET",
+      "path": "quickshelf_mock.py",
+      "line": 140,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "cb44899a6b65d32741e9ae9e0c721f6bf07ebbef27d7abb905159fa6bbc07130"
+    },
+    {
+      "id": "symbol:quickshelf_mock.py#function:H.log_message",
+      "type": "symbol",
+      "kind": "function",
+      "name": "H.log_message",
+      "label": "H.log_message",
+      "path": "quickshelf_mock.py",
+      "line": 127,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "c7d5a929f0e1b5d953bec3f88aab29a0c980f41c2d9a8d236448c08b31d7e5c3"
+    },
+    {
+      "id": "symbol:quickshelf_mock.py#function:H.send",
+      "type": "symbol",
+      "kind": "function",
+      "name": "H.send",
+      "label": "H.send",
+      "path": "quickshelf_mock.py",
+      "line": 130,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b66450af3143ac9a37862a8f7e04fc9d207d1b239074e617c985bc9e7709a661"
+    },
+    {
+      "id": "symbol:quickshelf_mock.py#function:main",
+      "type": "symbol",
+      "kind": "function",
+      "name": "main",
+      "label": "main",
+      "path": "quickshelf_mock.py",
+      "line": 187,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "f583c61a40c09d3bfca9b3e6ef3e28a4f4dfaced58f9b895d0d76c0d77a8dd4c"
+    },
+    {
+      "id": "symbol:quickshelf_mock.py#function:serp",
+      "type": "symbol",
+      "kind": "function",
+      "name": "serp",
+      "label": "serp",
+      "path": "quickshelf_mock.py",
+      "line": 69,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "847e231862881c188dc3ca9b3d9cdf1707e2692a88dcf7a43eceb341ebeaef19"
+    }
+  ],
+  "edges": [
+    {
+      "type": "calls",
+      "source": "symbol:quickshelf_mock.py#function:H.do_GET",
+      "target": "symbol:quickshelf_mock.py#function:Bucket.take",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:quickshelf_mock.py#function:H.do_GET",
+      "target": "symbol:quickshelf_mock.py#function:H.send",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:quickshelf_mock.py#function:H.do_GET",
+      "target": "symbol:quickshelf_mock.py#function:serp",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "defines",
+      "source": "file:quickshelf_mock.py",
+      "target": "symbol:quickshelf_mock.py#class:Bucket",
+      "line": 103,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:quickshelf_mock.py",
+      "target": "symbol:quickshelf_mock.py#class:H",
+      "line": 124,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:quickshelf_mock.py",
+      "target": "symbol:quickshelf_mock.py#function:_cfg",
+      "line": 19,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:quickshelf_mock.py",
+      "target": "symbol:quickshelf_mock.py#function:_products",
+      "line": 48,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:quickshelf_mock.py",
+      "target": "symbol:quickshelf_mock.py#function:Bucket.__init__",
+      "line": 104,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:quickshelf_mock.py",
+      "target": "symbol:quickshelf_mock.py#function:Bucket.take",
+      "line": 107,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:quickshelf_mock.py",
+      "target": "symbol:quickshelf_mock.py#function:H.do_GET",
+      "line": 140,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:quickshelf_mock.py",
+      "target": "symbol:quickshelf_mock.py#function:H.log_message",
+      "line": 127,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:quickshelf_mock.py",
+      "target": "symbol:quickshelf_mock.py#function:H.send",
+      "line": 130,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:quickshelf_mock.py",
+      "target": "symbol:quickshelf_mock.py#function:main",
+      "line": 187,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:quickshelf_mock.py",
+      "target": "symbol:quickshelf_mock.py#function:serp",
+      "line": 69,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "imports",
+      "source": "file:quickshelf_mock.py",
+      "target": "runtime:python:argparse",
+      "specifier": "argparse",
+      "line": 11,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:quickshelf_mock.py",
+      "target": "runtime:python:base64",
+      "specifier": "base64",
+      "line": 20,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:quickshelf_mock.py",
+      "target": "runtime:python:http.server",
+      "specifier": "http.server",
+      "line": 12,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:quickshelf_mock.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 11,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:quickshelf_mock.py",
+      "target": "runtime:python:random",
+      "specifier": "random",
+      "line": 11,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:quickshelf_mock.py",
+      "target": "runtime:python:threading",
+      "specifier": "threading",
+      "line": 11,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:quickshelf_mock.py",
+      "target": "runtime:python:time",
+      "specifier": "time",
+      "line": 11,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:quickshelf_mock.py",
+      "target": "runtime:python:urllib.parse",
+      "specifier": "urllib.parse",
+      "line": 13,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:quickshelf_mock.py",
+      "target": "runtime:python:zlib",
+      "specifier": "zlib",
+      "line": 20,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "unresolvedCalls": 52
+  }
+}

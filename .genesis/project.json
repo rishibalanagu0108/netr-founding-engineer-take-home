@@ -1,0 +1,226 @@
+{
+  "schema_version": 2,
+  "project": {
+    "name": "Netr_Founding_Engineer_Take_Home",
+    "mode": "init",
+    "profile": "prototype",
+    "objective": "Build the Netr founding engineer take-home: a reliable resumable QuickShelf data pipeline, trustworthy analytics dashboard, evidence-backed AI ask-box, and a separate real Zepto data collection deliverable.",
+    "constraints": [],
+    "non_goals": [],
+    "trust_boundary": "local repository",
+    "created_at": "2026-11-27T18:09:32.997Z",
+    "updated_at": "2026-11-27T18:39:57.068Z"
+  },
+  "policy": {
+    "ponytail": "full",
+    "autonomy": "human-in-the-loop",
+    "learned_rule_promotion": "human-required",
+    "cleanup": "propose-only",
+    "traces": {
+      "storage": "local",
+      "commit_raw": false,
+      "redact_secrets": true
+    }
+  },
+  "lifecycle": {
+    "phase": "planning",
+    "status": "active",
+    "active_task": null,
+    "blocker": null,
+    "next_action": "Create requirement-linked implementation tasks with executable gates, then run genesis plan check."
+  },
+  "commands": {},
+  "workflow": {
+    "type": "new-product",
+    "started_at": "2026-11-27T18:09:32.999Z",
+    "spec_check": {
+      "at": "2026-11-27T18:11:53.685Z",
+      "source_hash": "0c8a3cd47ef3deb1e273a38caeb9d057f83f64d05c4c2d4e493a69829d23197b",
+      "requirements": [
+        "AC-1",
+        "AC-10",
+        "AC-11",
+        "AC-12",
+        "AC-13",
+        "AC-2",
+        "AC-3",
+        "AC-4",
+        "AC-5",
+        "AC-6",
+        "AC-7",
+        "AC-8",
+        "AC-9",
+        "FR-1",
+        "FR-10",
+        "FR-11",
+        "FR-12",
+        "FR-13",
+        "FR-14",
+        "FR-15",
+        "FR-2",
+        "FR-3",
+        "FR-4",
+        "FR-5",
+        "FR-6",
+        "FR-7",
+        "FR-8",
+        "FR-9",
+        "NFR-1",
+        "NFR-2",
+        "NFR-3",
+        "NFR-4",
+        "NFR-5",
+        "NFR-6",
+        "NFR-7",
+        "NFR-8",
+        "NFR-9"
+      ]
+    },
+    "plan_check": null,
+    "plan_approval": null
+  },
+  "artifacts": [
+    {
+      "id": "SPEC-1",
+      "type": "specification",
+      "path": "SPEC.md",
+      "status": "approved",
+      "requirements": [
+        "AC-1",
+        "AC-10",
+        "AC-11",
+        "AC-12",
+        "AC-13",
+        "AC-2",
+        "AC-3",
+        "AC-4",
+        "AC-5",
+        "AC-6",
+        "AC-7",
+        "AC-8",
+        "AC-9",
+        "FR-1",
+        "FR-10",
+        "FR-11",
+        "FR-12",
+        "FR-13",
+        "FR-14",
+        "FR-15",
+        "FR-2",
+        "FR-3",
+        "FR-4",
+        "FR-5",
+        "FR-6",
+        "FR-7",
+        "FR-8",
+        "FR-9",
+        "NFR-1",
+        "NFR-2",
+        "NFR-3",
+        "NFR-4",
+        "NFR-5",
+        "NFR-6",
+        "NFR-7",
+        "NFR-8",
+        "NFR-9"
+      ],
+      "source_hash": "0c8a3cd47ef3deb1e273a38caeb9d057f83f64d05c4c2d4e493a69829d23197b",
+      "approval": {
+        "human": "Rishik Kumar",
+        "reason": "Approved the specification and recommended stack and authorized Stage 1.",
+        "at": "2026-11-27T18:39:57.046Z",
+        "source_hash": "0c8a3cd47ef3deb1e273a38caeb9d057f83f64d05c4c2d4e493a69829d23197b"
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "ASSUMPTION-bc5992d0",
+      "text": "Unless the human requests another stack, use one Python application, SQLite, a lightweight server-rendered web layer, and deterministic metric functions behind a constrained model-backed ask-box.",
+      "status": "open",
+      "source": null,
+      "recorded_at": "2026-11-27T18:11:42.041Z",
+      "paths": [],
+      "tags": []
+    }
+  ],
+  "invariants": [],
+  "decisions": [
+    {
+      "id": "DECISION-81a67afb",
+      "title": "Batch crawler model",
+      "text": "Implement crawlers as finite, restartable batch jobs. Continuous 24x7 execution is out of scope; a production scheduler can invoke the same command later.",
+      "status": "accepted",
+      "source": "User discussion and assignment scaling requirement",
+      "recorded_at": "2026-11-27T18:11:41.884Z",
+      "paths": [],
+      "tags": []
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "KNOWLEDGE-45f32a69",
+      "title": "Assignment source requirements",
+      "text": "The supplied brief requires a direct-endpoint Zepto collector for 3 Bengaluru localities and 10 keywords, plus a resumable QuickShelf crawler, storage, quality checks, one-page dashboard, evidence-backed ask-box, README, and AI chat logs.",
+      "source": "Founding Engineer take-home — brief.docx",
+      "tags": [],
+      "recorded_at": "2026-11-27T18:11:41.650Z",
+      "paths": []
+    },
+    {
+      "id": "KNOWLEDGE-971b6634",
+      "title": "QuickShelf trust conditions",
+      "text": "QuickShelf exposes stores, keywords, and paginated historical search results for 14 days and intentionally produces rate limits, transient failures, slow responses, and successful-looking empty responses. Missing measurements must not be treated as zero.",
+      "source": "QUICKSHELF_API.md and quickshelf_mock.py",
+      "tags": [],
+      "recorded_at": "2026-11-27T18:11:41.768Z",
+      "paths": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": "SPEC-1",
+      "outcome": "Produce an approved, implementation-ready product specification",
+      "state": "done",
+      "risk": "medium",
+      "owner": null,
+      "scope": [
+        "SPEC.md"
+      ],
+      "dependencies": [],
+      "requirements": [],
+      "gates": [
+        {
+          "id": "independent-review",
+          "command": "",
+          "mandatory": true,
+          "status": "pass",
+          "evidence": {
+            "human": "Rishik Kumar",
+            "reason": "Approved the specification and recommended stack and authorized Stage 1.",
+            "source_hash": "9a29aeab5ddc533f5b1d56070094472e130fa7b485aa747d7ed537241ad25526",
+            "observed_at": "2026-11-27T18:39:57.046Z"
+          },
+          "kind": "review"
+        }
+      ],
+      "next_action": "Interview the human, record durable context, and replace every placeholder in SPEC.md.",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-11-27T18:09:32.999Z",
+      "updated_at": "2026-11-27T18:39:57.046Z"
+    }
+  ],
+  "learning_proposals": [],
+  "cleanup_proposals": [],
+  "controls": [],
+  "attempts": [],
+  "authorizations": [],
+  "experiments": [],
+  "incidents": [],
+  "discovery": null,
+  "checkpoint": null,
+  "legacy": null
+}
