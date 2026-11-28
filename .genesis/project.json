@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-11-27T18:09:32.997Z",
-    "updated_at": "2026-11-28T04:35:04.396Z"
+    "updated_at": "2026-11-28T09:47:31.753Z"
   },
   "policy": {
     "ponytail": "full",
@@ -163,6 +163,16 @@
       "recorded_at": "2026-11-27T18:11:41.884Z",
       "paths": [],
       "tags": []
+    },
+    {
+      "id": "DECISION-9546302b",
+      "title": "Bound Zepto pagination for complete coverage",
+      "text": "Default Part 1 collection to one result page per locality-keyword scope. Zepto returned HTTP 429 after roughly 40 requests during full 200-product pagination; one page yields 24-30 ranked products per scope and complete 3x10 coverage without hammering the endpoint. Retain optional --max-pages and --resume support for controlled follow-up runs.",
+      "status": "accepted",
+      "source": "Observed Zepto rate limit during Stage 1 run",
+      "recorded_at": "2026-11-28T09:47:31.326Z",
+      "paths": [],
+      "tags": []
     }
   ],
   "knowledge": [
@@ -200,6 +210,15 @@
       "source": "Stage 1 live probe 2026-11-28",
       "tags": [],
       "recorded_at": "2026-11-27T18:58:47.535Z",
+      "paths": []
+    },
+    {
+      "id": "KNOWLEDGE-f088f3a7",
+      "title": "Completed Zepto Part 1 run",
+      "text": "A valid anonymous Chrome session enabled direct endpoint collection. The final first-page dataset contains 873 rows across all 30 locality-keyword scopes, 3 store IDs, 6 sanitized raw samples, and 0 failures. All required row fields are populated; the response exposed units for every submitted row.",
+      "source": "outputs/part1/run_summary.json and final data validation 2026-11-28",
+      "tags": [],
+      "recorded_at": "2026-11-28T09:47:31.751Z",
       "paths": []
     }
   ],
@@ -283,11 +302,11 @@
           "mandatory": true,
           "status": "pass",
           "evidence": {
-            "path": ".genesis/evidence/STAGE-1-ZEPTO-stage1-tests-805d1f42-bc83-4d2a-914f-d59af2869e21.json",
-            "hash": "38df8d46321eddc31d2fc15fdadcf0a55db50badd9574728e91461844fa39e62",
-            "source_hash": "45e7be22e8de9dfea3aeadd986754c659c831ad458e2873d915e8179a5d11428",
+            "path": ".genesis/evidence/STAGE-1-ZEPTO-stage1-tests-9aefa800-c816-4ac4-8b61-49d4a14deb10.json",
+            "hash": "99466a67eb92da5ebfb71798c4a0e1c5eea66ff2a7b73a5187704b8f2701a98d",
+            "source_hash": "769eb601f2dcbdfd681e116e04dba2c03613366681a6cf262fa0c06162e3dcdd",
             "config_hash": "d5ad0ba85a92969100ff8a9766cee3d32fbe05d401d7dde9eb53389f5cbbb71f",
-            "observed_at": "2026-11-28T04:35:04.373Z"
+            "observed_at": "2026-11-28T09:47:17.968Z"
           }
         },
         {
@@ -679,6 +698,54 @@
       "cost": null,
       "stop_reason": null,
       "ended_at": "2026-11-28T04:35:04.373Z"
+    },
+    {
+      "id": "12efe20c-fd44-485f-9bf5-5daf77bcb7e1",
+      "task": "STAGE-1-ZEPTO",
+      "kind": "gate",
+      "command": "python -m unittest tests.test_zepto -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 1053782,
+      "child_pid": 1053827,
+      "started_at": "2026-11-28T08:04:30.242Z",
+      "status": "passed",
+      "before_hash": "6acbf70dced1a29c475020e7722222c8f193b8b60eed7fc99c451fb470cbd5cf",
+      "config_hash": "d5ad0ba85a92969100ff8a9766cee3d32fbe05d401d7dde9eb53389f5cbbb71f",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-28T08:04:30.557Z"
+    },
+    {
+      "id": "9aefa800-c816-4ac4-8b61-49d4a14deb10",
+      "task": "STAGE-1-ZEPTO",
+      "kind": "gate",
+      "command": "python -m unittest tests.test_zepto -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 1174246,
+      "child_pid": 1174264,
+      "started_at": "2026-11-28T09:47:17.245Z",
+      "status": "passed",
+      "before_hash": "769eb601f2dcbdfd681e116e04dba2c03613366681a6cf262fa0c06162e3dcdd",
+      "config_hash": "d5ad0ba85a92969100ff8a9766cee3d32fbe05d401d7dde9eb53389f5cbbb71f",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-28T09:47:17.967Z"
     }
   ],
   "authorizations": [],

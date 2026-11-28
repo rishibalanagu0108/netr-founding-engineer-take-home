@@ -1,0 +1,2315 @@
+{
+  "autocomplete": {
+    "predictions": [
+      {
+        "description": "Koramangala, 1st A Main Road, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "matched_substrings": [
+          {
+            "length": 11,
+            "offset": 0
+          },
+          {
+            "length": 9,
+            "offset": 42
+          },
+          {
+            "length": 9,
+            "offset": 66
+          },
+          {
+            "length": 6,
+            "offset": 87
+          }
+        ],
+        "place_id": "ChIJES0iIwAVrjsRGA2pIPR2zXg",
+        "reference": "ChIJES0iIwAVrjsRGA2pIPR2zXg",
+        "structured_formatting": {
+          "main_text": "Koramangala",
+          "main_text_matched_substrings": [
+            {
+              "length": 11,
+              "offset": 0
+            }
+          ],
+          "secondary_text": "1st A Main Road, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+          "secondary_text_matched_substrings": [
+            {
+              "length": 9,
+              "offset": 29
+            },
+            {
+              "length": 9,
+              "offset": 53
+            },
+            {
+              "length": 6,
+              "offset": 74
+            }
+          ]
+        },
+        "terms": [
+          {
+            "offset": 0,
+            "value": "Koramangala"
+          },
+          {
+            "offset": 13,
+            "value": "1st A Main Road"
+          },
+          {
+            "offset": 30,
+            "value": "KHB Colony"
+          },
+          {
+            "offset": 42,
+            "value": "5th Block"
+          },
+          {
+            "offset": 53,
+            "value": "Koramangala"
+          },
+          {
+            "offset": 66,
+            "value": "Bengaluru"
+          },
+          {
+            "offset": 77,
+            "value": "Karnataka"
+          },
+          {
+            "offset": 87,
+            "value": "560095"
+          },
+          {
+            "offset": 95,
+            "value": "India"
+          }
+        ],
+        "types": [
+          "establishment",
+          "food",
+          "point_of_interest"
+        ]
+      },
+      {
+        "description": "5th Block, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka 560095, India",
+        "matched_substrings": [
+          {
+            "length": 9,
+            "offset": 0
+          },
+          {
+            "length": 11,
+            "offset": 42
+          },
+          {
+            "length": 9,
+            "offset": 55
+          },
+          {
+            "length": 6,
+            "offset": 76
+          }
+        ],
+        "place_id": "ChIJA5eouVEUrjsRE5uwdE4uir4",
+        "reference": "ChIJA5eouVEUrjsRE5uwdE4uir4",
+        "structured_formatting": {
+          "main_text": "5th Block",
+          "main_text_matched_substrings": [
+            {
+              "length": 9,
+              "offset": 0
+            }
+          ],
+          "secondary_text": "Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka 560095, India",
+          "secondary_text_matched_substrings": [
+            {
+              "length": 11,
+              "offset": 31
+            },
+            {
+              "length": 9,
+              "offset": 44
+            },
+            {
+              "length": 6,
+              "offset": 65
+            }
+          ]
+        },
+        "terms": [
+          {
+            "offset": 0,
+            "value": "5th Block"
+          },
+          {
+            "offset": 11,
+            "value": "Koramangala Industrial Layout"
+          },
+          {
+            "offset": 42,
+            "value": "Koramangala"
+          },
+          {
+            "offset": 55,
+            "value": "Bengaluru"
+          },
+          {
+            "offset": 66,
+            "value": "Karnataka"
+          },
+          {
+            "offset": 76,
+            "value": "560095"
+          },
+          {
+            "offset": 84,
+            "value": "India"
+          }
+        ],
+        "types": [
+          "geocode",
+          "premise"
+        ]
+      },
+      {
+        "description": "5th Block, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "matched_substrings": [
+          {
+            "length": 9,
+            "offset": 0
+          },
+          {
+            "length": 11,
+            "offset": 34
+          },
+          {
+            "length": 9,
+            "offset": 47
+          },
+          {
+            "length": 6,
+            "offset": 68
+          }
+        ],
+        "place_id": "ChIJSbA_VEUUrjsRs03lvnEQiBY",
+        "reference": "ChIJSbA_VEUUrjsRs03lvnEQiBY",
+        "structured_formatting": {
+          "main_text": "5th Block",
+          "main_text_matched_substrings": [
+            {
+              "length": 9,
+              "offset": 0
+            }
+          ],
+          "secondary_text": "KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+          "secondary_text_matched_substrings": [
+            {
+              "length": 11,
+              "offset": 23
+            },
+            {
+              "length": 9,
+              "offset": 36
+            },
+            {
+              "length": 6,
+              "offset": 57
+            }
+          ]
+        },
+        "terms": [
+          {
+            "offset": 0,
+            "value": "5th Block"
+          },
+          {
+            "offset": 11,
+            "value": "KHB Colony"
+          },
+          {
+            "offset": 23,
+            "value": "5th Block"
+          },
+          {
+            "offset": 34,
+            "value": "Koramangala"
+          },
+          {
+            "offset": 47,
+            "value": "Bengaluru"
+          },
+          {
+            "offset": 58,
+            "value": "Karnataka"
+          },
+          {
+            "offset": 68,
+            "value": "560095"
+          },
+          {
+            "offset": 76,
+            "value": "India"
+          }
+        ],
+        "types": [
+          "geocode",
+          "premise"
+        ]
+      },
+      {
+        "description": "Koramangala, 7th Cross Road, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+        "matched_substrings": [
+          {
+            "length": 11,
+            "offset": 0
+          },
+          {
+            "length": 9,
+            "offset": 41
+          },
+          {
+            "length": 9,
+            "offset": 65
+          },
+          {
+            "length": 6,
+            "offset": 86
+          }
+        ],
+        "place_id": "ChIJlZbvPwAVrjsRM7RbDp6YrRs",
+        "reference": "ChIJlZbvPwAVrjsRM7RbDp6YrRs",
+        "structured_formatting": {
+          "main_text": "Koramangala",
+          "main_text_matched_substrings": [
+            {
+              "length": 11,
+              "offset": 0
+            }
+          ],
+          "secondary_text": "7th Cross Road, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+          "secondary_text_matched_substrings": [
+            {
+              "length": 9,
+              "offset": 28
+            },
+            {
+              "length": 9,
+              "offset": 52
+            },
+            {
+              "length": 6,
+              "offset": 73
+            }
+          ]
+        },
+        "terms": [
+          {
+            "offset": 0,
+            "value": "Koramangala"
+          },
+          {
+            "offset": 13,
+            "value": "7th Cross Road"
+          },
+          {
+            "offset": 29,
+            "value": "KHB Colony"
+          },
+          {
+            "offset": 41,
+            "value": "5th Block"
+          },
+          {
+            "offset": 52,
+            "value": "Koramangala"
+          },
+          {
+            "offset": 65,
+            "value": "Bengaluru"
+          },
+          {
+            "offset": 76,
+            "value": "Karnataka"
+          },
+          {
+            "offset": 86,
+            "value": "560095"
+          },
+          {
+            "offset": 94,
+            "value": "India"
+          }
+        ],
+        "types": [
+          "establishment",
+          "health",
+          "point_of_interest"
+        ]
+      },
+      {
+        "description": "5th Block, Jyoti Nivas College Road, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka 560095, India",
+        "matched_substrings": [
+          {
+            "length": 9,
+            "offset": 0
+          },
+          {
+            "length": 11,
+            "offset": 80
+          },
+          {
+            "length": 9,
+            "offset": 93
+          },
+          {
+            "length": 6,
+            "offset": 114
+          }
+        ],
+        "place_id": "ChIJNzXd2lEUrjsRsP6gZWDyrVk",
+        "reference": "ChIJNzXd2lEUrjsRsP6gZWDyrVk",
+        "structured_formatting": {
+          "main_text": "5th Block",
+          "main_text_matched_substrings": [
+            {
+              "length": 9,
+              "offset": 0
+            }
+          ],
+          "secondary_text": "Jyoti Nivas College Road, KHB Colony, Koramangala Industrial Layout, Koramangala, Bengaluru, Karnataka 560095, India",
+          "secondary_text_matched_substrings": [
+            {
+              "length": 11,
+              "offset": 69
+            },
+            {
+              "length": 9,
+              "offset": 82
+            },
+            {
+              "length": 6,
+              "offset": 103
+            }
+          ]
+        },
+        "terms": [
+          {
+            "offset": 0,
+            "value": "5th Block"
+          },
+          {
+            "offset": 11,
+            "value": "Jyoti Nivas College Road"
+          },
+          {
+            "offset": 37,
+            "value": "KHB Colony"
+          },
+          {
+            "offset": 49,
+            "value": "Koramangala Industrial Layout"
+          },
+          {
+            "offset": 80,
+            "value": "Koramangala"
+          },
+          {
+            "offset": 93,
+            "value": "Bengaluru"
+          },
+          {
+            "offset": 104,
+            "value": "Karnataka"
+          },
+          {
+            "offset": 114,
+            "value": "560095"
+          },
+          {
+            "offset": 122,
+            "value": "India"
+          }
+        ],
+        "types": [
+          "geocode",
+          "premise"
+        ]
+      }
+    ],
+    "status": "OK"
+  },
+  "place_details": {
+    "result": {
+      "address_components": [
+        {
+          "long_name": "WJP8+29P",
+          "short_name": "WJP8+29P",
+          "types": [
+            "plus_code"
+          ]
+        },
+        {
+          "long_name": "1st A Main Road",
+          "short_name": "1st A Main Rd",
+          "types": [
+            "route"
+          ]
+        },
+        {
+          "long_name": "KHB Colony",
+          "short_name": "KHB Colony",
+          "types": [
+            "neighborhood",
+            "political"
+          ]
+        },
+        {
+          "long_name": "5th Block",
+          "short_name": "5th Block",
+          "types": [
+            "political",
+            "sublocality",
+            "sublocality_level_2"
+          ]
+        },
+        {
+          "long_name": "Koramangala",
+          "short_name": "Koramangala",
+          "types": [
+            "political",
+            "sublocality",
+            "sublocality_level_1"
+          ]
+        },
+        {
+          "long_name": "Bengaluru",
+          "short_name": "Bengaluru",
+          "types": [
+            "locality",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Bengaluru Urban",
+          "short_name": "Bengaluru Urban",
+          "types": [
+            "administrative_area_level_3",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Bangalore Division",
+          "short_name": "Bangalore Division",
+          "types": [
+            "administrative_area_level_2",
+            "political"
+          ]
+        },
+        {
+          "long_name": "Karnataka",
+          "short_name": "KA",
+          "types": [
+            "administrative_area_level_1",
+            "political"
+          ]
+        },
+        {
+          "long_name": "India",
+          "short_name": "IN",
+          "types": [
+            "country",
+            "political"
+          ]
+        },
+        {
+          "long_name": "560095",
+          "short_name": "560095",
+          "types": [
+            "postal_code"
+          ]
+        }
+      ],
+      "formatted_address": "WJP8+29P, 1st A Main Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+      "geometry": {
+        "location": {
+          "lat": 12.9350872,
+          "lng": 77.6159662
+        },
+        "location_type": "ROOFTOP",
+        "viewport": {
+          "northeast": {
+            "lat": 12.9364323302915,
+            "lng": 77.61730953029151
+          },
+          "southwest": {
+            "lat": 12.9337343697085,
+            "lng": 77.6146115697085
+          }
+        }
+      },
+      "place_id": "ChIJES0iIwAVrjsRGA2pIPR2zXg",
+      "types": [
+        "establishment",
+        "food",
+        "point_of_interest"
+      ]
+    }
+  },
+  "serviceability": {
+    "data": {
+      "addressesData": {
+        "building": null,
+        "formatted_address": "Koramangala, 5th Block, Bengaluru",
+        "nearby_building": null,
+        "plus_code": {
+          "compound_code": "WJP8+29 Bengaluru, Karnataka, India",
+          "global_code": "7J4VWJP8+29"
+        },
+        "results": [
+          {
+            "address_components": [
+              {
+                "long_name": "WJP8+29P",
+                "short_name": "WJP8+29P",
+                "types": [
+                  "plus_code"
+                ]
+              },
+              {
+                "long_name": "1st A Main Road",
+                "short_name": "1st A Main Rd",
+                "types": [
+                  "route"
+                ]
+              },
+              {
+                "long_name": "KHB Colony",
+                "short_name": "KHB Colony",
+                "types": [
+                  "neighborhood",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "5th Block",
+                "short_name": "5th Block",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_2"
+                ]
+              },
+              {
+                "long_name": "Koramangala",
+                "short_name": "Koramangala",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_1"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "560095",
+                "short_name": "560095",
+                "types": [
+                  "postal_code"
+                ]
+              }
+            ],
+            "formatted_address": "WJP8+29P, 1st A Main Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 0,
+                  "lng": 0
+                },
+                "southwest": {
+                  "lat": 0,
+                  "lng": 0
+                }
+              },
+              "location": {
+                "lat": 12.9350872,
+                "lng": 77.6159662
+              },
+              "location_type": "ROOFTOP",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9364323302915,
+                  "lng": 77.61730953029151
+                },
+                "southwest": {
+                  "lat": 12.9337343697085,
+                  "lng": 77.6146115697085
+                }
+              }
+            },
+            "place_id": "ChIJES0iIwAVrjsRGA2pIPR2zXg",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "establishment",
+              "food",
+              "point_of_interest"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "20/A",
+                "short_name": "20/A",
+                "types": [
+                  "street_number"
+                ]
+              },
+              {
+                "long_name": "1st Main Road",
+                "short_name": "1st Main Rd",
+                "types": [
+                  "route"
+                ]
+              },
+              {
+                "long_name": "KHB Colony",
+                "short_name": "KHB Colony",
+                "types": [
+                  "neighborhood",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "5th Block",
+                "short_name": "5th Block",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_2"
+                ]
+              },
+              {
+                "long_name": "Koramangala",
+                "short_name": "Koramangala",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_1"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "560095",
+                "short_name": "560095",
+                "types": [
+                  "postal_code"
+                ]
+              }
+            ],
+            "formatted_address": "20/A, 1st Main Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 0,
+                  "lng": 0
+                },
+                "southwest": {
+                  "lat": 0,
+                  "lng": 0
+                }
+              },
+              "location": {
+                "lat": 12.9351079,
+                "lng": 77.6159739
+              },
+              "location_type": "ROOFTOP",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9364429302915,
+                  "lng": 77.6173020302915
+                },
+                "southwest": {
+                  "lat": 12.9337449697085,
+                  "lng": 77.61460406970849
+                }
+              }
+            },
+            "place_id": "ChIJzWmWMU4UrjsRwD77feJYdmw",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "street_address",
+              "subpremise"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "25",
+                "short_name": "25",
+                "types": [
+                  "street_number"
+                ]
+              },
+              {
+                "long_name": "Jyoti Nivas College Road",
+                "short_name": "Jyoti Nivas College Rd",
+                "types": [
+                  "route"
+                ]
+              },
+              {
+                "long_name": "KHB Colony",
+                "short_name": "KHB Colony",
+                "types": [
+                  "neighborhood",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "5th Block",
+                "short_name": "5th Block",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_2"
+                ]
+              },
+              {
+                "long_name": "Koramangala",
+                "short_name": "Koramangala",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_1"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "560095",
+                "short_name": "560095",
+                "types": [
+                  "postal_code"
+                ]
+              }
+            ],
+            "formatted_address": "25, Jyoti Nivas College Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 0,
+                  "lng": 0
+                },
+                "southwest": {
+                  "lat": 0,
+                  "lng": 0
+                }
+              },
+              "location": {
+                "lat": 12.9352001,
+                "lng": 77.615843
+              },
+              "location_type": "ROOFTOP",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9365284302915,
+                  "lng": 77.6171637802915
+                },
+                "southwest": {
+                  "lat": 12.9338304697085,
+                  "lng": 77.6144658197085
+                }
+              }
+            },
+            "place_id": "ChIJPeD_ME4UrjsRCkfuf-jX6RU",
+            "plus_code": {
+              "compound_code": "WJP8+38 Bengaluru, Karnataka, India",
+              "global_code": "7J4VWJP8+38"
+            },
+            "types": [
+              "street_address"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "Munnas Paradise",
+                "short_name": "Munnas Paradise",
+                "types": [
+                  "premise"
+                ]
+              },
+              {
+                "long_name": "KHB Colony",
+                "short_name": "KHB Colony",
+                "types": [
+                  "neighborhood",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "5th Block",
+                "short_name": "5th Block",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_2"
+                ]
+              },
+              {
+                "long_name": "Koramangala",
+                "short_name": "Koramangala",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_1"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "560095",
+                "short_name": "560095",
+                "types": [
+                  "postal_code"
+                ]
+              }
+            ],
+            "formatted_address": "Munnas Paradise, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 12.9354641,
+                  "lng": 77.61604799999999
+                },
+                "southwest": {
+                  "lat": 12.9352411,
+                  "lng": 77.6158067
+                }
+              },
+              "location": {
+                "lat": 12.9353527,
+                "lng": 77.6159103
+              },
+              "location_type": "ROOFTOP",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9367015802915,
+                  "lng": 77.6172663802915
+                },
+                "southwest": {
+                  "lat": 12.9340036197085,
+                  "lng": 77.61456841970848
+                }
+              }
+            },
+            "place_id": "ChIJPQs2MU4UrjsRsHKacJPkOEE",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "premise",
+              "street_address"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "122",
+                "short_name": "122",
+                "types": [
+                  "street_number"
+                ]
+              },
+              {
+                "long_name": "1st A cross Road",
+                "short_name": "1st A cross Rd",
+                "types": [
+                  "route"
+                ]
+              },
+              {
+                "long_name": "KHB Colony",
+                "short_name": "KHB Colony",
+                "types": [
+                  "neighborhood",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "5th Block",
+                "short_name": "5th Block",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_2"
+                ]
+              },
+              {
+                "long_name": "Koramangala",
+                "short_name": "Koramangala",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_1"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "560095",
+                "short_name": "560095",
+                "types": [
+                  "postal_code"
+                ]
+              }
+            ],
+            "formatted_address": "122, 1st A cross Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 0,
+                  "lng": 0
+                },
+                "southwest": {
+                  "lat": 0,
+                  "lng": 0
+                }
+              },
+              "location": {
+                "lat": 12.9351472,
+                "lng": 77.6158763
+              },
+              "location_type": "RANGE_INTERPOLATED",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9364961802915,
+                  "lng": 77.6172252802915
+                },
+                "southwest": {
+                  "lat": 12.9337982197085,
+                  "lng": 77.6145273197085
+                }
+              }
+            },
+            "place_id": "ElsxMjIsIDFzdCBBIGNyb3NzIFJkLCBLSEIgQ29sb255LCA1dGggQmxvY2ssIEtvcmFtYW5nYWxhLCBCZW5nYWx1cnUsIEthcm5hdGFrYSA1NjAwOTUsIEluZGlhIhoSGAoUChIJE0OwMU4UrjsRicEzOH-7Wi4Qeg",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "street_address"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "103",
+                "short_name": "103",
+                "types": [
+                  "street_number"
+                ]
+              },
+              {
+                "long_name": "1st A cross Road",
+                "short_name": "1st A cross Rd",
+                "types": [
+                  "route"
+                ]
+              },
+              {
+                "long_name": "KHB Colony",
+                "short_name": "KHB Colony",
+                "types": [
+                  "neighborhood",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "5th Block",
+                "short_name": "5th Block",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_2"
+                ]
+              },
+              {
+                "long_name": "Koramangala",
+                "short_name": "Koramangala",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_1"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "560095",
+                "short_name": "560095",
+                "types": [
+                  "postal_code"
+                ]
+              }
+            ],
+            "formatted_address": "103, 1st A cross Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 12.9351473,
+                  "lng": 77.61600399999999
+                },
+                "southwest": {
+                  "lat": 12.9349661,
+                  "lng": 77.6158762
+                }
+              },
+              "location": {
+                "lat": 12.93505670000775,
+                "lng": 77.61594010002315
+              },
+              "location_type": "GEOMETRIC_CENTER",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9364056802915,
+                  "lng": 77.61728908029151
+                },
+                "southwest": {
+                  "lat": 12.9337077197085,
+                  "lng": 77.6145911197085
+                }
+              }
+            },
+            "place_id": "ChIJE0OwMU4UrjsRiMEzOH-7Wi4",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "route"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "WJP8+29",
+                "short_name": "WJP8+29",
+                "types": [
+                  "plus_code"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              }
+            ],
+            "formatted_address": "WJP8+29 Bengaluru, Karnataka, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 12.935125,
+                  "lng": 77.616
+                },
+                "southwest": {
+                  "lat": 12.935,
+                  "lng": 77.615875
+                }
+              },
+              "location": {
+                "lat": 12.9350872,
+                "lng": 77.6159662
+              },
+              "location_type": "GEOMETRIC_CENTER",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9364114802915,
+                  "lng": 77.61728648029151
+                },
+                "southwest": {
+                  "lat": 12.9337135197085,
+                  "lng": 77.6145885197085
+                }
+              }
+            },
+            "place_id": "Egs3SjRWV0pQOCsyOSImOiQKCg3YvLUHFa5BQy4QChoUChIJbU60yXAWrjsR4E9-UejD3_g",
+            "plus_code": {
+              "compound_code": "WJP8+29 Bengaluru, Karnataka, India",
+              "global_code": "7J4VWJP8+29"
+            },
+            "types": [
+              "plus_code"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "Jyothi Nivas College",
+                "short_name": "Jyothi Nivas College",
+                "types": [
+                  "establishment",
+                  "point_of_interest",
+                  "transit_station"
+                ]
+              },
+              {
+                "long_name": "KHB Colony",
+                "short_name": "KHB Colony",
+                "types": [
+                  "neighborhood",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "7th Block",
+                "short_name": "7th Block",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_2"
+                ]
+              },
+              {
+                "long_name": "Koramangala",
+                "short_name": "Koramangala",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_1"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "560095",
+                "short_name": "560095",
+                "types": [
+                  "postal_code"
+                ]
+              }
+            ],
+            "formatted_address": "Jyothi Nivas College, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 0,
+                  "lng": 0
+                },
+                "southwest": {
+                  "lat": 0,
+                  "lng": 0
+                }
+              },
+              "location": {
+                "lat": 12.935543,
+                "lng": 77.61435399999999
+              },
+              "location_type": "GEOMETRIC_CENTER",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9368521302915,
+                  "lng": 77.61572383029151
+                },
+                "southwest": {
+                  "lat": 12.9341541697085,
+                  "lng": 77.61302586970851
+                }
+              }
+            },
+            "place_id": "ChIJbyoNEk4UrjsRw9FcuwRcAEQ",
+            "plus_code": {
+              "compound_code": "WJP7+6P Bengaluru, Karnataka, India",
+              "global_code": "7J4VWJP7+6P"
+            },
+            "types": [
+              "establishment",
+              "point_of_interest",
+              "transit_station"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "5th Block",
+                "short_name": "5th Block",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_2"
+                ]
+              },
+              {
+                "long_name": "Koramangala",
+                "short_name": "Koramangala",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_1"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru South",
+                "short_name": "Bengaluru South",
+                "types": [
+                  "administrative_area_level_4",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              }
+            ],
+            "formatted_address": "5th Block, Koramangala, Bengaluru, Karnataka, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 12.9382698,
+                  "lng": 77.62790559999999
+                },
+                "southwest": {
+                  "lat": 12.9305104,
+                  "lng": 77.6123661
+                }
+              },
+              "location": {
+                "lat": 12.9352156,
+                "lng": 77.6199608
+              },
+              "location_type": "APPROXIMATE",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9382698,
+                  "lng": 77.62790559999999
+                },
+                "southwest": {
+                  "lat": 12.9305104,
+                  "lng": 77.6123661
+                }
+              }
+            },
+            "place_id": "ChIJY114WUUUrjsRHmPxS5kmd1I",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_2"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "KHB Colony",
+                "short_name": "KHB Colony",
+                "types": [
+                  "neighborhood",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "5th Block",
+                "short_name": "5th Block",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_2"
+                ]
+              },
+              {
+                "long_name": "Koramangala",
+                "short_name": "Koramangala",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_1"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              }
+            ],
+            "formatted_address": "KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 12.9404589,
+                  "lng": 77.62497859999999
+                },
+                "southwest": {
+                  "lat": 12.932988,
+                  "lng": 77.61358109999999
+                }
+              },
+              "location": {
+                "lat": 12.9358189,
+                "lng": 77.6178125
+              },
+              "location_type": "APPROXIMATE",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9404589,
+                  "lng": 77.62497859999999
+                },
+                "southwest": {
+                  "lat": 12.932988,
+                  "lng": 77.61358109999999
+                }
+              }
+            },
+            "place_id": "ChIJUeCp_E8UrjsRvkwbKGsILEU",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "neighborhood",
+              "political"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "560095",
+                "short_name": "560095",
+                "types": [
+                  "postal_code"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              }
+            ],
+            "formatted_address": "Bengaluru, Karnataka 560095, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 12.9470351,
+                  "lng": 77.629024
+                },
+                "southwest": {
+                  "lat": 12.9302191,
+                  "lng": 77.61058709999999
+                }
+              },
+              "location": {
+                "lat": 12.938781,
+                "lng": 77.62067689999999
+              },
+              "location_type": "APPROXIMATE",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9470351,
+                  "lng": 77.629024
+                },
+                "southwest": {
+                  "lat": 12.9302191,
+                  "lng": 77.61058709999999
+                }
+              }
+            },
+            "place_id": "ChIJ6QyWb2kUrjsRTXut6nX0evo",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "postal_code"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "Koramangala",
+                "short_name": "Koramangala",
+                "types": [
+                  "political",
+                  "sublocality",
+                  "sublocality_level_1"
+                ]
+              },
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru South",
+                "short_name": "Bengaluru South",
+                "types": [
+                  "administrative_area_level_4",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              }
+            ],
+            "formatted_address": "Koramangala, Bengaluru, Karnataka, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 12.9517003,
+                  "lng": 77.6541309
+                },
+                "southwest": {
+                  "lat": 12.9209955,
+                  "lng": 77.610254
+                }
+              },
+              "location": {
+                "lat": 12.9352403,
+                "lng": 77.624532
+              },
+              "location_type": "APPROXIMATE",
+              "viewport": {
+                "northeast": {
+                  "lat": 12.9517003,
+                  "lng": 77.6541309
+                },
+                "southwest": {
+                  "lat": 12.9209955,
+                  "lng": 77.610254
+                }
+              }
+            },
+            "place_id": "ChIJLfyY2E4UrjsRVq4AjI7zgRY",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "political",
+              "sublocality",
+              "sublocality_level_1"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "Bengaluru",
+                "short_name": "Bengaluru",
+                "types": [
+                  "locality",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              }
+            ],
+            "formatted_address": "Bengaluru, Karnataka, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 13.1424635,
+                  "lng": 77.7840638
+                },
+                "southwest": {
+                  "lat": 12.8334905,
+                  "lng": 77.4598797
+                }
+              },
+              "location": {
+                "lat": 12.9628957,
+                "lng": 77.57754
+              },
+              "location_type": "APPROXIMATE",
+              "viewport": {
+                "northeast": {
+                  "lat": 13.1424635,
+                  "lng": 78.037506
+                },
+                "southwest": {
+                  "lat": 12.77901,
+                  "lng": 77.4598797
+                }
+              }
+            },
+            "place_id": "ChIJbU60yXAWrjsR4E9-UejD3_g",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "locality",
+              "political"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "Bengaluru Urban",
+                "short_name": "Bengaluru Urban",
+                "types": [
+                  "administrative_area_level_3",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              }
+            ],
+            "formatted_address": "Bengaluru Urban, Karnataka, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 13.2346761,
+                  "lng": 77.8372454
+                },
+                "southwest": {
+                  "lat": 12.6576674,
+                  "lng": 77.3255305
+                }
+              },
+              "location": {
+                "lat": 12.9629086,
+                "lng": 77.5775505
+              },
+              "location_type": "APPROXIMATE",
+              "viewport": {
+                "northeast": {
+                  "lat": 13.2346761,
+                  "lng": 77.8372454
+                },
+                "southwest": {
+                  "lat": 12.6576674,
+                  "lng": 77.3255305
+                }
+              }
+            },
+            "place_id": "ChIJ_Q7NCkQWrjsRn2yP7O-T8Fg",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "administrative_area_level_3",
+              "political"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "Bangalore Division",
+                "short_name": "Bangalore Division",
+                "types": [
+                  "administrative_area_level_2",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              }
+            ],
+            "formatted_address": "Bangalore Division, Karnataka, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 15.0362079,
+                  "lng": 78.5877024
+                },
+                "southwest": {
+                  "lat": 12.2406561,
+                  "lng": 74.62703189999999
+                }
+              },
+              "location": {
+                "lat": 13.733253,
+                "lng": 76.64127119999999
+              },
+              "location_type": "APPROXIMATE",
+              "viewport": {
+                "northeast": {
+                  "lat": 15.0362079,
+                  "lng": 78.5877024
+                },
+                "southwest": {
+                  "lat": 12.2406561,
+                  "lng": 74.62703189999999
+                }
+              }
+            },
+            "place_id": "ChIJkR0BH8wWrjsRgYRqfBrYW58",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "administrative_area_level_2",
+              "political"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "Karnataka",
+                "short_name": "KA",
+                "types": [
+                  "administrative_area_level_1",
+                  "political"
+                ]
+              },
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              }
+            ],
+            "formatted_address": "Karnataka, India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 18.4777265,
+                  "lng": 78.5877024
+                },
+                "southwest": {
+                  "lat": 11.5944707,
+                  "lng": 74.06625720000001
+                }
+              },
+              "location": {
+                "lat": 15.3172775,
+                "lng": 75.7138884
+              },
+              "location_type": "APPROXIMATE",
+              "viewport": {
+                "northeast": {
+                  "lat": 18.4777265,
+                  "lng": 78.5877024
+                },
+                "southwest": {
+                  "lat": 11.5944707,
+                  "lng": 74.06625720000001
+                }
+              }
+            },
+            "place_id": "ChIJj0i_N0xaozsR1Xx10YzS8UE",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "administrative_area_level_1",
+              "political"
+            ]
+          },
+          {
+            "address_components": [
+              {
+                "long_name": "India",
+                "short_name": "IN",
+                "types": [
+                  "country",
+                  "political"
+                ]
+              }
+            ],
+            "formatted_address": "India",
+            "geometry": {
+              "bounds": {
+                "northeast": {
+                  "lat": 35.6733149,
+                  "lng": 97.39535869999999
+                },
+                "southwest": {
+                  "lat": 6.4626999,
+                  "lng": 68.1097
+                }
+              },
+              "location": {
+                "lat": 20.593684,
+                "lng": 78.96288
+              },
+              "location_type": "APPROXIMATE",
+              "viewport": {
+                "northeast": {
+                  "lat": 35.6733149,
+                  "lng": 97.39535869999999
+                },
+                "southwest": {
+                  "lat": 6.4626999,
+                  "lng": 68.1097
+                }
+              }
+            },
+            "place_id": "ChIJkbeSa_BfYzARphNChaFPjNc",
+            "plus_code": {
+              "compound_code": "",
+              "global_code": ""
+            },
+            "types": [
+              "country",
+              "political"
+            ]
+          }
+        ],
+        "status": "OK"
+      },
+      "primary_store_meta": {
+        "eta_delta_threshold_in_mins": 25
+      },
+      "regionCoordinates": null,
+      "serviceable": true,
+      "stores": [
+        {
+          "cost": 1127.8423699910875,
+          "fulfilmentCost": 3383.5271099732627,
+          "geofence_area": null,
+          "isNightlyStore": false,
+          "serviceable": true,
+          "storeConstruct": "PRIMARY_STORE",
+          "storeId": "796c71f3-568e-4d6d-8767-87285ad4f23a"
+        },
+        {
+          "cost": 12621.87917239404,
+          "fulfilmentCost": 23596.91255154636,
+          "geofence_area": null,
+          "isNightlyStore": false,
+          "serviceable": true,
+          "storeConstruct": "SECONDARY_STORE",
+          "storeId": "843e630a-7896-462d-b7cf-712140483ed3"
+        },
+        {
+          "cost": 12621.87917239404,
+          "fulfilmentCost": 24121.288386025164,
+          "geofence_area": null,
+          "isNightlyStore": false,
+          "serviceable": true,
+          "storeConstruct": "TERTIARY_STORE",
+          "storeId": "83aac9aa-1afa-4758-a0a4-948e3720d4fc"
+        },
+        {
+          "cost": 12940.227029995425,
+          "fulfilmentCost": 27050.088675957904,
+          "geofence_area": null,
+          "isNightlyStore": false,
+          "serviceable": true,
+          "storeConstruct": "TERTIARY_STORE",
+          "storeId": "592ccd16-8648-49d7-b9cc-550635594751"
+        }
+      ]
+    },
+    "errors": []
+  }
+}

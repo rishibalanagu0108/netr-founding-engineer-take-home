@@ -21,6 +21,7 @@ from netr.zepto import (  # noqa: E402
     has_reached_end,
     load_curl_session,
     normalise_products,
+    read_csv,
     sanitise,
     write_csv,
 )
@@ -50,6 +51,7 @@ class ZeptoClientTests(unittest.TestCase):
   -H 'user-agent: Browser 1' \\
   -H 'authorization: must-not-be-loaded' \\
   -H 'cookie: aws-waf-token=temporary; location=store' \\
+  -H 'store_id: store-1' \\
   -H 'x-unrelated: ignored'"""
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "session.curl"
@@ -58,6 +60,7 @@ class ZeptoClientTests(unittest.TestCase):
 
         self.assertEqual("Browser 1", headers["user-agent"])
         self.assertEqual("aws-waf-token=temporary; location=store", headers["cookie"])
+        self.assertEqual("store-1", headers["store_id"])
         self.assertNotIn("authorization", headers)
         self.assertNotIn("x-unrelated", headers)
 
@@ -100,7 +103,7 @@ class ZeptoClientTests(unittest.TestCase):
         self.assertIn("search-federator-service", transport.calls[0][1])
         self.assertIn("user-search-service", transport.calls[1][1])
         self.assertEqual(
-            {"query": "protein bar", "mode": "TYPED", "pageNumber": 0},
+            {"query": "protein bar", "mode": "AUTOSUGGEST", "pageNumber": 0},
             json.loads(transport.calls[1][3]),
         )
 
@@ -134,6 +137,7 @@ class NormalisationTests(unittest.TestCase):
                         "inventory": {"availableQuantity": 7},
                         "position": 2,
                         "sessionId": "must-not-leak",
+                        "userSessionId": "also-must-not-leak",
                     }
                 },
                 {
@@ -212,6 +216,7 @@ class NormalisationTests(unittest.TestCase):
         clean = sanitise(self.raw)
         product = clean["layout"][0]["data"]
         self.assertEqual("[REDACTED]", product["sessionId"])
+        self.assertEqual("[REDACTED]", product["userSessionId"])
         self.assertEqual("Yoga Bar Protein Bar", product["name"])
 
     def test_pagination_uses_explicit_end_marker(self):
@@ -231,9 +236,11 @@ class NormalisationTests(unittest.TestCase):
             write_csv(path, rows)
             with path.open(newline="", encoding="utf-8") as handle:
                 written = list(csv.DictReader(handle))
+            restored = read_csv(path)
 
         self.assertEqual(list(CSV_COLUMNS), list(written[0]))
         self.assertEqual("Yoga Bar Protein Bar", written[0]["product"])
+        self.assertEqual(rows, restored)
 
 
 if __name__ == "__main__":

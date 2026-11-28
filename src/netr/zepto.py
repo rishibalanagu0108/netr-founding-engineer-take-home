@@ -71,22 +71,58 @@ SENSITIVE_KEY = re.compile(
     r"(^|_)(authorization|cookie|token|secret|password|session(_?id)?|device(_?id)?)(_|$)",
     re.IGNORECASE,
 )
+SENSITIVE_KEY_FRAGMENTS = (
+    "authorization",
+    "cookie",
+    "deviceid",
+    "password",
+    "secret",
+    "sessionid",
+    "token",
+)
 
 SESSION_HEADER_ALLOWLIST = frozenset(
     {
+        "accept",
         "accept-language",
+        "app_sub_platform",
         "appversion",
         "app_version",
+        "auth_from_cookie",
+        "auth_revamp_flow",
         "compatible-components",
+        "compatible_components",
         "cookie",
         "deviceid",
         "device_id",
+        "marketplace_type",
         "origin",
+        "platform",
+        "priority",
         "referer",
+        "request-signature",
+        "request_id",
+        "requestid",
+        "sec-ch-ua",
+        "sec-ch-ua-mobile",
+        "sec-ch-ua-platform",
+        "sec-fetch-dest",
+        "sec-fetch-mode",
+        "sec-fetch-site",
         "sessionid",
         "session_id",
+        "source",
+        "store_etas",
+        "store_id",
+        "store_ids",
+        "storeid",
+        "tenant",
         "user-agent",
+        "x-csrf-secret",
+        "x-timezone",
+        "x-widget-id",
         "x-without-bearer",
+        "x-xsrf-token",
     }
 )
 
@@ -348,7 +384,9 @@ class ZeptoClient:
         keyword: str,
         page_number: int,
     ) -> tuple[Any, HTTPResponse]:
-        params = {"query": keyword, "mode": "TYPED", "pageNumber": page_number}
+        # This is the mode sent by Zepto's web search page.  Despite its name,
+        # TYPED currently returns suggestion widgets without the product grid.
+        params = {"query": keyword, "mode": "AUTOSUGGEST", "pageNumber": page_number}
         try:
             return self.request_json(
                 "GET",
@@ -653,7 +691,11 @@ def sanitise(value: Any) -> Any:
         clean: dict[str, Any] = {}
         for key, child in value.items():
             key_text = str(key)
-            clean[key_text] = "[REDACTED]" if SENSITIVE_KEY.search(key_text) else sanitise(child)
+            compact_key = re.sub(r"[^a-z0-9]", "", key_text.lower())
+            sensitive = SENSITIVE_KEY.search(key_text) or any(
+                fragment in compact_key for fragment in SENSITIVE_KEY_FRAGMENTS
+            )
+            clean[key_text] = "[REDACTED]" if sensitive else sanitise(child)
         return clean
     if isinstance(value, list):
         return [sanitise(item) for item in value]
@@ -708,10 +750,34 @@ def load_curl_session(path: Path) -> dict[str, str]:
 def write_csv(path: Path, rows: Iterable[ProductRow]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=CSV_COLUMNS)
+        writer = csv.DictWriter(handle, fieldnames=CSV_COLUMNS, lineterminator="\n")
         writer.writeheader()
         for row in rows:
             writer.writerow(row.as_csv_row())
+
+
+def read_csv(path: Path) -> list[ProductRow]:
+    if not path.exists():
+        return []
+    rows: list[ProductRow] = []
+    with path.open(newline="", encoding="utf-8") as handle:
+        for row in csv.DictReader(handle):
+            rows.append(
+                ProductRow(
+                    locality=row[CSV_COLUMNS[0]],
+                    keyword=row[CSV_COLUMNS[1]],
+                    position=int(row[CSV_COLUMNS[2]]),
+                    product=row[CSV_COLUMNS[3]],
+                    brand=row[CSV_COLUMNS[4]],
+                    sponsored=row[CSV_COLUMNS[5]],
+                    price=row[CSV_COLUMNS[6]],
+                    in_stock=row[CSV_COLUMNS[7]],
+                    units_available=row[CSV_COLUMNS[8]],
+                    store_id=row[CSV_COLUMNS[9]],
+                    crawled_at=row[CSV_COLUMNS[10]],
+                )
+            )
+    return rows
 
 
 def _save_json(path: Path, value: Any) -> None:
@@ -753,14 +819,26 @@ def run_collection(
     max_pages: int = 50,
     request_delay: float = 0.75,
     raw_sample_limit: int = 6,
+    resume: bool = False,
 ) -> dict[str, Any]:
     configured = _location_config(location_config)
-    rows: list[ProductRow] = []
+    csv_path = output_dir / "zepto_search_results.csv"
+    rows = read_csv(csv_path) if resume else []
+    completed_scopes = {(row.locality, row.keyword) for row in rows}
     failures: list[dict[str, Any]] = []
-    samples_saved = 0
-    successful_scopes = 0
+    samples_saved = min(
+        len(list((output_dir / "raw").glob("*.json"))) if resume else 0,
+        raw_sample_limit,
+    )
+    successful_scopes = len(completed_scopes)
+    truncated_scopes = len(completed_scopes) if max_pages == 1 else 0
 
     for locality, location_query in LOCATIONS:
+        missing_keywords = [
+            keyword for keyword in KEYWORDS if (locality, keyword) not in completed_scopes
+        ]
+        if not missing_keywords:
+            continue
         context = configured.get(locality)
         try:
             if context is None:
@@ -775,9 +853,10 @@ def run_collection(
             failures.append({"locality": locality, "keyword": "*", "error": str(exc)})
             continue
 
-        for keyword in KEYWORDS:
+        for keyword in missing_keywords:
             scope_rows: list[ProductRow] = []
             try:
+                reached_end = False
                 for page_number in range(max_pages):
                     crawled_at = dt.datetime.now(dt.timezone.utc).isoformat()
                     response, _ = client.search_page(context, keyword, page_number)
@@ -789,6 +868,14 @@ def run_collection(
                         crawled_at=crawled_at,
                         position_offset=len(scope_rows),
                     )
+                    declared_page_count = _number(
+                        _find_first_value(response, {"pageProductCount", "page_product_count"})
+                    )
+                    if declared_page_count and not page_rows:
+                        raise ResponseShapeError(
+                            "Zepto declared products but none could be normalized; "
+                            "the response parser needs updating"
+                        )
                     if page_number == 0 and samples_saved < raw_sample_limit:
                         _save_json(
                             output_dir
@@ -799,13 +886,12 @@ def run_collection(
                         samples_saved += 1
                     scope_rows.extend(page_rows)
                     if has_reached_end(response, page_number, len(page_rows)):
+                        reached_end = True
                         break
                     if request_delay:
                         client.sleeper(request_delay)
-                else:
-                    raise ResponseShapeError(
-                        f"pagination exceeded {max_pages} pages for {locality!r} / {keyword!r}"
-                    )
+                if not reached_end:
+                    truncated_scopes += 1
                 rows.extend(scope_rows)
                 successful_scopes += 1
             except ZeptoError as exc:
@@ -813,7 +899,7 @@ def run_collection(
             if request_delay:
                 client.sleeper(request_delay)
 
-    write_csv(output_dir / "zepto_search_results.csv", rows)
+    write_csv(csv_path, rows)
     summary = {
         "chosen_brand": "Yoga Bar",
         "expected_scopes": len(LOCATIONS) * len(KEYWORDS),
@@ -821,6 +907,8 @@ def run_collection(
         "failed_scopes": len(failures),
         "rows": len(rows),
         "raw_samples": samples_saved,
+        "page_limit": max_pages,
+        "truncated_scopes": truncated_scopes,
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
         "failures": failures,
     }
@@ -842,7 +930,12 @@ def build_parser() -> argparse.ArgumentParser:
         type=Path,
         help="optional local JSON with verified coordinates, store ids, and store headers",
     )
-    parser.add_argument("--max-pages", type=int, default=50)
+    parser.add_argument(
+        "--max-pages",
+        type=int,
+        default=1,
+        help="pages per locality-keyword scope (default: 1 to respect Zepto rate limits)",
+    )
     parser.add_argument("--request-delay", type=float, default=0.75)
     parser.add_argument("--raw-samples", type=int, default=6)
     parser.add_argument("--timeout", type=float, default=20.0)
@@ -850,6 +943,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--session-curl",
         type=Path,
         help="local Chrome 'Copy as cURL' file; parsed but never executed",
+    )
+    parser.add_argument(
+        "--resume",
+        action="store_true",
+        help="preserve completed CSV scopes and fetch only missing locality-keyword pairs",
     )
     return parser
 
@@ -872,6 +970,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         max_pages=args.max_pages,
         request_delay=args.request_delay,
         raw_sample_limit=args.raw_samples,
+        resume=args.resume,
     )
     print(json.dumps(summary, indent=2))
     if summary["successful_scopes"] != summary["expected_scopes"]:

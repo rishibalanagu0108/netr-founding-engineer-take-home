@@ -1,0 +1,30 @@
+{
+  "task": "STAGE-1-ZEPTO",
+  "gate": "stage1-tests",
+  "kind": "command",
+  "attempt": "9aefa800-c816-4ac4-8b61-49d4a14deb10",
+  "command": "python -m unittest tests.test_zepto -v",
+  "started_at": "2026-11-28T09:47:17.245Z",
+  "observed_at": "2026-11-28T09:47:17.968Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "",
+  "stderr": "test_csv_has_assignment_columns (tests.test_zepto.NormalisationTests.test_csv_has_assignment_columns) ... ok\ntest_normalises_and_deduplicates_products (tests.test_zepto.NormalisationTests.test_normalises_and_deduplicates_products) ... ok\ntest_normalises_production_style_nested_product (tests.test_zepto.NormalisationTests.test_normalises_production_style_nested_product) ... ok\ntest_pagination_uses_explicit_end_marker (tests.test_zepto.NormalisationTests.test_pagination_uses_explicit_end_marker) ... ok\ntest_sanitises_nested_session_values (tests.test_zepto.NormalisationTests.test_sanitises_nested_session_values) ... ok\ntest_loads_allowlisted_headers_without_executing_curl (tests.test_zepto.ZeptoClientTests.test_loads_allowlisted_headers_without_executing_curl) ... ok\ntest_retries_are_bounded_and_honour_retry_after (tests.test_zepto.ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after) ... ok\ntest_search_falls_back_to_post_only_after_get_400 (tests.test_zepto.ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400) ... ok\ntest_waf_challenge_is_reported_without_retrying (tests.test_zepto.ZeptoClientTests.test_waf_challenge_is_reported_without_retrying) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.009s\n\nOK\n",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "43e01278fc8e638613ba88716256e9b3b1799d21",
+    "dirty": true
+  },
+  "source_hash": "769eb601f2dcbdfd681e116e04dba2c03613366681a6cf262fa0c06162e3dcdd",
+  "before_hash": "769eb601f2dcbdfd681e116e04dba2c03613366681a6cf262fa0c06162e3dcdd",
+  "config_hash": "d5ad0ba85a92969100ff8a9766cee3d32fbe05d401d7dde9eb53389f5cbbb71f",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "99466a67eb92da5ebfb71798c4a0e1c5eea66ff2a7b73a5187704b8f2701a98d"
+}
