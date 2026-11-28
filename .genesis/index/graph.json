@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "Netr_Founding_Engineer_Take_Home",
-  "revision": "62fb23a589f43adf709509f5fa6a8a4dbb05642b",
-  "sourceHash": "9e24f1f32852a23f57bd593a7c568acce5f73e2da7ecea5d1779832d2dea3526",
+  "revision": "d63a940a00b65930fe5785394a856304ab5f23ed",
+  "sourceHash": "4a3e923b0900a016c1ac2699b4574b7b0f476e518117ed74be7f73136264907b",
   "provenance": {
     "tool": "genesis-graphizer",
     "method": "static-analysis",
@@ -20,6 +20,36 @@
       "contentHash": "c902233d89b91d0847c7c5b3c89e2365f79e87b37292ba9e80beb4131a943983"
     },
     {
+      "id": "file:src/netr/cli.py",
+      "type": "file",
+      "label": "src/netr/cli.py",
+      "path": "src/netr/cli.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "a0011433d93975a56ca6085982de13ea973fe739e7931418eb66e4275f6185d5"
+    },
+    {
+      "id": "file:src/netr/db.py",
+      "type": "file",
+      "label": "src/netr/db.py",
+      "path": "src/netr/db.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "43f103a0819102df7b22740db99d2dc4311990fe2ad55d7f7e660743ea0988d0"
+    },
+    {
+      "id": "file:src/netr/quickshelf.py",
+      "type": "file",
+      "label": "src/netr/quickshelf.py",
+      "path": "src/netr/quickshelf.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "24ea4f91eaf2d1bb704bfad4af1cb0dca49ca437a1583edefa6fabe984733561"
+    },
+    {
       "id": "file:src/netr/zepto.py",
       "type": "file",
       "label": "src/netr/zepto.py",
@@ -30,6 +60,26 @@
       "contentHash": "28f6d0df66e54ff9c020774eb0daa3404eec67daf658dbfa6048423e7974a9b6"
     },
     {
+      "id": "file:tests/test_crawler_resume.py",
+      "type": "file",
+      "label": "tests/test_crawler_resume.py",
+      "path": "tests/test_crawler_resume.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "de42d2a150ea3c0f549173f5b470c24af18490f0a1149145f46054b609685209"
+    },
+    {
+      "id": "file:tests/test_foundation.py",
+      "type": "file",
+      "label": "tests/test_foundation.py",
+      "path": "tests/test_foundation.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "28720ef05c461ffd0143f4d17289967acaf205aac78b0233118c4a163242496a"
+    },
+    {
       "id": "file:tests/test_zepto.py",
       "type": "file",
       "label": "tests/test_zepto.py",
@@ -38,6 +88,33 @@
       "confidence": 1,
       "extractor": "filesystem",
       "contentHash": "25d12ae2d011388ca95611a6343a221218628d118ecc696b76e868c54f270f00"
+    },
+    {
+      "id": "package:pypi:netr",
+      "type": "package",
+      "label": "netr",
+      "ecosystem": "pypi",
+      "confidence": 0.85,
+      "extractor": "import",
+      "contentHash": "7ad812110bae67ff0735ef543b080be2130228f987a626da6c09280af7ed8ab0"
+    },
+    {
+      "id": "package:pypi:netr.cli",
+      "type": "package",
+      "label": "netr.cli",
+      "ecosystem": "pypi",
+      "confidence": 0.85,
+      "extractor": "import",
+      "contentHash": "a7a6db4e64e0f4429b8fb729a0f0455795a2ad77cbb97793008973e15cf8dfee"
+    },
+    {
+      "id": "package:pypi:netr.quickshelf",
+      "type": "package",
+      "label": "netr.quickshelf",
+      "ecosystem": "pypi",
+      "confidence": 0.85,
+      "extractor": "import",
+      "contentHash": "71dfe940657f65e42a2a244445096b902f4b8a1f47cc9b909226481535461ef2"
     },
     {
       "id": "package:pypi:netr.zepto",
@@ -182,6 +259,15 @@
       "confidence": 0.85,
       "extractor": "standard-library",
       "contentHash": "f52b26e517ed841cbc9f787de9a4e93dd61399e43f08d1824022098c980c25f2"
+    },
+    {
+      "id": "runtime:python:sqlite3",
+      "type": "runtime",
+      "label": "sqlite3",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "f6e23ec7339de058f541d44340d6972733f6db32bb2d1c41696df0e30af3c638"
     },
     {
       "id": "runtime:python:sys",
@@ -404,6 +490,342 @@
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "847e231862881c188dc3ca9b3d9cdf1707e2692a88dcf7a43eceb341ebeaef19"
+    },
+    {
+      "id": "symbol:src/netr/cli.py#function:build_parser",
+      "type": "symbol",
+      "kind": "function",
+      "name": "build_parser",
+      "label": "build_parser",
+      "path": "src/netr/cli.py",
+      "line": 81,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "25997e54b5517b60c920a4217b61fe55ebc4636930f07a3e80ba211277c8f136"
+    },
+    {
+      "id": "symbol:src/netr/cli.py#function:command_fetch_one",
+      "type": "symbol",
+      "kind": "function",
+      "name": "command_fetch_one",
+      "label": "command_fetch_one",
+      "path": "src/netr/cli.py",
+      "line": 39,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "31c467a5213378444b15e566705935510245b69c6848d2d3003e560e1b9c6ce4"
+    },
+    {
+      "id": "symbol:src/netr/cli.py#function:command_init",
+      "type": "symbol",
+      "kind": "function",
+      "name": "command_init",
+      "label": "command_init",
+      "path": "src/netr/cli.py",
+      "line": 25,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "0103b1b562472ffbf604955fee310f1dac214515a1dd7746732f901ac54e57d6"
+    },
+    {
+      "id": "symbol:src/netr/cli.py#function:command_status",
+      "type": "symbol",
+      "kind": "function",
+      "name": "command_status",
+      "label": "command_status",
+      "path": "src/netr/cli.py",
+      "line": 70,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b8c5c36bac6d594ea2ebd640b3e3b1cf9bbbecc3fa3ec6518936657ced830333"
+    },
+    {
+      "id": "symbol:src/netr/cli.py#function:crawl_days",
+      "type": "symbol",
+      "kind": "function",
+      "name": "crawl_days",
+      "label": "crawl_days",
+      "path": "src/netr/cli.py",
+      "line": 20,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "893d9e411ea919f6467c83063ed4d5a1f64f2e7362563c3ea4bae5ce7338b3cb"
+    },
+    {
+      "id": "symbol:src/netr/cli.py#function:main",
+      "type": "symbol",
+      "kind": "function",
+      "name": "main",
+      "label": "main",
+      "path": "src/netr/cli.py",
+      "line": 93,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "f583c61a40c09d3bfca9b3e6ef3e28a4f4dfaced58f9b895d0d76c0d77a8dd4c"
+    },
+    {
+      "id": "symbol:src/netr/db.py#function:claim_next_job",
+      "type": "symbol",
+      "kind": "function",
+      "name": "claim_next_job",
+      "label": "claim_next_job",
+      "path": "src/netr/db.py",
+      "line": 164,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "ef7eff6ba5226d219daa921204202397c9f4aecbd132744e68bffa71117a89e4"
+    },
+    {
+      "id": "symbol:src/netr/db.py#function:connect",
+      "type": "symbol",
+      "kind": "function",
+      "name": "connect",
+      "label": "connect",
+      "path": "src/netr/db.py",
+      "line": 80,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "2bcb37d471de92c7670c853af9aabe618e537065c83eb4c0478e280a53e685a2"
+    },
+    {
+      "id": "symbol:src/netr/db.py#function:create_initial_jobs",
+      "type": "symbol",
+      "kind": "function",
+      "name": "create_initial_jobs",
+      "label": "create_initial_jobs",
+      "path": "src/netr/db.py",
+      "line": 127,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "0d18ba1a55c63cb8de9fd64505496c5c3da3b00de1f0944b6c585400cf8abcd8"
+    },
+    {
+      "id": "symbol:src/netr/db.py#function:fail_job",
+      "type": "symbol",
+      "kind": "function",
+      "name": "fail_job",
+      "label": "fail_job",
+      "path": "src/netr/db.py",
+      "line": 296,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "d34632858b7c74966f17701129e35226b8d74aafa49c4e534d52381a471ea2a1"
+    },
+    {
+      "id": "symbol:src/netr/db.py#function:init_schema",
+      "type": "symbol",
+      "kind": "function",
+      "name": "init_schema",
+      "label": "init_schema",
+      "path": "src/netr/db.py",
+      "line": 91,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "315b02d9bca56f7d332dce003359e5db02c63c930cecaf7d514703a99b57ca57"
+    },
+    {
+      "id": "symbol:src/netr/db.py#function:record_response",
+      "type": "symbol",
+      "kind": "function",
+      "name": "record_response",
+      "label": "record_response",
+      "path": "src/netr/db.py",
+      "line": 203,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "69df782b9d31dc9c3bf695043dec851cbc3b66ec102fadec22956246ac823e67"
+    },
+    {
+      "id": "symbol:src/netr/db.py#function:recover_running_jobs",
+      "type": "symbol",
+      "kind": "function",
+      "name": "recover_running_jobs",
+      "label": "recover_running_jobs",
+      "path": "src/netr/db.py",
+      "line": 150,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "f590a7c009f97c740f493ceab2bb2ee1eccf4019727f0b9f09a37635fde13508"
+    },
+    {
+      "id": "symbol:src/netr/db.py#function:save_discovery",
+      "type": "symbol",
+      "kind": "function",
+      "name": "save_discovery",
+      "label": "save_discovery",
+      "path": "src/netr/db.py",
+      "line": 95,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "1914e850416b3df851e0fd7f89e2574413f3df17a705885f81eace505a35e997"
+    },
+    {
+      "id": "symbol:src/netr/db.py#function:status_counts",
+      "type": "symbol",
+      "kind": "function",
+      "name": "status_counts",
+      "label": "status_counts",
+      "path": "src/netr/db.py",
+      "line": 308,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "addb3170a182b31a142de8a53f6dbd8e879b6cd98dd7b50a1b04e307b4dffe43"
+    },
+    {
+      "id": "symbol:src/netr/db.py#function:utc_now",
+      "type": "symbol",
+      "kind": "function",
+      "name": "utc_now",
+      "label": "utc_now",
+      "path": "src/netr/db.py",
+      "line": 76,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "7570bd2018447a05d9bc8ec87588c842fc22df31fcb59bc425ba835a9021c86c"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#class:HTTPResponse",
+      "type": "symbol",
+      "kind": "class",
+      "name": "HTTPResponse",
+      "label": "HTTPResponse",
+      "path": "src/netr/quickshelf.py",
+      "line": 31,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "071b3d72f79999922960b1a64ed2ac17ef18b8dd47a14d83dbf0e09913a2a470"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#class:QuickShelfClient",
+      "type": "symbol",
+      "kind": "class",
+      "name": "QuickShelfClient",
+      "label": "QuickShelfClient",
+      "path": "src/netr/quickshelf.py",
+      "line": 61,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "d49f8bdf436df26b89dca1fe035e6fb6336aab731a144d6ac94df9af19b9a0e9"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#class:QuickShelfError",
+      "type": "symbol",
+      "kind": "class",
+      "name": "QuickShelfError",
+      "label": "QuickShelfError",
+      "path": "src/netr/quickshelf.py",
+      "line": 15,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "6221e67b80bf699696612133a4d8a7aad3ee41b66f4db5cca35258c57dc5ba3c"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#class:QuickShelfHTTPError",
+      "type": "symbol",
+      "kind": "class",
+      "name": "QuickShelfHTTPError",
+      "label": "QuickShelfHTTPError",
+      "path": "src/netr/quickshelf.py",
+      "line": 19,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "0e524b43b3c9e5fdc2e12fabacef989c4fa786bd153d5b9dd4a92f89af8f7bb8"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#class:QuickShelfShapeError",
+      "type": "symbol",
+      "kind": "class",
+      "name": "QuickShelfShapeError",
+      "label": "QuickShelfShapeError",
+      "path": "src/netr/quickshelf.py",
+      "line": 26,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "ebdd277dba8fecd597246c0fb0a244d7efcd001f81ca1b76dc313783408c1845"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#function:_transport",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_transport",
+      "label": "_transport",
+      "path": "src/netr/quickshelf.py",
+      "line": 42,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "94196a50c6df0dd14dce30ed8e5855e9f222ae6f9c30946afa2255c38d46539d"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.__init__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QuickShelfClient.__init__",
+      "label": "QuickShelfClient.__init__",
+      "path": "src/netr/quickshelf.py",
+      "line": 62,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "0d0ff90d7002f9d014c6d6f682ba13030fbd277cf4896d242070807d75db4a83"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#function:QuickShelfClient._request",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QuickShelfClient._request",
+      "label": "QuickShelfClient._request",
+      "path": "src/netr/quickshelf.py",
+      "line": 86,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "4ea14abce073db95786fa6c08d328f4233d478f29d98e1772f6055b0d3db2cca"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.discover",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QuickShelfClient.discover",
+      "label": "QuickShelfClient.discover",
+      "path": "src/netr/quickshelf.py",
+      "line": 127,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "908f9985d45e98fe2d56d561adb25866ca26d6c19ae83c8420ad638ce9321c5e"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QuickShelfClient.fetch_search",
+      "label": "QuickShelfClient.fetch_search",
+      "path": "src/netr/quickshelf.py",
+      "line": 134,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "7fc3d412278ef8c79cd97eb1a1bd7301fae0e0690f6f38257776fae8b9d2c00b"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QuickShelfClient.get_json",
+      "label": "QuickShelfClient.get_json",
+      "path": "src/netr/quickshelf.py",
+      "line": 95,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "3efd53b0dacf95ef912f1a0ee93c9a643f90a4a872a718956a615338e3fb2e43"
+    },
+    {
+      "id": "symbol:src/netr/quickshelf.py#function:QuickShelfHTTPError.__init__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QuickShelfHTTPError.__init__",
+      "label": "QuickShelfHTTPError.__init__",
+      "path": "src/netr/quickshelf.py",
+      "line": 20,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "f20b7c0a022feaecb14a9a34bac100a91b2769169b5568515e116233778a8aad"
     },
     {
       "id": "symbol:src/netr/zepto.py#class:HTTPResponse",
@@ -934,6 +1356,318 @@
       "contentHash": "20689c3277f1db41d27e029d2c699cbeaaa9ea5ed369589ea9200eaf1bc0ab3c"
     },
     {
+      "id": "symbol:tests/test_crawler_resume.py#class:CrawlerResumeTests",
+      "type": "symbol",
+      "kind": "class",
+      "name": "CrawlerResumeTests",
+      "label": "CrawlerResumeTests",
+      "path": "tests/test_crawler_resume.py",
+      "line": 66,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b6c766f91a1da352063ccf69b0be3741f6d78a36d967368bcaf2a7d8e96f8419"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#class:FakeClock",
+      "type": "symbol",
+      "kind": "class",
+      "name": "FakeClock",
+      "label": "FakeClock",
+      "path": "tests/test_crawler_resume.py",
+      "line": 53,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "261b727eee5f8e0de40e68e437d9cc7bd07755a6cee15511254712888b140f61"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.setUp",
+      "type": "symbol",
+      "kind": "function",
+      "name": "CrawlerResumeTests.setUp",
+      "label": "CrawlerResumeTests.setUp",
+      "path": "tests/test_crawler_resume.py",
+      "line": 67,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "366d296525c826fb298b10a3e643b5760d4570f44f50c18a2f386e02bbf17d85"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.tearDown",
+      "type": "symbol",
+      "kind": "function",
+      "name": "CrawlerResumeTests.tearDown",
+      "label": "CrawlerResumeTests.tearDown",
+      "path": "tests/test_crawler_resume.py",
+      "line": 74,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "a4cb85724cfbfe380bf18b8b67e05c90413b4a546c6102f13e145b24d5516636"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests",
+      "type": "symbol",
+      "kind": "function",
+      "name": "CrawlerResumeTests.test_client_spaces_requests",
+      "label": "CrawlerResumeTests.test_client_spaces_requests",
+      "path": "tests/test_crawler_resume.py",
+      "line": 116,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "bd03f519646c22215280a6a504b9e9d3fc211a80b8ff64272ec60ce16e5aa229"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
+      "type": "symbol",
+      "kind": "function",
+      "name": "CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
+      "label": "CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
+      "path": "tests/test_crawler_resume.py",
+      "line": 131,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b44d039c7f29a2e713b59abd2cecc80c07bac68025249ef70aee30f9c3a6f0de"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
+      "type": "symbol",
+      "kind": "function",
+      "name": "CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
+      "label": "CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
+      "path": "tests/test_crawler_resume.py",
+      "line": 134,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "66ba6e6ceb7686f71118722c0e5512a672d17de690f7f4a415beb48f3939a829"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
+      "type": "symbol",
+      "kind": "function",
+      "name": "CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
+      "label": "CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
+      "path": "tests/test_crawler_resume.py",
+      "line": 78,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "335ea1e139163f668813079b40ebf1c36781fcc942096847176a70a3ff719904"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds.always_fails",
+      "type": "symbol",
+      "kind": "function",
+      "name": "CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds.always_fails",
+      "label": "CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds.always_fails",
+      "path": "tests/test_crawler_resume.py",
+      "line": 100,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "ef8a8f2984a1934b3a11bf88ee6380b2a2a982438751ad499371f599174f0c76"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:FakeClock.__call__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FakeClock.__call__",
+      "label": "FakeClock.__call__",
+      "path": "tests/test_crawler_resume.py",
+      "line": 58,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "e4bf99d6c10e0261e2a68ceec2eaa89d8a962241caae76c9172adb897f329464"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:FakeClock.__init__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FakeClock.__init__",
+      "label": "FakeClock.__init__",
+      "path": "tests/test_crawler_resume.py",
+      "line": 54,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "77dfdb421aa6a3a6443295edd6951735a4ac117ee8af1db9bd704618c0f7b814"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FakeClock.sleep",
+      "label": "FakeClock.sleep",
+      "path": "tests/test_crawler_resume.py",
+      "line": 61,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "7b83dee7f3e8615253ea7172d1e3825d8b62e4dd275e4a519c3719aef70a4f78"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:response",
+      "type": "symbol",
+      "kind": "function",
+      "name": "response",
+      "label": "response",
+      "path": "tests/test_crawler_resume.py",
+      "line": 26,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "ae2e781083fc5885ff2cad54180f1ad00a6419b91aad85092e066ea87ec157ac"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:search_payload",
+      "type": "symbol",
+      "kind": "function",
+      "name": "search_payload",
+      "label": "search_payload",
+      "path": "tests/test_crawler_resume.py",
+      "line": 30,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "f434759be41d1804a88142e4f3f58835758375f9d53fa0b121ac3d97090863cd"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#class:FakeTransport",
+      "type": "symbol",
+      "kind": "class",
+      "name": "FakeTransport",
+      "label": "FakeTransport",
+      "path": "tests/test_foundation.py",
+      "line": 33,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "34f78a1da10808614320e99ffd904e99e572578b624e2616facb0ddd4a60655b"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#class:FoundationTests",
+      "type": "symbol",
+      "kind": "class",
+      "name": "FoundationTests",
+      "label": "FoundationTests",
+      "path": "tests/test_foundation.py",
+      "line": 81,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "307faf022e9e4ea33d508e50fcc63c94d176387255a388972c9b9c4ed1bf0416"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#function:FakeTransport.__call__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FakeTransport.__call__",
+      "label": "FakeTransport.__call__",
+      "path": "tests/test_foundation.py",
+      "line": 37,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "46579cb1ed85aa6c96015f63d6c96a01b3a250fc4825781af99b626f90e75ab7"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#function:FakeTransport.__init__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FakeTransport.__init__",
+      "label": "FakeTransport.__init__",
+      "path": "tests/test_foundation.py",
+      "line": 34,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "fde1d5a183bdb0c1091416904c763deebcfe47d4059d8ab91675f32439160417"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#function:FoundationTests.prepare_jobs",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FoundationTests.prepare_jobs",
+      "label": "FoundationTests.prepare_jobs",
+      "path": "tests/test_foundation.py",
+      "line": 93,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "3a8767bed44fb109e13aa3ca4ad0d74feedc42f60647263dec44bcac3d50aae2"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#function:FoundationTests.setUp",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FoundationTests.setUp",
+      "label": "FoundationTests.setUp",
+      "path": "tests/test_foundation.py",
+      "line": 82,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "6ff4bda01ab1bf078e3e2a0fc886fdffd30c5b3efde9d006e5a2b5d1aed819bc"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#function:FoundationTests.tearDown",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FoundationTests.tearDown",
+      "label": "FoundationTests.tearDown",
+      "path": "tests/test_foundation.py",
+      "line": 89,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "227754a67bc6f0aefa558fea54e659c3ada615ad00d040a26c80ca323369c801"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#function:FoundationTests.test_discovery_creates_all_initial_jobs_idempotently",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FoundationTests.test_discovery_creates_all_initial_jobs_idempotently",
+      "label": "FoundationTests.test_discovery_creates_all_initial_jobs_idempotently",
+      "path": "tests/test_foundation.py",
+      "line": 98,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "cb51a12754db8756e01ddcaaee75144001102685d3d6f69f8b78a68a03223014"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#function:FoundationTests.test_interrupted_job_is_recovered_without_duplicate_work",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FoundationTests.test_interrupted_job_is_recovered_without_duplicate_work",
+      "label": "FoundationTests.test_interrupted_job_is_recovered_without_duplicate_work",
+      "path": "tests/test_foundation.py",
+      "line": 124,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "7ceea4e2ae32d869f3c6bafd13bfcb5daa640ae4a6c9631a7003abe3d9d66e82"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#function:FoundationTests.test_one_fetch_cycle_commits_job_and_results_together",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FoundationTests.test_one_fetch_cycle_commits_job_and_results_together",
+      "label": "FoundationTests.test_one_fetch_cycle_commits_job_and_results_together",
+      "path": "tests/test_foundation.py",
+      "line": 136,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "3838fa2cf98f93ad252efa103d1e8d3c756c67a06d6178d86f806be61238340e"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#function:FoundationTests.test_response_storage_is_idempotent",
+      "type": "symbol",
+      "kind": "function",
+      "name": "FoundationTests.test_response_storage_is_idempotent",
+      "label": "FoundationTests.test_response_storage_is_idempotent",
+      "path": "tests/test_foundation.py",
+      "line": 108,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "0dd165aae0e88b495425b73bb8fb4bbb4fae89b9be7cac02a66b7a05c1345873"
+    },
+    {
+      "id": "symbol:tests/test_foundation.py#function:response",
+      "type": "symbol",
+      "kind": "function",
+      "name": "response",
+      "label": "response",
+      "path": "tests/test_foundation.py",
+      "line": 29,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "ae2e781083fc5885ff2cad54180f1ad00a6419b91aad85092e066ea87ec157ac"
+    },
+    {
       "id": "symbol:tests/test_zepto.py#class:NormalisationTests",
       "type": "symbol",
       "kind": "class",
@@ -1124,6 +1858,14 @@
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "1926210c5a947b0728c927d4f1e58641a329dbf3706b994adf52db137102b538"
+    },
+    {
+      "id": "unresolved:src/netr/cli.py:.",
+      "type": "unresolved",
+      "label": ".",
+      "confidence": 0.4,
+      "extractor": "import",
+      "contentHash": "10e384785d89fa1a9440246b901bc36997eb32a4a3a385925429adaa6c9ce7b1"
     }
   ],
   "edges": [
@@ -1149,6 +1891,426 @@
       "type": "calls",
       "source": "symbol:quickshelf_mock.py#function:H.do_GET",
       "target": "symbol:quickshelf_mock.py#function:serp",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:quickshelf_mock.py#function:H.do_GET",
+      "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_fetch_one",
+      "target": "symbol:src/netr/db.py#function:claim_next_job",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:claim_next_job"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_fetch_one",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_fetch_one",
+      "target": "symbol:src/netr/db.py#function:fail_job",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:fail_job"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_fetch_one",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_fetch_one",
+      "target": "symbol:src/netr/db.py#function:record_response",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:record_response"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_fetch_one",
+      "target": "symbol:src/netr/db.py#function:recover_running_jobs",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:recover_running_jobs"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_fetch_one",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfClient",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 0.7,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_fetch_one",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_init",
+      "target": "symbol:src/netr/cli.py#function:crawl_days",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_init",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_init",
+      "target": "symbol:src/netr/db.py#function:create_initial_jobs",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:create_initial_jobs"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_init",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_init",
+      "target": "symbol:src/netr/db.py#function:save_discovery",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:save_discovery"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_init",
+      "target": "symbol:src/netr/db.py#function:status_counts",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:status_counts"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_init",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfClient",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 0.7,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_init",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.discover",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.discover"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_status",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_status",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_status",
+      "target": "symbol:src/netr/db.py#function:status_counts",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:status_counts"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:main",
+      "target": "symbol:src/netr/cli.py#function:build_parser",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/db.py#function:claim_next_job",
+      "target": "symbol:src/netr/db.py#function:utc_now",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/db.py#function:connect",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/db.py#function:create_initial_jobs",
+      "target": "symbol:src/netr/db.py#function:utc_now",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/db.py#function:fail_job",
+      "target": "symbol:src/netr/db.py#function:utc_now",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/db.py#function:record_response",
+      "target": "symbol:src/netr/db.py#function:utc_now",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/db.py#function:recover_running_jobs",
+      "target": "symbol:src/netr/db.py#function:utc_now",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:_transport",
+      "target": "symbol:src/netr/quickshelf.py#class:HTTPResponse",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:_transport",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfHTTPError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient._request",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient._request",
+      "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.discover",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfShapeError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.discover",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfShapeError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfHTTPError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfShapeError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient._request",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json",
+      "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfHTTPError.__init__",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfHTTPError.__init__",
       "tier": "proven",
       "resolved": true,
       "confidence": 1,
@@ -1678,6 +2840,18 @@
     },
     {
       "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
       "source": "symbol:src/netr/zepto.py#function:ZeptoClient.resolve_location",
       "target": "symbol:src/netr/zepto.py#class:ResponseShapeError",
       "tier": "proven",
@@ -1746,6 +2920,545 @@
       "tier": "proven",
       "resolved": true,
       "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.setUp",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.setUp",
+      "target": "symbol:src/netr/db.py#function:create_initial_jobs",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:create_initial_jobs"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.setUp",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.setUp",
+      "target": "symbol:src/netr/db.py#function:save_discovery",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:save_discovery"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfClient",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#class:QuickShelfClient"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests",
+      "target": "symbol:tests/test_crawler_resume.py#class:FakeClock",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests",
+      "target": "symbol:tests/test_crawler_resume.py#function:response",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
+      "target": "symbol:src/netr/db.py#function:claim_next_job",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:claim_next_job"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
+      "target": "symbol:src/netr/db.py#function:record_response",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:record_response"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
+      "target": "symbol:src/netr/db.py#function:recover_running_jobs",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:recover_running_jobs"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
+      "target": "symbol:src/netr/db.py#function:status_counts",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:status_counts"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfClient",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#class:QuickShelfClient"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
+      "target": "symbol:tests/test_crawler_resume.py#function:response",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
+      "target": "symbol:tests/test_crawler_resume.py#function:search_payload",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfClient",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#class:QuickShelfClient"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
+      "target": "symbol:tests/test_crawler_resume.py#class:FakeClock",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
+      "target": "symbol:tests/test_crawler_resume.py#function:response",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds.always_fails",
+      "target": "symbol:tests/test_crawler_resume.py#function:response",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:response",
+      "target": "symbol:src/netr/quickshelf.py#class:HTTPResponse",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#class:HTTPResponse",
+        "symbol:src/netr/zepto.py#class:HTTPResponse"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FakeTransport.__call__",
+      "target": "symbol:tests/test_foundation.py#function:response",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.prepare_jobs",
+      "target": "symbol:src/netr/cli.py#function:crawl_days",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/cli.py#function:crawl_days"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.prepare_jobs",
+      "target": "symbol:src/netr/db.py#function:create_initial_jobs",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:create_initial_jobs"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.prepare_jobs",
+      "target": "symbol:src/netr/db.py#function:save_discovery",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:save_discovery"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.prepare_jobs",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.discover",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.discover"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.setUp",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.setUp",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.setUp",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfClient",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#class:QuickShelfClient"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.setUp",
+      "target": "symbol:tests/test_foundation.py#class:FakeTransport",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_discovery_creates_all_initial_jobs_idempotently",
+      "target": "symbol:src/netr/cli.py#function:crawl_days",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/cli.py#function:crawl_days"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_discovery_creates_all_initial_jobs_idempotently",
+      "target": "symbol:src/netr/db.py#function:create_initial_jobs",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:create_initial_jobs"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_discovery_creates_all_initial_jobs_idempotently",
+      "target": "symbol:src/netr/db.py#function:status_counts",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:status_counts"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_discovery_creates_all_initial_jobs_idempotently",
+      "target": "symbol:tests/test_foundation.py#function:FoundationTests.prepare_jobs",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_interrupted_job_is_recovered_without_duplicate_work",
+      "target": "symbol:src/netr/db.py#function:claim_next_job",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:claim_next_job"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_interrupted_job_is_recovered_without_duplicate_work",
+      "target": "symbol:src/netr/db.py#function:recover_running_jobs",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:recover_running_jobs"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_interrupted_job_is_recovered_without_duplicate_work",
+      "target": "symbol:tests/test_foundation.py#function:FoundationTests.prepare_jobs",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_one_fetch_cycle_commits_job_and_results_together",
+      "target": "symbol:src/netr/db.py#function:claim_next_job",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:claim_next_job"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_one_fetch_cycle_commits_job_and_results_together",
+      "target": "symbol:src/netr/db.py#function:record_response",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:record_response"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_one_fetch_cycle_commits_job_and_results_together",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_one_fetch_cycle_commits_job_and_results_together",
+      "target": "symbol:tests/test_foundation.py#function:FoundationTests.prepare_jobs",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_response_storage_is_idempotent",
+      "target": "symbol:src/netr/db.py#function:claim_next_job",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:claim_next_job"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_response_storage_is_idempotent",
+      "target": "symbol:src/netr/db.py#function:record_response",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:record_response"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_response_storage_is_idempotent",
+      "target": "symbol:src/netr/db.py#function:status_counts",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:status_counts"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_response_storage_is_idempotent",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:FoundationTests.test_response_storage_is_idempotent",
+      "target": "symbol:tests/test_foundation.py#function:FoundationTests.prepare_jobs",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_foundation.py#function:response",
+      "target": "symbol:src/netr/quickshelf.py#class:HTTPResponse",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#class:HTTPResponse",
+        "symbol:src/netr/zepto.py#class:HTTPResponse"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
       "extractor": "python-stdlib-ast-calls"
     },
     {
@@ -1835,9 +3548,10 @@
     {
       "type": "calls",
       "source": "symbol:tests/test_zepto.py#function:response",
-      "target": "symbol:src/netr/zepto.py#class:HTTPResponse",
+      "target": "symbol:src/netr/quickshelf.py#class:HTTPResponse",
       "tier": "ambiguous",
       "candidates": [
+        "symbol:src/netr/quickshelf.py#class:HTTPResponse",
         "symbol:src/netr/zepto.py#class:HTTPResponse"
       ],
       "resolved": false,
@@ -1967,9 +3681,10 @@
     {
       "type": "calls",
       "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_waf_challenge_is_reported_without_retrying",
-      "target": "symbol:src/netr/zepto.py#class:HTTPResponse",
+      "target": "symbol:src/netr/quickshelf.py#class:HTTPResponse",
       "tier": "ambiguous",
       "candidates": [
+        "symbol:src/netr/quickshelf.py#class:HTTPResponse",
         "symbol:src/netr/zepto.py#class:HTTPResponse"
       ],
       "resolved": false,
@@ -2104,6 +3819,258 @@
       "source": "file:quickshelf_mock.py",
       "target": "symbol:quickshelf_mock.py#function:serp",
       "line": 69,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/cli.py",
+      "target": "symbol:src/netr/cli.py#function:build_parser",
+      "line": 81,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/cli.py",
+      "target": "symbol:src/netr/cli.py#function:command_fetch_one",
+      "line": 39,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/cli.py",
+      "target": "symbol:src/netr/cli.py#function:command_init",
+      "line": 25,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/cli.py",
+      "target": "symbol:src/netr/cli.py#function:command_status",
+      "line": 70,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/cli.py",
+      "target": "symbol:src/netr/cli.py#function:crawl_days",
+      "line": 20,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/cli.py",
+      "target": "symbol:src/netr/cli.py#function:main",
+      "line": 93,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/db.py",
+      "target": "symbol:src/netr/db.py#function:claim_next_job",
+      "line": 164,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/db.py",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "line": 80,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/db.py",
+      "target": "symbol:src/netr/db.py#function:create_initial_jobs",
+      "line": 127,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/db.py",
+      "target": "symbol:src/netr/db.py#function:fail_job",
+      "line": 296,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/db.py",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "line": 91,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/db.py",
+      "target": "symbol:src/netr/db.py#function:record_response",
+      "line": 203,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/db.py",
+      "target": "symbol:src/netr/db.py#function:recover_running_jobs",
+      "line": 150,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/db.py",
+      "target": "symbol:src/netr/db.py#function:save_discovery",
+      "line": 95,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/db.py",
+      "target": "symbol:src/netr/db.py#function:status_counts",
+      "line": 308,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/db.py",
+      "target": "symbol:src/netr/db.py#function:utc_now",
+      "line": 76,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#class:HTTPResponse",
+      "line": 31,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfClient",
+      "line": 61,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfError",
+      "line": 15,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfHTTPError",
+      "line": 19,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfShapeError",
+      "line": 26,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#function:_transport",
+      "line": 42,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.__init__",
+      "line": 62,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient._request",
+      "line": 86,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.discover",
+      "line": 127,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+      "line": 134,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json",
+      "line": 95,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfHTTPError.__init__",
+      "line": 20,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -2506,6 +4473,240 @@
     },
     {
       "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#class:CrawlerResumeTests",
+      "line": 66,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#class:FakeClock",
+      "line": 53,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.setUp",
+      "line": 67,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.tearDown",
+      "line": 74,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests",
+      "line": 116,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
+      "line": 131,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
+      "line": 134,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
+      "line": 78,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds.always_fails",
+      "line": 100,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.__call__",
+      "line": 58,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.__init__",
+      "line": 54,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep",
+      "line": 61,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:response",
+      "line": 26,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:search_payload",
+      "line": 30,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#class:FakeTransport",
+      "line": 33,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#class:FoundationTests",
+      "line": 81,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#function:FakeTransport.__call__",
+      "line": 37,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#function:FakeTransport.__init__",
+      "line": 34,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#function:FoundationTests.prepare_jobs",
+      "line": 93,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#function:FoundationTests.setUp",
+      "line": 82,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#function:FoundationTests.tearDown",
+      "line": 89,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#function:FoundationTests.test_discovery_creates_all_initial_jobs_idempotently",
+      "line": 98,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#function:FoundationTests.test_interrupted_job_is_recovered_without_duplicate_work",
+      "line": 124,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#function:FoundationTests.test_one_fetch_cycle_commits_job_and_results_together",
+      "line": 136,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#function:FoundationTests.test_response_storage_is_idempotent",
+      "line": 108,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_foundation.py",
+      "target": "symbol:tests/test_foundation.py#function:response",
+      "line": 29,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
       "source": "file:tests/test_zepto.py",
       "target": "symbol:tests/test_zepto.py#class:NormalisationTests",
       "line": 124,
@@ -2740,6 +4941,206 @@
     },
     {
       "type": "imports",
+      "source": "file:src/netr/cli.py",
+      "target": "file:src/netr/quickshelf.py",
+      "specifier": ".quickshelf",
+      "line": 12,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/cli.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/cli.py",
+      "target": "runtime:python:argparse",
+      "specifier": "argparse",
+      "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/cli.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/cli.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 7,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/cli.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 8,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/cli.py",
+      "target": "runtime:python:typing",
+      "specifier": "typing",
+      "line": 9,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/cli.py",
+      "target": "unresolved:src/netr/cli.py:.",
+      "specifier": ".",
+      "line": 11,
+      "resolved": false,
+      "confidence": 0.4,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/db.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/db.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/db.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/db.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 8,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/db.py",
+      "target": "runtime:python:sqlite3",
+      "specifier": "sqlite3",
+      "line": 7,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/db.py",
+      "target": "runtime:python:typing",
+      "specifier": "typing",
+      "line": 9,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "runtime:python:dataclasses",
+      "specifier": "dataclasses",
+      "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "runtime:python:time",
+      "specifier": "time",
+      "line": 7,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "runtime:python:typing",
+      "specifier": "typing",
+      "line": 8,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/quickshelf.py",
+      "target": "runtime:python:urllib",
+      "specifier": "urllib",
+      "line": 9,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
       "source": "file:src/netr/zepto.py",
       "target": "runtime:python:__future__",
       "specifier": "__future__",
@@ -2920,6 +5321,196 @@
     },
     {
       "type": "imports",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "package:pypi:netr",
+      "specifier": "netr",
+      "line": 14,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "package:pypi:netr.quickshelf",
+      "specifier": "netr.quickshelf",
+      "line": 15,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 7,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "runtime:python:sys",
+      "specifier": "sys",
+      "line": 4,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "runtime:python:tempfile",
+      "specifier": "tempfile",
+      "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "runtime:python:unittest",
+      "specifier": "unittest",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "runtime:python:urllib",
+      "specifier": "urllib",
+      "line": 8,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_foundation.py",
+      "target": "package:pypi:netr",
+      "specifier": "netr",
+      "line": 14,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_foundation.py",
+      "target": "package:pypi:netr.cli",
+      "specifier": "netr.cli",
+      "line": 15,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_foundation.py",
+      "target": "package:pypi:netr.quickshelf",
+      "specifier": "netr.quickshelf",
+      "line": 16,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_foundation.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_foundation.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_foundation.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 7,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_foundation.py",
+      "target": "runtime:python:sys",
+      "specifier": "sys",
+      "line": 4,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_foundation.py",
+      "target": "runtime:python:tempfile",
+      "specifier": "tempfile",
+      "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_foundation.py",
+      "target": "runtime:python:unittest",
+      "specifier": "unittest",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_foundation.py",
+      "target": "runtime:python:urllib",
+      "specifier": "urllib",
+      "line": 8,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
       "source": "file:tests/test_zepto.py",
       "target": "package:pypi:netr.zepto",
       "specifier": "netr.zepto",
@@ -3000,6 +5591,24 @@
     },
     {
       "type": "inherits",
+      "source": "symbol:src/netr/quickshelf.py#class:QuickShelfHTTPError",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "inherits",
+      "source": "symbol:src/netr/quickshelf.py#class:QuickShelfShapeError",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "inherits",
       "source": "symbol:src/netr/zepto.py#class:ResponseShapeError",
       "target": "symbol:src/netr/zepto.py#class:ZeptoError",
       "tier": "proven",
@@ -3028,6 +5637,6 @@
   ],
   "warnings": [],
   "stats": {
-    "unresolvedCalls": 245
+    "unresolvedCalls": 350
   }
 }

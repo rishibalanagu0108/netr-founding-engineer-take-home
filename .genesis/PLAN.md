@@ -18,23 +18,23 @@
 
 ### STAGE-2-FOUNDATION — Create the SQLite schema, QuickShelf discovery, durable job ledger, idempotent result storage, and minimal CLI.
 
-- state/risk: active / medium
+- state/risk: done / medium
 - requirements: FR-4, FR-5, FR-8, FR-15, NFR-1, NFR-2, NFR-5, NFR-7, AC-3, AC-4
 - scope: src/netr/db.py, src/netr/cli.py, src/netr/quickshelf.py, tests/test_foundation.py
-- gates: foundation-tests: python -m unittest tests.test_foundation -v, independent-review: pending
+- gates: foundation-tests: python -m unittest tests.test_foundation -v, independent-review: pass
 - next: Run the task pre-flight.
 
 ### STAGE-3-RELIABLE-CRAWL — Complete paginated collection with rate limiting, bounded retries, raw evidence, and verified restart and resume behaviour.
 
-- state/risk: queued / medium
+- state/risk: done / medium
 - requirements: FR-5, FR-6, FR-7, NFR-1, NFR-2, NFR-3, AC-4, AC-5
 - scope: src/netr/quickshelf.py, src/netr/db.py, tests/test_crawler_resume.py
-- gates: crawler-tests: python -m unittest tests.test_crawler_resume -v, independent-review: pending
+- gates: crawler-tests: python -m unittest tests.test_crawler_resume -v, independent-review: pass
 - next: Run the task pre-flight.
 
 ### STAGE-4-TRUST-METRICS — Classify measurement quality and calculate verified Peakfuel visibility, stock, trend, and competitor metrics.
 
-- state/risk: queued / medium
+- state/risk: active / medium
 - requirements: FR-9, FR-10, NFR-4, NFR-8, AC-6, AC-7, AC-8
 - scope: src/netr/quality.py, src/netr/metrics.py, tests/test_quality_metrics.py
 - gates: trust-tests: python -m unittest tests.test_quality_metrics -v, independent-review: pending

@@ -1,0 +1,13 @@
+{
+  "task": "STAGE-3-RELIABLE-CRAWL",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "284ad6b9-dc33-4755-a6d8-0a5bc8ea7afe",
+  "human": "Rishik Kumar",
+  "reason": "Rishik Kumar explicitly approved Stage 3 after reviewing the implementation summary, manual test procedure, passing crawler gate, full regression suite, and real mock-server smoke evidence on 2026-11-28.",
+  "observed_at": "2026-11-28T18:00:53.974Z",
+  "source_hash": "f65486c671c6a3f6dccf392256b252d688abb341a7208ae2bc7fbc0e2180ed76",
+  "config_hash": "54f2cc088c5929e83bc973b574322e789b944cedcab07b5fd4784594207967ad",
+  "reviewed_proofs": "a1377ecb14000327afb543e1aa0c6bd890c4ac4865f9d0b1335e511a4c802e55",
+  "hash": "4ba5a237485a5f1ca50dd05d2091f52f051e09d8328da8dbec5d8c6965466d1e"
+}

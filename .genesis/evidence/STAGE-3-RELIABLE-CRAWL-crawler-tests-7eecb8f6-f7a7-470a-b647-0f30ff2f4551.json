@@ -1,0 +1,30 @@
+{
+  "task": "STAGE-3-RELIABLE-CRAWL",
+  "gate": "crawler-tests",
+  "kind": "command",
+  "attempt": "7eecb8f6-f7a7-470a-b647-0f30ff2f4551",
+  "command": "python -m unittest tests.test_crawler_resume -v",
+  "started_at": "2026-11-28T17:49:58.495Z",
+  "observed_at": "2026-11-28T17:49:58.952Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "",
+  "stderr": "test_client_spaces_requests (tests.test_crawler_resume.CrawlerResumeTests.test_client_spaces_requests) ... ok\ntest_pagination_restart_and_raw_evidence_are_idempotent (tests.test_crawler_resume.CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent) ... ok\ntest_rate_limit_and_transient_errors_retry_with_bounds (tests.test_crawler_resume.CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.089s\n\nOK\n",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "d63a940a00b65930fe5785394a856304ab5f23ed",
+    "dirty": true
+  },
+  "source_hash": "f65486c671c6a3f6dccf392256b252d688abb341a7208ae2bc7fbc0e2180ed76",
+  "before_hash": "f65486c671c6a3f6dccf392256b252d688abb341a7208ae2bc7fbc0e2180ed76",
+  "config_hash": "54f2cc088c5929e83bc973b574322e789b944cedcab07b5fd4784594207967ad",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "a9937d05ff01d1ee7cb529ec70a61ec6ab02414c375e82c5661cd002e471a81e"
+}

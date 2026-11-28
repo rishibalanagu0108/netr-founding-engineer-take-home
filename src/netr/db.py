@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import json
 import sqlite3
 from pathlib import Path
 from typing import Any, Iterable, Mapping
@@ -62,6 +63,12 @@ CREATE TABLE IF NOT EXISTS search_results (
     in_stock INTEGER NOT NULL CHECK (in_stock IN (0, 1)),
     sponsored INTEGER NOT NULL CHECK (sponsored IN (0, 1)),
     PRIMARY KEY (job_id, position)
+);
+
+CREATE TABLE IF NOT EXISTS raw_responses (
+    job_id INTEGER PRIMARY KEY REFERENCES crawl_jobs(job_id) ON DELETE CASCADE,
+    payload_json TEXT NOT NULL,
+    fetched_at TEXT NOT NULL
 );
 """
 
@@ -246,6 +253,32 @@ def record_response(
                 for result in results
             ],
         )
+        connection.execute(
+            """
+            INSERT INTO raw_responses(job_id, payload_json, fetched_at)
+            VALUES (?, ?, ?)
+            ON CONFLICT(job_id) DO UPDATE SET
+                payload_json=excluded.payload_json,
+                fetched_at=excluded.fetched_at
+            """,
+            (job["job_id"], json.dumps(payload, sort_keys=True, separators=(",", ":")), now),
+        )
+        if payload["has_next"]:
+            connection.execute(
+                """
+                INSERT OR IGNORE INTO crawl_jobs(
+                    store_id, keyword, day, page, created_at, updated_at
+                ) VALUES (?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    job["store_id"],
+                    job["keyword"],
+                    job["day"],
+                    job["page"] + 1,
+                    now,
+                    now,
+                ),
+            )
         connection.execute(
             """
             UPDATE crawl_jobs
