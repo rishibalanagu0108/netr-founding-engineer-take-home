@@ -1,0 +1,13 @@
+{
+  "task": "STAGE-1-ZEPTO",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "152911a8-37df-4ea3-92a6-29fb00bc629b",
+  "human": "Rishik Kumar",
+  "reason": "Reviewed the Stage 1 run summary, CSV, raw samples, report, and test instructions; explicitly approved Stage 1 and requested Stage 2.",
+  "observed_at": "2026-11-28T10:34:04.156Z",
+  "source_hash": "769eb601f2dcbdfd681e116e04dba2c03613366681a6cf262fa0c06162e3dcdd",
+  "config_hash": "d5ad0ba85a92969100ff8a9766cee3d32fbe05d401d7dde9eb53389f5cbbb71f",
+  "reviewed_proofs": "629f3db00c2c25e1ac5cdc500a52c3dfe67a5793689ad926b7384877697de843",
+  "hash": "5de442a27042864666928905213ec9c6a1261ab63cfac77903f82353bdd48203"
+}

@@ -10,15 +10,15 @@
 
 ### STAGE-1-ZEPTO — Collect and validate the required real Zepto search data and produce the Part 1 CSV, raw samples, code, and report.
 
-- state/risk: active / medium
+- state/risk: done / medium
 - requirements: FR-1, FR-2, FR-3, NFR-3, NFR-6, AC-1, AC-2
 - scope: src/netr/zepto.py, tests/test_zepto.py, outputs/part1, docs/part1-report.md
-- gates: stage1-tests: python -m unittest tests.test_zepto -v, independent-review: pending
+- gates: stage1-tests: python -m unittest tests.test_zepto -v, independent-review: pass
 - next: Run the task pre-flight.
 
 ### STAGE-2-FOUNDATION — Create the SQLite schema, QuickShelf discovery, durable job ledger, idempotent result storage, and minimal CLI.
 
-- state/risk: queued / medium
+- state/risk: active / medium
 - requirements: FR-4, FR-5, FR-8, FR-15, NFR-1, NFR-2, NFR-5, NFR-7, AC-3, AC-4
 - scope: src/netr/db.py, src/netr/cli.py, src/netr/quickshelf.py, tests/test_foundation.py
 - gates: foundation-tests: python -m unittest tests.test_foundation -v, independent-review: pending

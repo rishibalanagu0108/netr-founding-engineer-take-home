@@ -4,11 +4,11 @@
 
 - objective: Build the Netr founding engineer take-home: a reliable resumable QuickShelf data pipeline, trustworthy analytics dashboard, evidence-backed AI ask-box, and a separate real Zepto data collection deliverable.
 - phase/status: build/active
-- active task: STAGE-1-ZEPTO — Collect and validate the required real Zepto search data and produce the Part 1 CSV, raw samples, code, and report.
+- active task: STAGE-2-FOUNDATION — Create the SQLite schema, QuickShelf discovery, durable job ledger, idempotent result storage, and minimal CLI.
 - blocker: none
 - next action: Run the task pre-flight.
 - phase instruction: Implement only the active task and prove it against current sources. Check `genesis query . impact PATH` before editing shared code.
-- gates: stage1-tests:pass, independent-review:pending
+- gates: foundation-tests:pass, independent-review:pending
 - recent failures: none
 
 ## Resume
@@ -17,9 +17,9 @@ Load Genesis and official Ponytail full, then run `genesis brief .` for the curr
 Fetch full records with `genesis context . --id ID` only when needed. Do not load project.json or historical proof wholesale.
 Ask the index before reading code: `genesis query . search|scope|callers|callees|impact|path` (`--json` for parsing). Run `genesis query . impact PATH` before editing shared code. Answers are advisory static analysis; `ambiguous` means candidates were not ruled out, so confirm in source.
 Run `genesis serve .` for a live map of the repository when structure is unclear; it reindexes on save and is read-only. Run `genesis index .` if the index is stale and nothing is watching.
-Context fingerprint: 4d7108c1847d8f36d9abddcb74fdc91dc5571730dc5c53702dd1bd76b7171946. Use --since only after receiving that full packet; kickoff is not the packet.
-- KNOWLEDGE-f088f3a7: Completed Zepto Part 1 run
-- KNOWLEDGE-400310f3: Zepto API WAF boundary
-- KNOWLEDGE-d947bfb1: Zepto web request flow
+Context fingerprint: 45a267f8953e293e25993655a6f85d01871042b0865ecf2f3a5396d210dae188. Use --since only after receiving that full packet; kickoff is not the packet.
+- KNOWLEDGE-9b271c02: QuickShelf discovery cardinality
+- KNOWLEDGE-45f32a69: Assignment source requirements
+- DECISION-9cfb05a4: SQLite foundation and atomic work units
 Applicable invariants, active rules, authorization and proof references are in the packet. Truncated summaries are retrieval pointers, not the full evidence.
 Reuse fresh gates with --reuse. Reconcile interrupted attempts before replaying commands. Report state → evidence → blocker → next action; checkpoint before stopping.

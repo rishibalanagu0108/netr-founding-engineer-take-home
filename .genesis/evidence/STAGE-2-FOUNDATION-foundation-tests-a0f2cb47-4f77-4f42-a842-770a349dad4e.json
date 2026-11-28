@@ -1,0 +1,30 @@
+{
+  "task": "STAGE-2-FOUNDATION",
+  "gate": "foundation-tests",
+  "kind": "command",
+  "attempt": "a0f2cb47-4f77-4f42-a842-770a349dad4e",
+  "command": "python -m unittest tests.test_foundation -v",
+  "started_at": "2026-11-28T10:37:48.597Z",
+  "observed_at": "2026-11-28T10:37:49.667Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "",
+  "stderr": "test_discovery_creates_all_initial_jobs_idempotently (tests.test_foundation.FoundationTests.test_discovery_creates_all_initial_jobs_idempotently) ... ok\ntest_interrupted_job_is_recovered_without_duplicate_work (tests.test_foundation.FoundationTests.test_interrupted_job_is_recovered_without_duplicate_work) ... ok\ntest_one_fetch_cycle_commits_job_and_results_together (tests.test_foundation.FoundationTests.test_one_fetch_cycle_commits_job_and_results_together) ... ok\ntest_response_storage_is_idempotent (tests.test_foundation.FoundationTests.test_response_storage_is_idempotent) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.168s\n\nOK\n",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "62fb23a589f43adf709509f5fa6a8a4dbb05642b",
+    "dirty": true
+  },
+  "source_hash": "498c8a5a1ec2a93cc6376aee139261d01afd8c7c425b6e1281bc0079e1a54f18",
+  "before_hash": "498c8a5a1ec2a93cc6376aee139261d01afd8c7c425b6e1281bc0079e1a54f18",
+  "config_hash": "1ca6161bbdb84317a1ae49ebce44a41ddaba44f8373c5134fcd898449208ed43",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "b00c7ff91e4fe8530c9ca5031fb6c55426faaefbc78bbb20af1b6383000e082b"
+}

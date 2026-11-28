@@ -19,6 +19,7 @@ digraph genesis {
   "runtime:python:pathlib" [label="pathlib",class="runtime"];
   "runtime:python:random" [label="random",class="runtime"];
   "runtime:python:re" [label="re",class="runtime"];
+  "runtime:python:shlex" [label="shlex",class="runtime"];
   "runtime:python:sys" [label="sys",class="runtime"];
   "runtime:python:tempfile" [label="tempfile",class="runtime"];
   "runtime:python:threading" [label="threading",class="runtime"];
@@ -69,9 +70,11 @@ digraph genesis {
   "symbol:src/netr/zepto.py#function:_walk" [label="_walk",class="symbol"];
   "symbol:src/netr/zepto.py#function:build_parser" [label="build_parser",class="symbol"];
   "symbol:src/netr/zepto.py#function:has_reached_end" [label="has_reached_end",class="symbol"];
+  "symbol:src/netr/zepto.py#function:load_curl_session" [label="load_curl_session",class="symbol"];
   "symbol:src/netr/zepto.py#function:main" [label="main",class="symbol"];
   "symbol:src/netr/zepto.py#function:normalise_products" [label="normalise_products",class="symbol"];
   "symbol:src/netr/zepto.py#function:ProductRow.as_csv_row" [label="ProductRow.as_csv_row",class="symbol"];
+  "symbol:src/netr/zepto.py#function:read_csv" [label="read_csv",class="symbol"];
   "symbol:src/netr/zepto.py#function:run_collection" [label="run_collection",class="symbol"];
   "symbol:src/netr/zepto.py#function:sanitise" [label="sanitise",class="symbol"];
   "symbol:src/netr/zepto.py#function:write_csv" [label="write_csv",class="symbol"];
@@ -94,6 +97,7 @@ digraph genesis {
   "symbol:tests/test_zepto.py#function:response" [label="response",class="symbol"];
   "symbol:tests/test_zepto.py#function:ScriptedTransport.__call__" [label="ScriptedTransport.__call__",class="symbol"];
   "symbol:tests/test_zepto.py#function:ScriptedTransport.__init__" [label="ScriptedTransport.__init__",class="symbol"];
+  "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_loads_allowlisted_headers_without_executing_curl" [label="ZeptoClientTests.test_loads_allowlisted_headers_without_executing_curl",class="symbol"];
   "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after" [label="ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after",class="symbol"];
   "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400" [label="ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400",class="symbol"];
   "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_waf_challenge_is_reported_without_retrying" [label="ZeptoClientTests.test_waf_challenge_is_reported_without_retrying",class="symbol"];
@@ -124,6 +128,7 @@ digraph genesis {
   "symbol:src/netr/zepto.py#function:has_reached_end" -> "symbol:src/netr/zepto.py#function:_number" [label="calls"];
   "symbol:src/netr/zepto.py#function:main" -> "symbol:src/netr/zepto.py#class:ZeptoClient" [label="calls"];
   "symbol:src/netr/zepto.py#function:main" -> "symbol:src/netr/zepto.py#function:build_parser" [label="calls"];
+  "symbol:src/netr/zepto.py#function:main" -> "symbol:src/netr/zepto.py#function:load_curl_session" [label="calls"];
   "symbol:src/netr/zepto.py#function:main" -> "symbol:src/netr/zepto.py#function:run_collection" [label="calls"];
   "symbol:src/netr/zepto.py#function:normalise_products" -> "symbol:src/netr/zepto.py#class:ProductRow" [label="calls"];
   "symbol:src/netr/zepto.py#function:normalise_products" -> "symbol:src/netr/zepto.py#function:_boolean" [label="calls"];
@@ -135,12 +140,16 @@ digraph genesis {
   "symbol:src/netr/zepto.py#function:normalise_products" -> "symbol:src/netr/zepto.py#function:_product_name" [label="calls"];
   "symbol:src/netr/zepto.py#function:normalise_products" -> "symbol:src/netr/zepto.py#function:_value_from" [label="calls"];
   "symbol:src/netr/zepto.py#function:normalise_products" -> "symbol:src/netr/zepto.py#function:_walk" [label="calls"];
+  "symbol:src/netr/zepto.py#function:read_csv" -> "symbol:src/netr/zepto.py#class:ProductRow" [label="calls"];
   "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#class:ResponseShapeError" [label="calls"];
+  "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#function:_find_first_value" [label="calls"];
   "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#function:_location_config" [label="calls"];
+  "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#function:_number" [label="calls"];
   "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#function:_save_json" [label="calls"];
   "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#function:_slug" [label="calls"];
   "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#function:has_reached_end" [label="calls"];
   "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#function:normalise_products" [label="calls"];
+  "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#function:read_csv" [label="calls"];
   "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#function:write_csv" [label="calls"];
   "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#function:ZeptoClient.resolve_location" [label="calls"];
   "symbol:src/netr/zepto.py#function:run_collection" -> "symbol:src/netr/zepto.py#function:ZeptoClient.search_page" [label="calls"];
@@ -162,12 +171,14 @@ digraph genesis {
   "symbol:src/netr/zepto.py#function:ZeptoClient.search_page" -> "symbol:src/netr/zepto.py#function:ZeptoClient.request_json" [label="calls"];
   "symbol:src/netr/zepto.py#function:ZeptoHTTPError.__init__" -> "symbol:src/netr/zepto.py#function:ZeptoHTTPError.__init__" [label="calls"];
   "symbol:tests/test_zepto.py#function:NormalisationTests.test_csv_has_assignment_columns" -> "symbol:src/netr/zepto.py#function:normalise_products" [label="calls"];
+  "symbol:tests/test_zepto.py#function:NormalisationTests.test_csv_has_assignment_columns" -> "symbol:src/netr/zepto.py#function:read_csv" [label="calls"];
   "symbol:tests/test_zepto.py#function:NormalisationTests.test_csv_has_assignment_columns" -> "symbol:src/netr/zepto.py#function:write_csv" [label="calls"];
   "symbol:tests/test_zepto.py#function:NormalisationTests.test_normalises_and_deduplicates_products" -> "symbol:src/netr/zepto.py#function:normalise_products" [label="calls"];
   "symbol:tests/test_zepto.py#function:NormalisationTests.test_normalises_production_style_nested_product" -> "symbol:src/netr/zepto.py#function:normalise_products" [label="calls"];
   "symbol:tests/test_zepto.py#function:NormalisationTests.test_pagination_uses_explicit_end_marker" -> "symbol:src/netr/zepto.py#function:has_reached_end" [label="calls"];
   "symbol:tests/test_zepto.py#function:NormalisationTests.test_sanitises_nested_session_values" -> "symbol:src/netr/zepto.py#function:sanitise" [label="calls"];
   "symbol:tests/test_zepto.py#function:response" -> "symbol:src/netr/zepto.py#class:HTTPResponse" [label="calls"];
+  "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_loads_allowlisted_headers_without_executing_curl" -> "symbol:src/netr/zepto.py#function:load_curl_session" [label="calls"];
   "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after" -> "symbol:src/netr/zepto.py#class:RetryPolicy" [label="calls"];
   "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after" -> "symbol:src/netr/zepto.py#class:ZeptoClient" [label="calls"];
   "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after" -> "symbol:src/netr/zepto.py#function:ZeptoClient.request_json" [label="calls"];
@@ -222,9 +233,11 @@ digraph genesis {
   "file:src/netr/zepto.py" -> "symbol:src/netr/zepto.py#function:_walk" [label="defines"];
   "file:src/netr/zepto.py" -> "symbol:src/netr/zepto.py#function:build_parser" [label="defines"];
   "file:src/netr/zepto.py" -> "symbol:src/netr/zepto.py#function:has_reached_end" [label="defines"];
+  "file:src/netr/zepto.py" -> "symbol:src/netr/zepto.py#function:load_curl_session" [label="defines"];
   "file:src/netr/zepto.py" -> "symbol:src/netr/zepto.py#function:main" [label="defines"];
   "file:src/netr/zepto.py" -> "symbol:src/netr/zepto.py#function:normalise_products" [label="defines"];
   "file:src/netr/zepto.py" -> "symbol:src/netr/zepto.py#function:ProductRow.as_csv_row" [label="defines"];
+  "file:src/netr/zepto.py" -> "symbol:src/netr/zepto.py#function:read_csv" [label="defines"];
   "file:src/netr/zepto.py" -> "symbol:src/netr/zepto.py#function:run_collection" [label="defines"];
   "file:src/netr/zepto.py" -> "symbol:src/netr/zepto.py#function:sanitise" [label="defines"];
   "file:src/netr/zepto.py" -> "symbol:src/netr/zepto.py#function:write_csv" [label="defines"];
@@ -247,6 +260,7 @@ digraph genesis {
   "file:tests/test_zepto.py" -> "symbol:tests/test_zepto.py#function:response" [label="defines"];
   "file:tests/test_zepto.py" -> "symbol:tests/test_zepto.py#function:ScriptedTransport.__call__" [label="defines"];
   "file:tests/test_zepto.py" -> "symbol:tests/test_zepto.py#function:ScriptedTransport.__init__" [label="defines"];
+  "file:tests/test_zepto.py" -> "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_loads_allowlisted_headers_without_executing_curl" [label="defines"];
   "file:tests/test_zepto.py" -> "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after" [label="defines"];
   "file:tests/test_zepto.py" -> "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400" [label="defines"];
   "file:tests/test_zepto.py" -> "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_waf_challenge_is_reported_without_retrying" [label="defines"];
@@ -271,6 +285,7 @@ digraph genesis {
   "file:src/netr/zepto.py" -> "runtime:python:pathlib" [label="imports"];
   "file:src/netr/zepto.py" -> "runtime:python:random" [label="imports"];
   "file:src/netr/zepto.py" -> "runtime:python:re" [label="imports"];
+  "file:src/netr/zepto.py" -> "runtime:python:shlex" [label="imports"];
   "file:src/netr/zepto.py" -> "runtime:python:sys" [label="imports"];
   "file:src/netr/zepto.py" -> "runtime:python:time" [label="imports"];
   "file:src/netr/zepto.py" -> "runtime:python:typing" [label="imports"];
