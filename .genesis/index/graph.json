@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "Netr_Founding_Engineer_Take_Home",
-  "revision": "7e704ac1ea2bfd8c8ad172d8d4ce15d456699a10",
-  "sourceHash": "9c6515fab3f7a7f241a92db781715b70f56de2a058de1838b4afb706cd1529ac",
+  "revision": "4b048e747e559058f68318b420500d52db739541",
+  "sourceHash": "bcd1c585815122f2f1ed22e9bf272eee0b7906f8beaf3ffe24e4c7d3247aa01a",
   "provenance": {
     "tool": "genesis-graphizer",
     "method": "static-analysis",
@@ -18,6 +18,44 @@
       "confidence": 1,
       "extractor": "filesystem",
       "contentHash": "c902233d89b91d0847c7c5b3c89e2365f79e87b37292ba9e80beb4131a943983"
+    },
+    {
+      "id": "file:src/netr/zepto.py",
+      "type": "file",
+      "label": "src/netr/zepto.py",
+      "path": "src/netr/zepto.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "1e3ede2d21828dd14a4849634c9018a232452fbbc39317b93bc30b070583af0c"
+    },
+    {
+      "id": "file:tests/test_zepto.py",
+      "type": "file",
+      "label": "tests/test_zepto.py",
+      "path": "tests/test_zepto.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "1fc6c1caa5df3c23a3206f22774605be8178545151217b1e967e44b9850abf9b"
+    },
+    {
+      "id": "package:pypi:netr.zepto",
+      "type": "package",
+      "label": "netr.zepto",
+      "ecosystem": "pypi",
+      "confidence": 0.85,
+      "extractor": "import",
+      "contentHash": "b3ba5711c0de3e5446b365e2a9f11597f654bd583a9c3c1105d6303dfff31b1e"
+    },
+    {
+      "id": "runtime:python:__future__",
+      "type": "runtime",
+      "label": "__future__",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "72d67008c021530c3206aad5d8f2e0c138920d256ada03ce5ff156d790d85c74"
     },
     {
       "id": "runtime:python:argparse",
@@ -38,6 +76,51 @@
       "contentHash": "0bec536de8d30a9859af4d8f96daab44481b8cceadf74d87a64764265ceaae90"
     },
     {
+      "id": "runtime:python:csv",
+      "type": "runtime",
+      "label": "csv",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "bf9da9d171f640b782173b8d10f6918be16592a8df1f2608951b9f520669fea7"
+    },
+    {
+      "id": "runtime:python:dataclasses",
+      "type": "runtime",
+      "label": "dataclasses",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "dba34c681ae0a8a7d66bf683f06f4979b672461fb2404177dca8b4ab5d98ca7f"
+    },
+    {
+      "id": "runtime:python:datetime",
+      "type": "runtime",
+      "label": "datetime",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "4686554b9c3e1fb149a0e7e021505618c951f789cfec438f14e8947c05848d41"
+    },
+    {
+      "id": "runtime:python:email.utils",
+      "type": "runtime",
+      "label": "email.utils",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "aad50bbbf84ba31fe782be1f607862a938e5ff68131875caa28f7e9c0dfe93e0"
+    },
+    {
+      "id": "runtime:python:hashlib",
+      "type": "runtime",
+      "label": "hashlib",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "77c0573ae65199003c1e54971c9c5faaa5fb7b2bf90715c1741b45eca6560e6c"
+    },
+    {
       "id": "runtime:python:http.server",
       "type": "runtime",
       "label": "http.server",
@@ -56,6 +139,24 @@
       "contentHash": "6f37f6a05e2fd9821d46f9c71a4ae5642cc4a8392959110f34947e4fecc47d62"
     },
     {
+      "id": "runtime:python:os",
+      "type": "runtime",
+      "label": "os",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "3806d26c0342f905b28f23c7de3c2705833ec1628f03e04e4b658f3914ba2b4c"
+    },
+    {
+      "id": "runtime:python:pathlib",
+      "type": "runtime",
+      "label": "pathlib",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "f80e30cf02d84c10bc9ec466758fee39c984c5b41f4d5ab280e2be46cd1c3c2a"
+    },
+    {
       "id": "runtime:python:random",
       "type": "runtime",
       "label": "random",
@@ -63,6 +164,33 @@
       "confidence": 0.85,
       "extractor": "standard-library",
       "contentHash": "b29e818eeed4b48e562dbbd57d9e373fa69711299d0fdbf4dc8977526793b3d9"
+    },
+    {
+      "id": "runtime:python:re",
+      "type": "runtime",
+      "label": "re",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "7e94b3e53ed926a0862ab420950da1727eead16cbd6a34908b9d475846791a02"
+    },
+    {
+      "id": "runtime:python:sys",
+      "type": "runtime",
+      "label": "sys",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "7d3229dfe3e291c80e4154dd2b38be4cad6b87d09a7e0a44f5ca68464fa2cb0b"
+    },
+    {
+      "id": "runtime:python:tempfile",
+      "type": "runtime",
+      "label": "tempfile",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "dd9fd267fbfe9cf999a4f0db8925cc25d637fb255b4430913b2a99b6abcddc09"
     },
     {
       "id": "runtime:python:threading",
@@ -83,6 +211,33 @@
       "contentHash": "014bbce4aa7affa7de55baf15d181f67d84d520282e7128ba1b00ed7e33f1025"
     },
     {
+      "id": "runtime:python:typing",
+      "type": "runtime",
+      "label": "typing",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "476430c5e63eac951b3a752d292e03a660994a175e508c80f8615d9413eb18ea"
+    },
+    {
+      "id": "runtime:python:unittest",
+      "type": "runtime",
+      "label": "unittest",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "f0e2572d8c3be1dcf3b0b7252af721f55a41abf4434442552c162c8190e1df05"
+    },
+    {
+      "id": "runtime:python:urllib",
+      "type": "runtime",
+      "label": "urllib",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "4e6977335a3b05eaac450dddb3f4b10891858ca9722d54599ddd028a0967fea5"
+    },
+    {
       "id": "runtime:python:urllib.parse",
       "type": "runtime",
       "label": "urllib.parse",
@@ -90,6 +245,15 @@
       "confidence": 0.85,
       "extractor": "standard-library",
       "contentHash": "1723d51a355f4e8cebe6794a19c3be8ef1b234daa4e498c9f77e1fc0ad8e4c91"
+    },
+    {
+      "id": "runtime:python:uuid",
+      "type": "runtime",
+      "label": "uuid",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "6669c9e7a67c8b11dbd583e6bafa963dd54a301236cadf75f7c404980ee01683"
     },
     {
       "id": "runtime:python:zlib",
@@ -231,6 +395,690 @@
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "847e231862881c188dc3ca9b3d9cdf1707e2692a88dcf7a43eceb341ebeaef19"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#class:HTTPResponse",
+      "type": "symbol",
+      "kind": "class",
+      "name": "HTTPResponse",
+      "label": "HTTPResponse",
+      "path": "src/netr/zepto.py",
+      "line": 97,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "071b3d72f79999922960b1a64ed2ac17ef18b8dd47a14d83dbf0e09913a2a470"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#class:ProductRow",
+      "type": "symbol",
+      "kind": "class",
+      "name": "ProductRow",
+      "label": "ProductRow",
+      "path": "src/netr/zepto.py",
+      "line": 121,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "1c50ac37f00bc3697f3283d34a1fb03b1cf7f14b6157bef4dcd6e4b70ff9a829"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#class:ResponseShapeError",
+      "type": "symbol",
+      "kind": "class",
+      "name": "ResponseShapeError",
+      "label": "ResponseShapeError",
+      "path": "src/netr/zepto.py",
+      "line": 92,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "bd2d5305df15d113e1ae1db0943325a4dc446133494b4821b922842e18cfc745"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#class:RetryPolicy",
+      "type": "symbol",
+      "kind": "class",
+      "name": "RetryPolicy",
+      "label": "RetryPolicy",
+      "path": "src/netr/zepto.py",
+      "line": 104,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "5927285d09eab572abb7506c095c8dab13015faf758ce434ed93943f2079b157"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#class:StoreContext",
+      "type": "symbol",
+      "kind": "class",
+      "name": "StoreContext",
+      "label": "StoreContext",
+      "path": "src/netr/zepto.py",
+      "line": 112,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "0ddb3d1cff43fa9cd8b6f5dd9c44b1925a7aa71e18175619e909009626854a08"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#class:ZeptoClient",
+      "type": "symbol",
+      "kind": "class",
+      "name": "ZeptoClient",
+      "label": "ZeptoClient",
+      "path": "src/netr/zepto.py",
+      "line": 166,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "507ae313e24b18492fe650f85aed2152752494b6573451fc727d4bf1a699e646"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#class:ZeptoError",
+      "type": "symbol",
+      "kind": "class",
+      "name": "ZeptoError",
+      "label": "ZeptoError",
+      "path": "src/netr/zepto.py",
+      "line": 75,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "27fc5bbdd20787ddda43b9a5763319e22bb9673e04c071b567e7a639962d27af"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#class:ZeptoHTTPError",
+      "type": "symbol",
+      "kind": "class",
+      "name": "ZeptoHTTPError",
+      "label": "ZeptoHTTPError",
+      "path": "src/netr/zepto.py",
+      "line": 79,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "98b34e415e9854f968d19a82b1171f9bf69b6fffd758b6413319d4d51040902a"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#class:ZeptoWAFChallenge",
+      "type": "symbol",
+      "kind": "class",
+      "name": "ZeptoWAFChallenge",
+      "label": "ZeptoWAFChallenge",
+      "path": "src/netr/zepto.py",
+      "line": 88,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "c7c31380c34e5fde30435efd1fb74cef191412b1f61845fa2a1f0507dd84d352"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_boolean",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_boolean",
+      "label": "_boolean",
+      "path": "src/netr/zepto.py",
+      "line": 428,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "75454e353c2b301ecd68a82b15d069d67674487a4e539dcbb02af984fa70322a"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_child_mapping",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_child_mapping",
+      "label": "_child_mapping",
+      "path": "src/netr/zepto.py",
+      "line": 390,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "e11e039933ad0b89e154fea3e4972f7a026d0189d563901626cc55a8a1533560"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_find_first_value",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_find_first_value",
+      "label": "_find_first_value",
+      "path": "src/netr/zepto.py",
+      "line": 371,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b425dbd4136f3e076496c7d8576e789ef375e096006aa7d26d7aa9e2697b68c3"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_format_price",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_format_price",
+      "label": "_format_price",
+      "path": "src/netr/zepto.py",
+      "line": 595,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "774fe16f6ee3861cac2660de148595e5dbecaed704aabb8c1937250994260486"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_format_units",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_format_units",
+      "label": "_format_units",
+      "path": "src/netr/zepto.py",
+      "line": 608,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "625fcbeafb03f8bc0d038e643c32898fc2b1ade8ac8ecd6bef62ddba213fcd0a"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_header_value",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_header_value",
+      "label": "_header_value",
+      "path": "src/netr/zepto.py",
+      "line": 477,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "5a8ce532ae73d3e9862f6db67b6819eb7c42b7ac8f4cee720647c9233b917cf5"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_location_config",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_location_config",
+      "label": "_location_config",
+      "path": "src/netr/zepto.py",
+      "line": 655,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "91ea7d27043151bf12680c161d986ee004df9d6d117da5bcda5d995d51492975"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_number",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_number",
+      "label": "_number",
+      "path": "src/netr/zepto.py",
+      "line": 416,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "887b3492198d9c75fa8a1120425e17c260ce11608059e6296b7877cd223cf993"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_parse_retry_after",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_parse_retry_after",
+      "label": "_parse_retry_after",
+      "path": "src/netr/zepto.py",
+      "line": 346,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "a93c83400da64054c02085038b9eed5b39179bc2772a41060e1ccceb5d50632e"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_product_brand",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_product_brand",
+      "label": "_product_brand",
+      "path": "src/netr/zepto.py",
+      "line": 407,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "6c086722099c2ec29ce231a4e5ed2ebce7cd949ac16e7fc3b47fcfa443994a65"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_product_id",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_product_id",
+      "label": "_product_id",
+      "path": "src/netr/zepto.py",
+      "line": 395,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "9322d16dd23bb5958ab96947203e75b97d708c56e66066dc2bfff48b910bfc31"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_product_name",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_product_name",
+      "label": "_product_name",
+      "path": "src/netr/zepto.py",
+      "line": 401,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "744bdc6b695744deb21227c46d9c189ee05fd92fac28f8f69b5daf012e0e7824"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_save_json",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_save_json",
+      "label": "_save_json",
+      "path": "src/netr/zepto.py",
+      "line": 648,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "4fef4f380eec23700d525f2d9482dd7088208b99c7b9dabd5102413b6e6aae8f"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_slug",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_slug",
+      "label": "_slug",
+      "path": "src/netr/zepto.py",
+      "line": 762,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "42c162744117bab01fe4b3dbb038a65fc6b42b23b9ff391fbac93ffcb0d7ae45"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_store_headers",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_store_headers",
+      "label": "_store_headers",
+      "path": "src/netr/zepto.py",
+      "line": 442,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "6eccb9da31159e5f39ecd0040028dde7173f7dde7354886f88d3e149893e91e6"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_urllib_transport",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_urllib_transport",
+      "label": "_urllib_transport",
+      "path": "src/netr/zepto.py",
+      "line": 141,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "87814c8c0a2ea6c71267fe79737039b9f626bff03bfd0a09f56e44f907fad433"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_value_from",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_value_from",
+      "label": "_value_from",
+      "path": "src/netr/zepto.py",
+      "line": 381,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "78240292ddb23646e790755f710b090508c2a7259557de1e5e0ab19507765467"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:_walk",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_walk",
+      "label": "_walk",
+      "path": "src/netr/zepto.py",
+      "line": 361,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "871db0599770866e702e7adaa41963133fbd507ef4cd5ca264b7c87df08adde4"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:build_parser",
+      "type": "symbol",
+      "kind": "function",
+      "name": "build_parser",
+      "label": "build_parser",
+      "path": "src/netr/zepto.py",
+      "line": 768,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "25997e54b5517b60c920a4217b61fe55ebc4636930f07a3e80ba211277c8f136"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:has_reached_end",
+      "type": "symbol",
+      "kind": "function",
+      "name": "has_reached_end",
+      "label": "has_reached_end",
+      "path": "src/netr/zepto.py",
+      "line": 615,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "beb55ede6de7597e75fd15a1268ff5c273fd55df4af1db78ccad7b8b0eae358b"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:main",
+      "type": "symbol",
+      "kind": "function",
+      "name": "main",
+      "label": "main",
+      "path": "src/netr/zepto.py",
+      "line": 783,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "f583c61a40c09d3bfca9b3e6ef3e28a4f4dfaced58f9b895d0d76c0d77a8dd4c"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:normalise_products",
+      "type": "symbol",
+      "kind": "function",
+      "name": "normalise_products",
+      "label": "normalise_products",
+      "path": "src/netr/zepto.py",
+      "line": 503,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "9dff45b95da9d0d852e523e2acccdb69cb276ae8ffa335d5bc12327487959d33"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:ProductRow.as_csv_row",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ProductRow.as_csv_row",
+      "label": "ProductRow.as_csv_row",
+      "path": "src/netr/zepto.py",
+      "line": 134,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "d4771273a7728b4d28a051b16143a2c7b8e2b2719b9dc55ab0675b70730279fe"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:run_collection",
+      "type": "symbol",
+      "kind": "function",
+      "name": "run_collection",
+      "label": "run_collection",
+      "path": "src/netr/zepto.py",
+      "line": 679,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "33ab63610b5965b231a66d27889cdf3cabe2a77bd37903b3e59c70ce7cdba603"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:sanitise",
+      "type": "symbol",
+      "kind": "function",
+      "name": "sanitise",
+      "label": "sanitise",
+      "path": "src/netr/zepto.py",
+      "line": 626,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "77ae0e998d715d6dc615ab3300089b6fed027b294b763b827bd309ad879ca82f"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:write_csv",
+      "type": "symbol",
+      "kind": "function",
+      "name": "write_csv",
+      "label": "write_csv",
+      "path": "src/netr/zepto.py",
+      "line": 639,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b10dd22c544958994ba5e8ab1d5a3d963be667220db6581b57ccc32895338868"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:ZeptoClient.__init__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ZeptoClient.__init__",
+      "label": "ZeptoClient.__init__",
+      "path": "src/netr/zepto.py",
+      "line": 169,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "63d3d34252357eeb4c3992536afd16a65d55c0d9af4ca92b6fd03e34a69e9a21"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:ZeptoClient._is_waf_challenge",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ZeptoClient._is_waf_challenge",
+      "label": "ZeptoClient._is_waf_challenge",
+      "path": "src/netr/zepto.py",
+      "line": 276,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "248aeb297636782ece30cfeb3b465c70b4d9b7a69bfd4023df36193b9cc99a52"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:ZeptoClient._retry_delay",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ZeptoClient._retry_delay",
+      "label": "ZeptoClient._retry_delay",
+      "path": "src/netr/zepto.py",
+      "line": 268,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "938c4509b3105a734448dc5bfd897e1fe64c93aa7c04cdc5acc8c33fa608b9ee"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ZeptoClient.request_json",
+      "label": "ZeptoClient.request_json",
+      "path": "src/netr/zepto.py",
+      "line": 214,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "1ec4106e1021a89a392b1a7105245ed2426ffe7236d362de4ca5d9cf7c334da8"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:ZeptoClient.resolve_location",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ZeptoClient.resolve_location",
+      "label": "ZeptoClient.resolve_location",
+      "path": "src/netr/zepto.py",
+      "line": 283,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "ee9815ab011eedfe4b0e59a07fded95205d5e6da82e8cbd608a8484e74cb4c2d"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:ZeptoClient.search_page",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ZeptoClient.search_page",
+      "label": "ZeptoClient.search_page",
+      "path": "src/netr/zepto.py",
+      "line": 321,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "61dbfa672ae4635e7e5139758d2b29d82f71f0d0c6d87b5042f2041865be8317"
+    },
+    {
+      "id": "symbol:src/netr/zepto.py#function:ZeptoHTTPError.__init__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ZeptoHTTPError.__init__",
+      "label": "ZeptoHTTPError.__init__",
+      "path": "src/netr/zepto.py",
+      "line": 82,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "20689c3277f1db41d27e029d2c699cbeaaa9ea5ed369589ea9200eaf1bc0ab3c"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#class:NormalisationTests",
+      "type": "symbol",
+      "kind": "class",
+      "name": "NormalisationTests",
+      "label": "NormalisationTests",
+      "path": "tests/test_zepto.py",
+      "line": 104,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "32a4ee7e452e41ac59df212a88540818a63e9aac0b2ec7e034e5df09ee7e7c92"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#class:ScriptedTransport",
+      "type": "symbol",
+      "kind": "class",
+      "name": "ScriptedTransport",
+      "label": "ScriptedTransport",
+      "path": "tests/test_zepto.py",
+      "line": 28,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "a2890dbb258067ec87980ea65b79b8e96ef2756ffa1b8cb93d6c82c0e0a55437"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#class:ZeptoClientTests",
+      "type": "symbol",
+      "kind": "class",
+      "name": "ZeptoClientTests",
+      "label": "ZeptoClientTests",
+      "path": "tests/test_zepto.py",
+      "line": 46,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "4029f70891196a34f5547fd51eb3929b50585ec98f6864bf8401de6ac4f8ab97"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:NormalisationTests.setUp",
+      "type": "symbol",
+      "kind": "function",
+      "name": "NormalisationTests.setUp",
+      "label": "NormalisationTests.setUp",
+      "path": "tests/test_zepto.py",
+      "line": 105,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "9aa70c9fe280a01c154b3c99e9d09c59e4eadd311c60e68caa672015556634b6"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:NormalisationTests.test_csv_has_assignment_columns",
+      "type": "symbol",
+      "kind": "function",
+      "name": "NormalisationTests.test_csv_has_assignment_columns",
+      "label": "NormalisationTests.test_csv_has_assignment_columns",
+      "path": "tests/test_zepto.py",
+      "line": 204,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "ac38019d88d90f70a6877674f46dafb7d7d4d163ae3100e8c790cc22bc6b4618"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:NormalisationTests.test_normalises_and_deduplicates_products",
+      "type": "symbol",
+      "kind": "function",
+      "name": "NormalisationTests.test_normalises_and_deduplicates_products",
+      "label": "NormalisationTests.test_normalises_and_deduplicates_products",
+      "path": "tests/test_zepto.py",
+      "line": 140,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "268ac8f449c51b577a62b208f2023fd359d2e940862de0043e5b6b292bc1d30c"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:NormalisationTests.test_normalises_production_style_nested_product",
+      "type": "symbol",
+      "kind": "function",
+      "name": "NormalisationTests.test_normalises_production_style_nested_product",
+      "label": "NormalisationTests.test_normalises_production_style_nested_product",
+      "path": "tests/test_zepto.py",
+      "line": 159,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "7d1975f3c77ffce33e9b4a4c4c4f816614fd08295364180363ea21ca606d07d7"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:NormalisationTests.test_pagination_uses_explicit_end_marker",
+      "type": "symbol",
+      "kind": "function",
+      "name": "NormalisationTests.test_pagination_uses_explicit_end_marker",
+      "label": "NormalisationTests.test_pagination_uses_explicit_end_marker",
+      "path": "tests/test_zepto.py",
+      "line": 200,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "a2b2cb39361da594a136f71c508ed069155e4abdf1c2c1b88065e9735878fae0"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:NormalisationTests.test_sanitises_nested_session_values",
+      "type": "symbol",
+      "kind": "function",
+      "name": "NormalisationTests.test_sanitises_nested_session_values",
+      "label": "NormalisationTests.test_sanitises_nested_session_values",
+      "path": "tests/test_zepto.py",
+      "line": 194,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "2640decb86f56007712945031c3faff952bdbf4170f7252cb6c38a143f7f08dc"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:response",
+      "type": "symbol",
+      "kind": "function",
+      "name": "response",
+      "label": "response",
+      "path": "tests/test_zepto.py",
+      "line": 38,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "ae2e781083fc5885ff2cad54180f1ad00a6419b91aad85092e066ea87ec157ac"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:ScriptedTransport.__call__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ScriptedTransport.__call__",
+      "label": "ScriptedTransport.__call__",
+      "path": "tests/test_zepto.py",
+      "line": 33,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "4fbb67d06da06f0fca5e16fd3bd17ba7abfbbb7bfcb28f3839f1fa0dd4994ed6"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:ScriptedTransport.__init__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ScriptedTransport.__init__",
+      "label": "ScriptedTransport.__init__",
+      "path": "tests/test_zepto.py",
+      "line": 29,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "d579ed42ac22be097c3d4e20a6622c6dc1c9a530769ada83d922fa6364a25727"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after",
+      "label": "ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after",
+      "path": "tests/test_zepto.py",
+      "line": 47,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "3b6947399f68d39ec6408115d5e96abfd406f7f94c842c55d69b1272a171a15d"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400",
+      "label": "ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400",
+      "path": "tests/test_zepto.py",
+      "line": 69,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "37d33da1b26d8af1cc24eeea030d6a355d8e4a4d4687f3f4cc6afa339cc966ec"
+    },
+    {
+      "id": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_waf_challenge_is_reported_without_retrying",
+      "type": "symbol",
+      "kind": "function",
+      "name": "ZeptoClientTests.test_waf_challenge_is_reported_without_retrying",
+      "label": "ZeptoClientTests.test_waf_challenge_is_reported_without_retrying",
+      "path": "tests/test_zepto.py",
+      "line": 90,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "1926210c5a947b0728c927d4f1e58641a329dbf3706b994adf52db137102b538"
     }
   ],
   "edges": [
@@ -256,6 +1104,792 @@
       "type": "calls",
       "source": "symbol:quickshelf_mock.py#function:H.do_GET",
       "target": "symbol:quickshelf_mock.py#function:serp",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_child_mapping",
+      "target": "symbol:src/netr/zepto.py#function:_value_from",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_find_first_value",
+      "target": "symbol:src/netr/zepto.py#function:_walk",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_format_price",
+      "target": "symbol:src/netr/zepto.py#function:_number",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_format_price",
+      "target": "symbol:src/netr/zepto.py#function:_value_from",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_format_units",
+      "target": "symbol:src/netr/zepto.py#function:_number",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_location_config",
+      "target": "symbol:src/netr/zepto.py#class:StoreContext",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_product_brand",
+      "target": "symbol:src/netr/zepto.py#function:_child_mapping",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_product_brand",
+      "target": "symbol:src/netr/zepto.py#function:_value_from",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_product_id",
+      "target": "symbol:src/netr/zepto.py#function:_child_mapping",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_product_id",
+      "target": "symbol:src/netr/zepto.py#function:_value_from",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_product_name",
+      "target": "symbol:src/netr/zepto.py#function:_child_mapping",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_product_name",
+      "target": "symbol:src/netr/zepto.py#function:_value_from",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_save_json",
+      "target": "symbol:src/netr/zepto.py#function:sanitise",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_store_headers",
+      "target": "symbol:src/netr/zepto.py#function:_header_value",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_store_headers",
+      "target": "symbol:src/netr/zepto.py#function:_value_from",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_store_headers",
+      "target": "symbol:src/netr/zepto.py#function:_walk",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_urllib_transport",
+      "target": "symbol:src/netr/zepto.py#class:HTTPResponse",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_urllib_transport",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoHTTPError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:_walk",
+      "target": "symbol:src/netr/zepto.py#function:_walk",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:has_reached_end",
+      "target": "symbol:src/netr/zepto.py#function:_boolean",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:has_reached_end",
+      "target": "symbol:src/netr/zepto.py#function:_find_first_value",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:has_reached_end",
+      "target": "symbol:src/netr/zepto.py#function:_number",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:main",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoClient",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:main",
+      "target": "symbol:src/netr/zepto.py#function:build_parser",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:main",
+      "target": "symbol:src/netr/zepto.py#function:run_collection",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:normalise_products",
+      "target": "symbol:src/netr/zepto.py#class:ProductRow",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:normalise_products",
+      "target": "symbol:src/netr/zepto.py#function:_boolean",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:normalise_products",
+      "target": "symbol:src/netr/zepto.py#function:_format_price",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:normalise_products",
+      "target": "symbol:src/netr/zepto.py#function:_format_units",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:normalise_products",
+      "target": "symbol:src/netr/zepto.py#function:_number",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:normalise_products",
+      "target": "symbol:src/netr/zepto.py#function:_product_brand",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:normalise_products",
+      "target": "symbol:src/netr/zepto.py#function:_product_id",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:normalise_products",
+      "target": "symbol:src/netr/zepto.py#function:_product_name",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:normalise_products",
+      "target": "symbol:src/netr/zepto.py#function:_value_from",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:normalise_products",
+      "target": "symbol:src/netr/zepto.py#function:_walk",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:run_collection",
+      "target": "symbol:src/netr/zepto.py#class:ResponseShapeError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:run_collection",
+      "target": "symbol:src/netr/zepto.py#function:_location_config",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:run_collection",
+      "target": "symbol:src/netr/zepto.py#function:_save_json",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:run_collection",
+      "target": "symbol:src/netr/zepto.py#function:_slug",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:run_collection",
+      "target": "symbol:src/netr/zepto.py#function:has_reached_end",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:run_collection",
+      "target": "symbol:src/netr/zepto.py#function:normalise_products",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:run_collection",
+      "target": "symbol:src/netr/zepto.py#function:write_csv",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:run_collection",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient.resolve_location",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:run_collection",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient.search_page",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:sanitise",
+      "target": "symbol:src/netr/zepto.py#function:sanitise",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:write_csv",
+      "target": "symbol:src/netr/zepto.py#function:ProductRow.as_csv_row",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.__init__",
+      "target": "symbol:src/netr/zepto.py#class:RetryPolicy",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient._retry_delay",
+      "target": "symbol:src/netr/zepto.py#function:_parse_retry_after",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "target": "symbol:src/netr/zepto.py#class:ResponseShapeError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoHTTPError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoWAFChallenge",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient._is_waf_challenge",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient._retry_delay",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.resolve_location",
+      "target": "symbol:src/netr/zepto.py#class:ResponseShapeError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.resolve_location",
+      "target": "symbol:src/netr/zepto.py#class:StoreContext",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.resolve_location",
+      "target": "symbol:src/netr/zepto.py#function:_find_first_value",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.resolve_location",
+      "target": "symbol:src/netr/zepto.py#function:_number",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.resolve_location",
+      "target": "symbol:src/netr/zepto.py#function:_store_headers",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.resolve_location",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoClient.search_page",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/zepto.py#function:ZeptoHTTPError.__init__",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoHTTPError.__init__",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:NormalisationTests.test_csv_has_assignment_columns",
+      "target": "symbol:src/netr/zepto.py#function:normalise_products",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#function:normalise_products"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:NormalisationTests.test_csv_has_assignment_columns",
+      "target": "symbol:src/netr/zepto.py#function:write_csv",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#function:write_csv"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:NormalisationTests.test_normalises_and_deduplicates_products",
+      "target": "symbol:src/netr/zepto.py#function:normalise_products",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#function:normalise_products"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:NormalisationTests.test_normalises_production_style_nested_product",
+      "target": "symbol:src/netr/zepto.py#function:normalise_products",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#function:normalise_products"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:NormalisationTests.test_pagination_uses_explicit_end_marker",
+      "target": "symbol:src/netr/zepto.py#function:has_reached_end",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#function:has_reached_end"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:NormalisationTests.test_sanitises_nested_session_values",
+      "target": "symbol:src/netr/zepto.py#function:sanitise",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#function:sanitise"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:response",
+      "target": "symbol:src/netr/zepto.py#class:HTTPResponse",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#class:HTTPResponse"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after",
+      "target": "symbol:src/netr/zepto.py#class:RetryPolicy",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#class:RetryPolicy"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoClient",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#class:ZeptoClient"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#function:ZeptoClient.request_json"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after",
+      "target": "symbol:tests/test_zepto.py#class:ScriptedTransport",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after",
+      "target": "symbol:tests/test_zepto.py#function:response",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400",
+      "target": "symbol:src/netr/zepto.py#class:StoreContext",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#class:StoreContext"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoClient",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#class:ZeptoClient"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient.search_page",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#function:ZeptoClient.search_page"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400",
+      "target": "symbol:tests/test_zepto.py#class:ScriptedTransport",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400",
+      "target": "symbol:tests/test_zepto.py#function:response",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_waf_challenge_is_reported_without_retrying",
+      "target": "symbol:src/netr/zepto.py#class:HTTPResponse",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#class:HTTPResponse"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_waf_challenge_is_reported_without_retrying",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoClient",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#class:ZeptoClient"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_waf_challenge_is_reported_without_retrying",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/zepto.py#function:ZeptoClient.request_json"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_waf_challenge_is_reported_without_retrying",
+      "target": "symbol:tests/test_zepto.py#class:ScriptedTransport",
       "tier": "proven",
       "resolved": true,
       "confidence": 1,
@@ -361,6 +1995,519 @@
       "extractor": "python-stdlib-ast"
     },
     {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#class:HTTPResponse",
+      "line": 97,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#class:ProductRow",
+      "line": 121,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#class:ResponseShapeError",
+      "line": 92,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#class:RetryPolicy",
+      "line": 104,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#class:StoreContext",
+      "line": 112,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoClient",
+      "line": 166,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoError",
+      "line": 75,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoHTTPError",
+      "line": 79,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoWAFChallenge",
+      "line": 88,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_boolean",
+      "line": 428,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_child_mapping",
+      "line": 390,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_find_first_value",
+      "line": 371,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_format_price",
+      "line": 595,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_format_units",
+      "line": 608,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_header_value",
+      "line": 477,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_location_config",
+      "line": 655,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_number",
+      "line": 416,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_parse_retry_after",
+      "line": 346,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_product_brand",
+      "line": 407,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_product_id",
+      "line": 395,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_product_name",
+      "line": 401,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_save_json",
+      "line": 648,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_slug",
+      "line": 762,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_store_headers",
+      "line": 442,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_urllib_transport",
+      "line": 141,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_value_from",
+      "line": 381,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:_walk",
+      "line": 361,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:build_parser",
+      "line": 768,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:has_reached_end",
+      "line": 615,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:main",
+      "line": 783,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:normalise_products",
+      "line": 503,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:ProductRow.as_csv_row",
+      "line": 134,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:run_collection",
+      "line": 679,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:sanitise",
+      "line": 626,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:write_csv",
+      "line": 639,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient.__init__",
+      "line": 169,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient._is_waf_challenge",
+      "line": 276,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient._retry_delay",
+      "line": 268,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
+      "line": 214,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient.resolve_location",
+      "line": 283,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoClient.search_page",
+      "line": 321,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/zepto.py",
+      "target": "symbol:src/netr/zepto.py#function:ZeptoHTTPError.__init__",
+      "line": 82,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#class:NormalisationTests",
+      "line": 104,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#class:ScriptedTransport",
+      "line": 28,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#class:ZeptoClientTests",
+      "line": 46,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:NormalisationTests.setUp",
+      "line": 105,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:NormalisationTests.test_csv_has_assignment_columns",
+      "line": 204,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:NormalisationTests.test_normalises_and_deduplicates_products",
+      "line": 140,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:NormalisationTests.test_normalises_production_style_nested_product",
+      "line": 159,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:NormalisationTests.test_pagination_uses_explicit_end_marker",
+      "line": 200,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:NormalisationTests.test_sanitises_nested_session_values",
+      "line": 194,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:response",
+      "line": 38,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:ScriptedTransport.__call__",
+      "line": 33,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:ScriptedTransport.__init__",
+      "line": 29,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after",
+      "line": 47,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400",
+      "line": 69,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_zepto.py",
+      "target": "symbol:tests/test_zepto.py#function:ZeptoClientTests.test_waf_challenge_is_reported_without_retrying",
+      "line": 90,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
       "type": "imports",
       "source": "file:quickshelf_mock.py",
       "target": "runtime:python:argparse",
@@ -449,10 +2596,287 @@
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 8,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:argparse",
+      "specifier": "argparse",
+      "line": 10,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:csv",
+      "specifier": "csv",
+      "line": 11,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:dataclasses",
+      "specifier": "dataclasses",
+      "line": 12,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:datetime",
+      "specifier": "datetime",
+      "line": 13,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:email.utils",
+      "specifier": "email.utils",
+      "line": 14,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:hashlib",
+      "specifier": "hashlib",
+      "line": 15,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 16,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:os",
+      "specifier": "os",
+      "line": 17,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 23,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:random",
+      "specifier": "random",
+      "line": 18,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:re",
+      "specifier": "re",
+      "line": 19,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:sys",
+      "specifier": "sys",
+      "line": 20,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:time",
+      "specifier": "time",
+      "line": 21,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:typing",
+      "specifier": "typing",
+      "line": 24,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:urllib",
+      "specifier": "urllib",
+      "line": 25,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/zepto.py",
+      "target": "runtime:python:uuid",
+      "specifier": "uuid",
+      "line": 22,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_zepto.py",
+      "target": "package:pypi:netr.zepto",
+      "specifier": "netr.zepto",
+      "line": 14,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_zepto.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_zepto.py",
+      "target": "runtime:python:csv",
+      "specifier": "csv",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_zepto.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 4,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_zepto.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 8,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_zepto.py",
+      "target": "runtime:python:sys",
+      "specifier": "sys",
+      "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_zepto.py",
+      "target": "runtime:python:tempfile",
+      "specifier": "tempfile",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_zepto.py",
+      "target": "runtime:python:unittest",
+      "specifier": "unittest",
+      "line": 7,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "inherits",
+      "source": "symbol:src/netr/zepto.py#class:ResponseShapeError",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "inherits",
+      "source": "symbol:src/netr/zepto.py#class:ZeptoHTTPError",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "inherits",
+      "source": "symbol:src/netr/zepto.py#class:ZeptoWAFChallenge",
+      "target": "symbol:src/netr/zepto.py#class:ZeptoHTTPError",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
     }
   ],
   "warnings": [],
   "stats": {
-    "unresolvedCalls": 52
+    "unresolvedCalls": 216
   }
 }

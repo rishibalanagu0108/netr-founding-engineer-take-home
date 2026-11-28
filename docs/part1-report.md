@@ -26,14 +26,19 @@ uses the web application's POST fallback at
 `user-search-service/api/v3/search`. Pagination ends only when Zepto reports
 `hasReachedEnd`, declares the final page, or returns no products.
 
-Run from the repository root:
+The safest session hand-off is a temporary local file. In Chrome DevTools,
+select a successful Zepto search API request, choose **Copy as cURL (bash)**,
+and save that text outside the repository. Do not paste it into chat. Run from
+the repository root:
 
 ```bash
-export ZEPTO_COOKIE='a valid cookie header exported locally from your own Zepto session'
-python3 src/netr/zepto.py
+python3 src/netr/zepto.py --session-curl /tmp/zepto-session.curl
 ```
 
-The cookie is read only from the environment and is never written to outputs.
+The cURL text is parsed and never executed. Only an allowlist of Zepto session
+headers is loaded; authorization headers and unrelated headers are ignored. The
+cookie can alternatively be supplied through `ZEPTO_COOKIE`. Session values are
+never written to outputs.
 The collector saves `outputs/part1/zepto_search_results.csv`, a bounded set of
 sanitized JSON examples in `outputs/part1/raw/`, and a run summary. It exits with
 status 2 unless all 3 localities × 10 keywords complete, so a partial file cannot

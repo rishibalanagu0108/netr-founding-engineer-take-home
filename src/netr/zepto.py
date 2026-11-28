@@ -17,6 +17,7 @@ import json
 import os
 import random
 import re
+import shlex
 import sys
 import time
 import uuid
@@ -69,6 +70,24 @@ CSV_COLUMNS: tuple[str, ...] = (
 SENSITIVE_KEY = re.compile(
     r"(^|_)(authorization|cookie|token|secret|password|session(_?id)?|device(_?id)?)(_|$)",
     re.IGNORECASE,
+)
+
+SESSION_HEADER_ALLOWLIST = frozenset(
+    {
+        "accept-language",
+        "appversion",
+        "app_version",
+        "compatible-components",
+        "cookie",
+        "deviceid",
+        "device_id",
+        "origin",
+        "referer",
+        "sessionid",
+        "session_id",
+        "user-agent",
+        "x-without-bearer",
+    }
 )
 
 
@@ -179,6 +198,7 @@ class ZeptoClient:
         random_value: Callable[[], float] = random.random,
         device_id: str | None = None,
         session_id: str | None = None,
+        browser_headers: Mapping[str, str] | None = None,
     ) -> None:
         self.base_url = base_url.rstrip("/") + "/"
         self.timeout = timeout
@@ -210,6 +230,10 @@ class ZeptoClient:
         }
         if cookie:
             self.default_headers["cookie"] = cookie
+        for key, value in (browser_headers or {}).items():
+            key = key.lower()
+            if key in SESSION_HEADER_ALLOWLIST and key != "cookie":
+                self.default_headers[key] = value
 
     def request_json(
         self,
@@ -636,6 +660,51 @@ def sanitise(value: Any) -> Any:
     return value
 
 
+def load_curl_session(path: Path) -> dict[str, str]:
+    """Read selected headers from Chrome's ``Copy as cURL`` output.
+
+    The command is parsed as text and is never executed.  Only headers needed to
+    reproduce Zepto's browser session are retained.
+    """
+    command = path.read_text(encoding="utf-8")
+    try:
+        arguments = shlex.split(command, posix=True)
+    except ValueError as exc:
+        raise ValueError(f"could not parse browser request in {path}") from exc
+    if not arguments or Path(arguments[0]).name != "curl":
+        raise ValueError(f"{path} must contain one Chrome 'Copy as cURL' command")
+
+    captured: dict[str, str] = {}
+    index = 1
+    while index < len(arguments):
+        argument = arguments[index]
+        header: str | None = None
+        if argument in {"-H", "--header", "-b", "--cookie"}:
+            index += 1
+            if index >= len(arguments):
+                raise ValueError(f"incomplete {argument} option in {path}")
+            if argument in {"-b", "--cookie"}:
+                captured["cookie"] = arguments[index]
+            else:
+                header = arguments[index]
+        elif argument.startswith("--header="):
+            header = argument.partition("=")[2]
+        elif argument.startswith("--cookie="):
+            captured["cookie"] = argument.partition("=")[2]
+        if header and ":" in header:
+            name, value = header.split(":", 1)
+            name = name.strip().lower()
+            if name in SESSION_HEADER_ALLOWLIST:
+                captured[name] = value.strip()
+        index += 1
+
+    if not captured.get("cookie"):
+        raise ValueError(
+            f"{path} contains no Cookie header; copy a successful Zepto search API request"
+        )
+    return captured
+
+
 def write_csv(path: Path, rows: Iterable[ProductRow]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as handle:
@@ -777,17 +846,24 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--request-delay", type=float, default=0.75)
     parser.add_argument("--raw-samples", type=int, default=6)
     parser.add_argument("--timeout", type=float, default=20.0)
+    parser.add_argument(
+        "--session-curl",
+        type=Path,
+        help="local Chrome 'Copy as cURL' file; parsed but never executed",
+    )
     return parser
 
 
 def main(argv: Sequence[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
-    cookie = os.environ.get("ZEPTO_COOKIE", "")
+    browser_headers = load_curl_session(args.session_curl) if args.session_curl else {}
+    cookie = browser_headers.pop("cookie", os.environ.get("ZEPTO_COOKIE", ""))
     client = ZeptoClient(
         cookie=cookie,
         timeout=args.timeout,
         device_id=os.environ.get("ZEPTO_DEVICE_ID"),
         session_id=os.environ.get("ZEPTO_SESSION_ID"),
+        browser_headers=browser_headers,
     )
     summary = run_collection(
         client,

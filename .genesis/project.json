@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-11-27T18:09:32.997Z",
-    "updated_at": "2026-11-27T18:58:59.577Z"
+    "updated_at": "2026-11-28T04:35:04.396Z"
   },
   "policy": {
     "ponytail": "full",
@@ -283,11 +283,11 @@
           "mandatory": true,
           "status": "pass",
           "evidence": {
-            "path": ".genesis/evidence/STAGE-1-ZEPTO-stage1-tests-f1e78a91-9a18-4638-8e39-669780bf0664.json",
-            "hash": "22133c45a5b1dc9b7adebefa52775ff369de73064b967ac1616923e1fca005e7",
-            "source_hash": "9995031fddcb8be75fb4b1b3c23f608f14ed7928fbe2dfbac3a17171b1f3feb4",
+            "path": ".genesis/evidence/STAGE-1-ZEPTO-stage1-tests-805d1f42-bc83-4d2a-914f-d59af2869e21.json",
+            "hash": "38df8d46321eddc31d2fc15fdadcf0a55db50badd9574728e91461844fa39e62",
+            "source_hash": "45e7be22e8de9dfea3aeadd986754c659c831ad458e2873d915e8179a5d11428",
             "config_hash": "d5ad0ba85a92969100ff8a9766cee3d32fbe05d401d7dde9eb53389f5cbbb71f",
-            "observed_at": "2026-11-27T18:58:59.556Z"
+            "observed_at": "2026-11-28T04:35:04.373Z"
           }
         },
         {
@@ -655,6 +655,30 @@
       "cost": null,
       "stop_reason": null,
       "ended_at": "2026-11-27T18:58:59.556Z"
+    },
+    {
+      "id": "805d1f42-bc83-4d2a-914f-d59af2869e21",
+      "task": "STAGE-1-ZEPTO",
+      "kind": "gate",
+      "command": "python -m unittest tests.test_zepto -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 803329,
+      "child_pid": 803366,
+      "started_at": "2026-11-28T04:35:04.012Z",
+      "status": "passed",
+      "before_hash": "45e7be22e8de9dfea3aeadd986754c659c831ad458e2873d915e8179a5d11428",
+      "config_hash": "d5ad0ba85a92969100ff8a9766cee3d32fbe05d401d7dde9eb53389f5cbbb71f",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-28T04:35:04.373Z"
     }
   ],
   "authorizations": [],

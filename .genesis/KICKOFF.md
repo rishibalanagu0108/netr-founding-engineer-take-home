@@ -17,7 +17,7 @@ Load Genesis and official Ponytail full, then run `genesis brief .` for the curr
 Fetch full records with `genesis context . --id ID` only when needed. Do not load project.json or historical proof wholesale.
 Ask the index before reading code: `genesis query . search|scope|callers|callees|impact|path` (`--json` for parsing). Run `genesis query . impact PATH` before editing shared code. Answers are advisory static analysis; `ambiguous` means candidates were not ruled out, so confirm in source.
 Run `genesis serve .` for a live map of the repository when structure is unclear; it reindexes on save and is read-only. Run `genesis index .` if the index is stale and nothing is watching.
-Context fingerprint: 3f8634fae8bfba08b4f028af3200e55706082a9b72c1fe3494b32175a02a613c. Use --since only after receiving that full packet; kickoff is not the packet.
+Context fingerprint: b6f24703c12f33dac6bc48e463c08cef9f30f51b1e4e8e68c0bb49622b9e7835. Use --since only after receiving that full packet; kickoff is not the packet.
 - KNOWLEDGE-400310f3: Zepto API WAF boundary
 - KNOWLEDGE-d947bfb1: Zepto web request flow
 - KNOWLEDGE-971b6634: QuickShelf trust conditions

@@ -19,6 +19,7 @@ from netr.zepto import (  # noqa: E402
     ZeptoClient,
     ZeptoWAFChallenge,
     has_reached_end,
+    load_curl_session,
     normalise_products,
     sanitise,
     write_csv,
@@ -44,6 +45,22 @@ def response(status, body=None, headers=None):
 
 
 class ZeptoClientTests(unittest.TestCase):
+    def test_loads_allowlisted_headers_without_executing_curl(self):
+        command = """curl 'https://bff-gateway.zepto.com/search' \\
+  -H 'user-agent: Browser 1' \\
+  -H 'authorization: must-not-be-loaded' \\
+  -H 'cookie: aws-waf-token=temporary; location=store' \\
+  -H 'x-unrelated: ignored'"""
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "session.curl"
+            path.write_text(command, encoding="utf-8")
+            headers = load_curl_session(path)
+
+        self.assertEqual("Browser 1", headers["user-agent"])
+        self.assertEqual("aws-waf-token=temporary; location=store", headers["cookie"])
+        self.assertNotIn("authorization", headers)
+        self.assertNotIn("x-unrelated", headers)
+
     def test_retries_are_bounded_and_honour_retry_after(self):
         transport = ScriptedTransport(
             [
