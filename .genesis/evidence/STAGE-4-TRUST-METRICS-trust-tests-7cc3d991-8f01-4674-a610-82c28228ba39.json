@@ -1,0 +1,30 @@
+{
+  "task": "STAGE-4-TRUST-METRICS",
+  "gate": "trust-tests",
+  "kind": "command",
+  "attempt": "7cc3d991-8f01-4674-a610-82c28228ba39",
+  "command": "python -m unittest tests.test_quality_metrics -v",
+  "started_at": "2026-11-28T18:04:57.704Z",
+  "observed_at": "2026-11-28T18:04:58.148Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "",
+  "stderr": "test_metrics_are_weighted_deterministic_and_exclude_suspicious_data (tests.test_quality_metrics.QualityMetricTests.test_metrics_are_weighted_deterministic_and_exclude_suspicious_data) ... ok\ntest_quality_report_separates_trusted_and_untrusted_scopes (tests.test_quality_metrics.QualityMetricTests.test_quality_report_separates_trusted_and_untrusted_scopes) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.087s\n\nOK\n",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "28e4a689337d1c4160be1da01377f10aeb9e8071",
+    "dirty": true
+  },
+  "source_hash": "17b65a1e34c8139a106b9f64942b08705c82d95fb290fc47df62c9384339bf31",
+  "before_hash": "17b65a1e34c8139a106b9f64942b08705c82d95fb290fc47df62c9384339bf31",
+  "config_hash": "e419015b7d7d17c5f3f760407ace6d3f24127616f7b997cde80e0267c4a510c6",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "ffea701a8bcf6ff5c8d01773fffbfb066810722545743526d6db66f5313bd35e"
+}

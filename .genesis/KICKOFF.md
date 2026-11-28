@@ -4,11 +4,11 @@
 
 - objective: Build the Netr founding engineer take-home: a reliable resumable QuickShelf data pipeline, trustworthy analytics dashboard, evidence-backed AI ask-box, and a separate real Zepto data collection deliverable.
 - phase/status: build/active
-- active task: STAGE-4-TRUST-METRICS — Classify measurement quality and calculate verified Peakfuel visibility, stock, trend, and competitor metrics.
+- active task: STAGE-5-DASHBOARD — Deliver one focused morning page showing Peakfuel changes, causes, stock risks, competitors, and data coverage.
 - blocker: none
 - next action: Run the task pre-flight.
 - phase instruction: Implement only the active task and prove it against current sources. Check `genesis query . impact PATH` before editing shared code.
-- gates: trust-tests:pending, independent-review:pending
+- gates: dashboard-tests:pending
 - recent failures: none
 
 ## Resume
@@ -17,9 +17,9 @@ Load Genesis and official Ponytail full, then run `genesis brief .` for the curr
 Fetch full records with `genesis context . --id ID` only when needed. Do not load project.json or historical proof wholesale.
 Ask the index before reading code: `genesis query . search|scope|callers|callees|impact|path` (`--json` for parsing). Run `genesis query . impact PATH` before editing shared code. Answers are advisory static analysis; `ambiguous` means candidates were not ruled out, so confirm in source.
 Run `genesis serve .` for a live map of the repository when structure is unclear; it reindexes on save and is read-only. Run `genesis index .` if the index is stale and nothing is watching.
-Context fingerprint: 7d020ed20b0f669c4ac9fdb3bd227445d527b14304806fb18c088e74ae8a492b. Use --since only after receiving that full packet; kickoff is not the packet.
-- DECISION-9cfb05a4: SQLite foundation and atomic work units
-- KNOWLEDGE-45f32a69: Assignment source requirements
+Context fingerprint: 3b509697b14b793604332601190d71c62fa265b633b98a009ad116b1acb4ccad. Use --since only after receiving that full packet; kickoff is not the packet.
+- DECISION-4ead63c0: Trusted visibility and stock metric definitions
+- DECISION-9546302b: Bound Zepto pagination for complete coverage
 - KNOWLEDGE-11c80e18: Stage 3 real mock-server pagination smoke
 Applicable invariants, active rules, authorization and proof references are in the packet. Truncated summaries are retrieval pointers, not the full evidence.
 Reuse fresh gates with --reuse. Reconcile interrupted attempts before replaying commands. Report state → evidence → blocker → next action; checkpoint before stopping.

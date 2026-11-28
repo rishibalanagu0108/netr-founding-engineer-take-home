@@ -34,15 +34,15 @@
 
 ### STAGE-4-TRUST-METRICS — Classify measurement quality and calculate verified Peakfuel visibility, stock, trend, and competitor metrics.
 
-- state/risk: active / medium
+- state/risk: done / medium
 - requirements: FR-9, FR-10, NFR-4, NFR-8, AC-6, AC-7, AC-8
 - scope: src/netr/quality.py, src/netr/metrics.py, tests/test_quality_metrics.py
-- gates: trust-tests: python -m unittest tests.test_quality_metrics -v, independent-review: pending
+- gates: trust-tests: python -m unittest tests.test_quality_metrics -v, independent-review: pass
 - next: Run the task pre-flight.
 
 ### STAGE-5-DASHBOARD — Deliver one focused morning page showing Peakfuel changes, causes, stock risks, competitors, and data coverage.
 
-- state/risk: queued / low
+- state/risk: active / low
 - requirements: FR-11, NFR-9, AC-9
 - scope: src/netr/web.py, src/netr/templates, src/netr/static, tests/test_dashboard.py
 - gates: dashboard-tests: python -m unittest tests.test_dashboard -v

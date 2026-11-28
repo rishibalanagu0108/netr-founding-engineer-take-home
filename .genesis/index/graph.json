@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "Netr_Founding_Engineer_Take_Home",
-  "revision": "d63a940a00b65930fe5785394a856304ab5f23ed",
-  "sourceHash": "4a3e923b0900a016c1ac2699b4574b7b0f476e518117ed74be7f73136264907b",
+  "revision": "28e4a689337d1c4160be1da01377f10aeb9e8071",
+  "sourceHash": "da070c276d779513521c185ade84a139925b3d1b8dcadaa3855c8a3142170cab",
   "provenance": {
     "tool": "genesis-graphizer",
     "method": "static-analysis",
@@ -38,6 +38,26 @@
       "confidence": 1,
       "extractor": "filesystem",
       "contentHash": "43f103a0819102df7b22740db99d2dc4311990fe2ad55d7f7e660743ea0988d0"
+    },
+    {
+      "id": "file:src/netr/metrics.py",
+      "type": "file",
+      "label": "src/netr/metrics.py",
+      "path": "src/netr/metrics.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "2f2325111b4d4f7436046fc8cc005358545cd4b01d7d960c43e8312fb38dc5c7"
+    },
+    {
+      "id": "file:src/netr/quality.py",
+      "type": "file",
+      "label": "src/netr/quality.py",
+      "path": "src/netr/quality.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "da0b6f43ef6bd219620fd717dcdb7c51c71c431f4d783402912bf0837483dcdf"
     },
     {
       "id": "file:src/netr/quickshelf.py",
@@ -80,6 +100,16 @@
       "contentHash": "28720ef05c461ffd0143f4d17289967acaf205aac78b0233118c4a163242496a"
     },
     {
+      "id": "file:tests/test_quality_metrics.py",
+      "type": "file",
+      "label": "tests/test_quality_metrics.py",
+      "path": "tests/test_quality_metrics.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "61f6f54480c9a345d254c93fdaed84c82dfe8eb9c6b768e9cb0b4496f04b4f05"
+    },
+    {
       "id": "file:tests/test_zepto.py",
       "type": "file",
       "label": "tests/test_zepto.py",
@@ -106,6 +136,24 @@
       "confidence": 0.85,
       "extractor": "import",
       "contentHash": "a7a6db4e64e0f4429b8fb729a0f0455795a2ad77cbb97793008973e15cf8dfee"
+    },
+    {
+      "id": "package:pypi:netr.metrics",
+      "type": "package",
+      "label": "netr.metrics",
+      "ecosystem": "pypi",
+      "confidence": 0.85,
+      "extractor": "import",
+      "contentHash": "329a767a2440d79f4cca41f43dd7bd059c0d24c561265b4a83a1695e99eaff6d"
+    },
+    {
+      "id": "package:pypi:netr.quality",
+      "type": "package",
+      "label": "netr.quality",
+      "ecosystem": "pypi",
+      "confidence": 0.85,
+      "extractor": "import",
+      "contentHash": "e915e56d49af1106ac308bd141896a4a859becf587dcae8680f68e600649385a"
     },
     {
       "id": "package:pypi:netr.quickshelf",
@@ -151,6 +199,15 @@
       "confidence": 0.85,
       "extractor": "standard-library",
       "contentHash": "0bec536de8d30a9859af4d8f96daab44481b8cceadf74d87a64764265ceaae90"
+    },
+    {
+      "id": "runtime:python:collections",
+      "type": "runtime",
+      "label": "collections",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "b38a759571a8eba4f4cef3b0de1fb63b0426a3b3d50b75ec77872e444d0f9f8d"
     },
     {
       "id": "runtime:python:csv",
@@ -682,6 +739,114 @@
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "7570bd2018447a05d9bc8ec87588c842fc22df31fcb59bc425ba835a9021c86c"
+    },
+    {
+      "id": "symbol:src/netr/metrics.py#function:_scope_visibility",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_scope_visibility",
+      "label": "_scope_visibility",
+      "path": "src/netr/metrics.py",
+      "line": 19,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "bd80129c91b263e324c754dc8d3e969cb1457c5b851d05e9f31c6472a6c2d09e"
+    },
+    {
+      "id": "symbol:src/netr/metrics.py#function:_weighted_average",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_weighted_average",
+      "label": "_weighted_average",
+      "path": "src/netr/metrics.py",
+      "line": 12,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "518deab6e573e9c5ca154af2fde85cce6bc7b833e90e0b8a91a02fb367ba9e5d"
+    },
+    {
+      "id": "symbol:src/netr/metrics.py#function:calculate_metrics",
+      "type": "symbol",
+      "kind": "function",
+      "name": "calculate_metrics",
+      "label": "calculate_metrics",
+      "path": "src/netr/metrics.py",
+      "line": 28,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "ffdf5828f9fc4b9ee24007dac673e952732eca8ed0ba24a0873e2aa86d97a481"
+    },
+    {
+      "id": "symbol:src/netr/metrics.py#function:calculate_metrics.day_coverage",
+      "type": "symbol",
+      "kind": "function",
+      "name": "calculate_metrics.day_coverage",
+      "label": "calculate_metrics.day_coverage",
+      "path": "src/netr/metrics.py",
+      "line": 116,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b8b8ed5cc4596d5dfbc674cbcba1d4544d373baa3838538ad932c18ef3617aa8"
+    },
+    {
+      "id": "symbol:src/netr/metrics.py#function:calculate_metrics.visibility",
+      "type": "symbol",
+      "kind": "function",
+      "name": "calculate_metrics.visibility",
+      "label": "calculate_metrics.visibility",
+      "path": "src/netr/metrics.py",
+      "line": 71,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "74c66d93bf9e69a03c2ef039927d64327f94c5fb5490011dd5af98453b731251"
+    },
+    {
+      "id": "symbol:src/netr/quality.py#function:_classify_scope",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_classify_scope",
+      "label": "_classify_scope",
+      "path": "src/netr/quality.py",
+      "line": 66,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "6f4845e3332dd36f07ecfbb57558b8bfbec0728784efdbd4a04f50f327514be1"
+    },
+    {
+      "id": "symbol:src/netr/quality.py#function:_placeholders",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_placeholders",
+      "label": "_placeholders",
+      "path": "src/netr/quality.py",
+      "line": 13,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "ab040f91c34648e3b6c1c5ca9df2a4c4173d64a021970eb52109634566cb1e3e"
+    },
+    {
+      "id": "symbol:src/netr/quality.py#function:classify_scopes",
+      "type": "symbol",
+      "kind": "function",
+      "name": "classify_scopes",
+      "label": "classify_scopes",
+      "path": "src/netr/quality.py",
+      "line": 17,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "01eb1802c77be686d1fe2b1ee382c97081c5e21699c91a9406776e934c127a44"
+    },
+    {
+      "id": "symbol:src/netr/quality.py#function:quality_report",
+      "type": "symbol",
+      "kind": "function",
+      "name": "quality_report",
+      "label": "quality_report",
+      "path": "src/netr/quality.py",
+      "line": 112,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "51eb6c188a6195d6f218ad04913c3c32ed05030692b8c000503828c8a72389a2"
     },
     {
       "id": "symbol:src/netr/quickshelf.py#class:HTTPResponse",
@@ -1668,6 +1833,102 @@
       "contentHash": "ae2e781083fc5885ff2cad54180f1ad00a6419b91aad85092e066ea87ec157ac"
     },
     {
+      "id": "symbol:tests/test_quality_metrics.py#class:QualityMetricTests",
+      "type": "symbol",
+      "kind": "class",
+      "name": "QualityMetricTests",
+      "label": "QualityMetricTests",
+      "path": "tests/test_quality_metrics.py",
+      "line": 30,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "12ad286be77c0e06a59fe16e93795d5bb619e180b0d004ecde6ae6d3f4c18a74"
+    },
+    {
+      "id": "symbol:tests/test_quality_metrics.py#function:product",
+      "type": "symbol",
+      "kind": "function",
+      "name": "product",
+      "label": "product",
+      "path": "tests/test_quality_metrics.py",
+      "line": 17,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "a716db5851d249a9a9bc872dc7d1f984d0a40426fab0027c04483a2ec1753c00"
+    },
+    {
+      "id": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.add_job",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QualityMetricTests.add_job",
+      "label": "QualityMetricTests.add_job",
+      "path": "tests/test_quality_metrics.py",
+      "line": 49,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "e98c16e4870f38a66c4586f1ef76c8ae71279b5576eda1aa2b6fde6135c1f60d"
+    },
+    {
+      "id": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.payload",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QualityMetricTests.payload",
+      "label": "QualityMetricTests.payload",
+      "path": "tests/test_quality_metrics.py",
+      "line": 68,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "fe1cf2ce65fda0529c751847975816ecef3d0384461937f4989d37e891f41384"
+    },
+    {
+      "id": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.setUp",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QualityMetricTests.setUp",
+      "label": "QualityMetricTests.setUp",
+      "path": "tests/test_quality_metrics.py",
+      "line": 31,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "1013958a6bb07e9677381eb352111a42e1c235724f467275230dbd4c278bf27c"
+    },
+    {
+      "id": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.tearDown",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QualityMetricTests.tearDown",
+      "label": "QualityMetricTests.tearDown",
+      "path": "tests/test_quality_metrics.py",
+      "line": 45,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b9dd5fabe64df20695200b54f39818472b087e0ed01c0fe2464c166e611f234c"
+    },
+    {
+      "id": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_metrics_are_weighted_deterministic_and_exclude_suspicious_data",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QualityMetricTests.test_metrics_are_weighted_deterministic_and_exclude_suspicious_data",
+      "label": "QualityMetricTests.test_metrics_are_weighted_deterministic_and_exclude_suspicious_data",
+      "path": "tests/test_quality_metrics.py",
+      "line": 97,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "80075212b83c3c93f62828f43265ea4880e7745823aa4550ef6282b43ac72ed0"
+    },
+    {
+      "id": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_quality_report_separates_trusted_and_untrusted_scopes",
+      "type": "symbol",
+      "kind": "function",
+      "name": "QualityMetricTests.test_quality_report_separates_trusted_and_untrusted_scopes",
+      "label": "QualityMetricTests.test_quality_report_separates_trusted_and_untrusted_scopes",
+      "path": "tests/test_quality_metrics.py",
+      "line": 79,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "6998d6f58470aa5536b1910b128e6c753cc508dab99d231f36a72374950bfc7f"
+    },
+    {
       "id": "symbol:tests/test_zepto.py#class:NormalisationTests",
       "type": "symbol",
       "kind": "class",
@@ -2185,6 +2446,87 @@
       "type": "calls",
       "source": "symbol:src/netr/db.py#function:recover_running_jobs",
       "target": "symbol:src/netr/db.py#function:utc_now",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/metrics.py#function:calculate_metrics",
+      "target": "symbol:src/netr/metrics.py#function:_weighted_average",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/metrics.py#function:calculate_metrics",
+      "target": "symbol:src/netr/metrics.py#function:calculate_metrics.day_coverage",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/metrics.py#function:calculate_metrics",
+      "target": "symbol:src/netr/metrics.py#function:calculate_metrics.visibility",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/metrics.py#function:calculate_metrics",
+      "target": "symbol:src/netr/quality.py#function:classify_scopes",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 0.7,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/metrics.py#function:calculate_metrics.visibility",
+      "target": "symbol:src/netr/metrics.py#function:_scope_visibility",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/metrics.py#function:calculate_metrics.visibility",
+      "target": "symbol:src/netr/metrics.py#function:_weighted_average",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quality.py#function:classify_scopes",
+      "target": "symbol:src/netr/quality.py#function:_classify_scope",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quality.py#function:classify_scopes",
+      "target": "symbol:src/netr/quality.py#function:_placeholders",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quality.py#function:quality_report",
+      "target": "symbol:src/netr/quality.py#function:classify_scopes",
       "tier": "proven",
       "resolved": true,
       "confidence": 1,
@@ -3463,6 +3805,132 @@
     },
     {
       "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.add_job",
+      "target": "symbol:src/netr/db.py#function:record_response",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:record_response"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.setUp",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.setUp",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.setUp",
+      "target": "symbol:src/netr/db.py#function:save_discovery",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:save_discovery"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_metrics_are_weighted_deterministic_and_exclude_suspicious_data",
+      "target": "symbol:src/netr/metrics.py#function:calculate_metrics",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/metrics.py#function:calculate_metrics"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_metrics_are_weighted_deterministic_and_exclude_suspicious_data",
+      "target": "symbol:tests/test_quality_metrics.py#function:product",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_metrics_are_weighted_deterministic_and_exclude_suspicious_data",
+      "target": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.add_job",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_metrics_are_weighted_deterministic_and_exclude_suspicious_data",
+      "target": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.payload",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_quality_report_separates_trusted_and_untrusted_scopes",
+      "target": "symbol:src/netr/quality.py#function:quality_report",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quality.py#function:quality_report"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_quality_report_separates_trusted_and_untrusted_scopes",
+      "target": "symbol:tests/test_quality_metrics.py#function:product",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_quality_report_separates_trusted_and_untrusted_scopes",
+      "target": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.add_job",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_quality_report_separates_trusted_and_untrusted_scopes",
+      "target": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.payload",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
       "source": "symbol:tests/test_zepto.py#function:NormalisationTests.test_csv_has_assignment_columns",
       "target": "symbol:src/netr/zepto.py#function:normalise_products",
       "tier": "ambiguous",
@@ -3963,6 +4431,87 @@
       "source": "file:src/netr/db.py",
       "target": "symbol:src/netr/db.py#function:utc_now",
       "line": 76,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/metrics.py",
+      "target": "symbol:src/netr/metrics.py#function:_scope_visibility",
+      "line": 19,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/metrics.py",
+      "target": "symbol:src/netr/metrics.py#function:_weighted_average",
+      "line": 12,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/metrics.py",
+      "target": "symbol:src/netr/metrics.py#function:calculate_metrics",
+      "line": 28,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/metrics.py",
+      "target": "symbol:src/netr/metrics.py#function:calculate_metrics.day_coverage",
+      "line": 116,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/metrics.py",
+      "target": "symbol:src/netr/metrics.py#function:calculate_metrics.visibility",
+      "line": 71,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quality.py",
+      "target": "symbol:src/netr/quality.py#function:_classify_scope",
+      "line": 66,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quality.py",
+      "target": "symbol:src/netr/quality.py#function:_placeholders",
+      "line": 13,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quality.py",
+      "target": "symbol:src/netr/quality.py#function:classify_scopes",
+      "line": 17,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/quality.py",
+      "target": "symbol:src/netr/quality.py#function:quality_report",
+      "line": 112,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -4707,6 +5256,78 @@
     },
     {
       "type": "defines",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "symbol:tests/test_quality_metrics.py#class:QualityMetricTests",
+      "line": 30,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "symbol:tests/test_quality_metrics.py#function:product",
+      "line": 17,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.add_job",
+      "line": 49,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.payload",
+      "line": 68,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.setUp",
+      "line": 31,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.tearDown",
+      "line": 45,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_metrics_are_weighted_deterministic_and_exclude_suspicious_data",
+      "line": 97,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "symbol:tests/test_quality_metrics.py#function:QualityMetricTests.test_quality_report_separates_trusted_and_untrusted_scopes",
+      "line": 79,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
       "source": "file:tests/test_zepto.py",
       "target": "symbol:tests/test_zepto.py#class:NormalisationTests",
       "line": 124,
@@ -5075,6 +5696,96 @@
       "target": "runtime:python:typing",
       "specifier": "typing",
       "line": 9,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/metrics.py",
+      "target": "file:src/netr/quality.py",
+      "specifier": ".quality",
+      "line": 9,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/metrics.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/metrics.py",
+      "target": "runtime:python:collections",
+      "specifier": "collections",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/metrics.py",
+      "target": "runtime:python:sqlite3",
+      "specifier": "sqlite3",
+      "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/metrics.py",
+      "target": "runtime:python:typing",
+      "specifier": "typing",
+      "line": 7,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/quality.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/quality.py",
+      "target": "runtime:python:collections",
+      "specifier": "collections",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/quality.py",
+      "target": "runtime:python:sqlite3",
+      "specifier": "sqlite3",
+      "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/quality.py",
+      "target": "runtime:python:typing",
+      "specifier": "typing",
+      "line": 7,
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
@@ -5511,6 +6222,86 @@
     },
     {
       "type": "imports",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "package:pypi:netr",
+      "specifier": "netr",
+      "line": 12,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "package:pypi:netr.metrics",
+      "specifier": "netr.metrics",
+      "line": 13,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "package:pypi:netr.quality",
+      "specifier": "netr.quality",
+      "line": 14,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "runtime:python:sys",
+      "specifier": "sys",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "runtime:python:tempfile",
+      "specifier": "tempfile",
+      "line": 4,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_quality_metrics.py",
+      "target": "runtime:python:unittest",
+      "specifier": "unittest",
+      "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
       "source": "file:tests/test_zepto.py",
       "target": "package:pypi:netr.zepto",
       "specifier": "netr.zepto",
@@ -5637,6 +6428,6 @@
   ],
   "warnings": [],
   "stats": {
-    "unresolvedCalls": 350
+    "unresolvedCalls": 403
   }
 }
