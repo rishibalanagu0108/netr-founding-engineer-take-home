@@ -42,7 +42,7 @@
 
 ### STAGE-5-DASHBOARD — Deliver one focused morning page showing Peakfuel changes, causes, stock risks, competitors, and data coverage.
 
-- state/risk: active / low
+- state/risk: done / low
 - requirements: FR-11, NFR-9, AC-9
 - scope: src/netr/web.py, src/netr/templates, src/netr/static, tests/test_dashboard.py
 - gates: dashboard-tests: python -m unittest tests.test_dashboard -v
@@ -50,7 +50,7 @@
 
 ### STAGE-6-ASKBOX-DELIVERY — Add a constrained evidence-backed ask-box and complete reproducible tests, documentation, scaling notes, chat logs, and final packaging.
 
-- state/risk: queued / medium
+- state/risk: active / medium
 - requirements: FR-12, FR-13, FR-14, FR-15, NFR-6, NFR-8, AC-10, AC-11, AC-12, AC-13
 - scope: src/netr/askbox.py, tests, README.md, docs, outputs
 - gates: full-tests: python -m unittest discover -s tests -v, independent-review: pending

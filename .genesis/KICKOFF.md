@@ -4,11 +4,11 @@
 
 - objective: Build the Netr founding engineer take-home: a reliable resumable QuickShelf data pipeline, trustworthy analytics dashboard, evidence-backed AI ask-box, and a separate real Zepto data collection deliverable.
 - phase/status: build/active
-- active task: STAGE-5-DASHBOARD — Deliver one focused morning page showing Peakfuel changes, causes, stock risks, competitors, and data coverage.
+- active task: STAGE-6-ASKBOX-DELIVERY — Add a constrained evidence-backed ask-box and complete reproducible tests, documentation, scaling notes, chat logs, and final packaging.
 - blocker: none
 - next action: Run the task pre-flight.
 - phase instruction: Implement only the active task and prove it against current sources. Check `genesis query . impact PATH` before editing shared code.
-- gates: dashboard-tests:pending
+- gates: full-tests:pending, independent-review:pending
 - recent failures: none
 
 ## Resume
@@ -17,9 +17,9 @@ Load Genesis and official Ponytail full, then run `genesis brief .` for the curr
 Fetch full records with `genesis context . --id ID` only when needed. Do not load project.json or historical proof wholesale.
 Ask the index before reading code: `genesis query . search|scope|callers|callees|impact|path` (`--json` for parsing). Run `genesis query . impact PATH` before editing shared code. Answers are advisory static analysis; `ambiguous` means candidates were not ruled out, so confirm in source.
 Run `genesis serve .` for a live map of the repository when structure is unclear; it reindexes on save and is read-only. Run `genesis index .` if the index is stale and nothing is watching.
-Context fingerprint: 3b509697b14b793604332601190d71c62fa265b633b98a009ad116b1acb4ccad. Use --since only after receiving that full packet; kickoff is not the packet.
-- DECISION-4ead63c0: Trusted visibility and stock metric definitions
-- DECISION-9546302b: Bound Zepto pagination for complete coverage
-- KNOWLEDGE-11c80e18: Stage 3 real mock-server pagination smoke
+Context fingerprint: 0e02afd018f9e214cc40b82294f64067125f1371333d0a16853ec2e003c7c823. Use --since only after receiving that full packet; kickoff is not the packet.
+- KNOWLEDGE-45f32a69: Assignment source requirements
+- ASSUMPTION-bc5992d0: Unless the human requests another stack, use one Python application, SQLite, a lightweight server-re…
+- KNOWLEDGE-5f366d16: Stage 5 human approval
 Applicable invariants, active rules, authorization and proof references are in the packet. Truncated summaries are retrieval pointers, not the full evidence.
 Reuse fresh gates with --reuse. Reconcile interrupted attempts before replaying commands. Report state → evidence → blocker → next action; checkpoint before stopping.

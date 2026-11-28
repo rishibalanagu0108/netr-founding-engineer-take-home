@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Peakfuel Morning View</title>
+  <link rel="stylesheet" href="/static/dashboard.css">
+</head>
+<body data-state="$page_state">
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Netr dashboard home">Netr</a>
+    <p>Peakfuel search intelligence</p>
+    <span class="coverage-chip">$coverage coverage</span>
+  </header>
+
+  <main>
+    <section class="lead" aria-labelledby="main-conclusion">
+      <div>
+        <p class="eyebrow">Morning view for $latest_day</p>
+        <h1 id="main-conclusion">$headline</h1>
+        <p class="lead-copy">$summary</p>
+      </div>
+      <dl class="lead-reading">
+        <div><dt>Latest visibility</dt><dd>$latest_visibility</dd></div>
+        <div><dt>Daily movement</dt><dd>$change</dd></div>
+        <div><dt>Latest-day coverage</dt><dd>$latest_coverage</dd></div>
+      </dl>
+    </section>
+
+    <section class="metric-strip" aria-label="Peakfuel headline metrics">
+      <div><span>First-screen visibility</span><strong>$overall_visibility</strong></div>
+      <div><span>Organic visibility</span><strong>$organic_visibility</strong></div>
+      <div><span>Sponsored visibility</span><strong>$sponsored_visibility</strong></div>
+      <div><span>Stock availability</span><strong>$stock_availability</strong></div>
+    </section>
+
+    <div class="dashboard-grid">
+      <section class="panel drivers" aria-labelledby="drivers-title">
+        <div class="section-heading">
+          <h2 id="drivers-title">What moved visibility</h2>
+          <p>$previous_day to $latest_day</p>
+        </div>
+        <div class="driver-columns">
+          <div>
+            <h3>Keywords</h3>
+            <ul>$keyword_drivers</ul>
+          </div>
+          <div>
+            <h3>Stores</h3>
+            <ul>$store_drivers</ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel stock" aria-labelledby="stock-title">
+        <div class="section-heading">
+          <h2 id="stock-title">Stock risk</h2>
+          <p>Lowest trusted availability first</p>
+        </div>
+        <ul>$stock_risks</ul>
+      </section>
+
+      <section class="panel competitors" aria-labelledby="competitor-title">
+        <div class="section-heading">
+          <h2 id="competitor-title">Competitor movement</h2>
+          <p>Change in first-screen share</p>
+        </div>
+        <ul>$competitors</ul>
+      </section>
+
+      <section class="panel quality" aria-labelledby="quality-title">
+        <div class="section-heading">
+          <h2 id="quality-title">Can I trust this?</h2>
+          <p>$coverage_detail</p>
+        </div>
+        <strong class="coverage-number">$coverage</strong>
+        <dl class="quality-breakdown">
+          <div><dt>Complete</dt><dd>$complete_count</dd></div>
+          <div><dt>Valid empty</dt><dd>$empty_count</dd></div>
+          <div><dt>Incomplete</dt><dd>$incomplete_count</dd></div>
+          <div><dt>Failed</dt><dd>$failed_count</dd></div>
+          <div><dt>Suspicious</dt><dd>$suspicious_count</dd></div>
+        </dl>
+      </section>
+    </div>
+
+    <section class="empty-state" aria-live="polite">
+      <h2>No trusted measurements yet</h2>
+      <p>Run or resume the QuickShelf crawler, then refresh this page.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Visibility is the search-volume-weighted share of available positions 1-8. Untrusted measurements are excluded.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "task": "STAGE-5-DASHBOARD",
+  "gate": "dashboard-tests",
+  "kind": "command",
+  "attempt": "f428460b-f80c-403c-9c27-cd2f63a228f0",
+  "command": "python -m unittest tests.test_dashboard -v",
+  "started_at": "2026-11-28T18:38:05.279Z",
+  "observed_at": "2026-11-28T18:38:05.834Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "",
+  "stderr": "test_empty_database_renders_an_actionable_empty_state (tests.test_dashboard.DashboardTests.test_empty_database_renders_an_actionable_empty_state) ... ok\ntest_morning_page_exposes_change_causes_stock_competitors_and_coverage (tests.test_dashboard.DashboardTests.test_morning_page_exposes_change_causes_stock_competitors_and_coverage) ... ok\ntest_stylesheet_has_mobile_and_dark_mode_fallbacks (tests.test_dashboard.DashboardTests.test_stylesheet_has_mobile_and_dark_mode_fallbacks) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.096s\n\nOK\n",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "5f93cb83170eb0bbf3783e678e3a85a899014b1f",
+    "dirty": true
+  },
+  "source_hash": "915ad2512ec66076d1f0832f94691918d678e0ee48dfeb68daed12dfc5cd3b94",
+  "before_hash": "915ad2512ec66076d1f0832f94691918d678e0ee48dfeb68daed12dfc5cd3b94",
+  "config_hash": "b4b8b91bca65f7930a25ee118e2c660823caf83d7d94e34567fa5094a555c47e",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "3c0895bba26759b9e66b29dec22ca43fa8f989876c2bee814860b42e5595fcdd"
+}
