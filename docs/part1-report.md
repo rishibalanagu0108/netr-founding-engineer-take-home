@@ -6,7 +6,7 @@ The direct-endpoint collector, data run, and automated checks are complete. The
 final CSV contains **873 real product rows** covering all 3 Bengaluru localities
 and all 10 keywords (30/30 scopes), with 24–30 ranked products per scope, three
 distinct store IDs, six sanitized raw samples, and no failed scopes. The run
-summary records the one-page collection limit explicitly.
+summary records the selected page count.
 
 ## How the collector works
 
@@ -23,9 +23,9 @@ store headers. It requests each search page from
 uses the web application's POST fallback at
 `user-search-service/api/v3/search`. The submitted run deliberately collects the
 first result page for every locality-keyword scope (normally 27–30 ranked
-products) because full 200-product pagination triggered Zepto's HTTP 429 limit
-after roughly 40 requests. The code supports more pages with `--max-pages`, but
-the default prioritizes complete 3 × 10 coverage and a polite request rate.
+products). An exploratory multi-page run triggered Zepto's HTTP 429 rate limit
+after roughly 40 requests, so the submitted collection uses the first page for
+each of the 3 × 10 searches. The code supports more pages with `--max-pages`.
 
 The safest session hand-off is a temporary local file. In Chrome DevTools,
 select a successful Zepto search API request, choose **Copy as cURL (bash)**,
@@ -65,11 +65,10 @@ and no missing locality, keyword, position, product, price, store ID, or crawl
 timestamp. The first visible Koramangala results and prices—SuperYou at ₹63,
 RiteBite at ₹78, and Yoga Bar at ₹29—matched the CSV order and values.
 
-The first full-pagination trial collected 1,155 valid rows before Zepto began
-returning HTTP 429 after roughly 40 requests. Rather than hammer the endpoint or
-present uneven coverage, the submitted run uses one page per scope. A resumable
-follow-up fetched the single final rate-limited scope and produced 873 rows with
-30/30 coverage. All six raw files were re-sanitized after collection and contain
+The first multi-page trial collected 1,155 valid rows before Zepto began
+returning HTTP 429. A resumable follow-up fetched the single final search and
+produced 873 first-page rows with 30/30 search coverage. All six raw files were
+re-sanitized after collection and contain
 no cookies, WAF tokens, authorization values, device IDs, or session IDs.
 
 All submitted first-page rows exposed an available quantity and were in stock.

@@ -121,7 +121,7 @@ Every answer returns its operation, planner, date range, filters, metric definit
 
 ## Part 1: Zepto export
 
-The submitted result is already available at `outputs/part1/zepto_search_results.csv`, with its factual report at `docs/part1-report.md`.
+The submitted result is already available at `outputs/part1/zepto_search_results.csv`, with its factual report at `docs/part1-report.md`. It contains 873 products from the first result page of each of the 30 requested searches.
 
 To repeat collection, copy a successful Zepto search request from Chrome DevTools as cURL and save it outside the repository. The collector parses that file but never executes it:
 
@@ -154,7 +154,6 @@ Do not commit the temporary cURL file, cookies, device IDs, session IDs, or API 
 - Raw QuickShelf payloads are retained in SQLite for auditability; local database files are gitignored.
 - The ask-box supports a deliberately small analytics vocabulary rather than arbitrary SQL or model-generated calculations.
 - QuickShelf is a finite local batch, not a continuously running service.
-- The Zepto output is deliberately bounded to one page per scope after full pagination hit the live endpoint's rate limit. The limitation is explicit in its run summary.
 
 ## Scaling to 40 stores and 150 keywords four times daily
 
@@ -174,7 +173,6 @@ The metric and quality functions should remain deterministic and versioned so a 
 - I rejected arbitrary model-generated SQL. The model may plan an allowlisted operation, while Python owns calculations and evidence.
 - I rejected adding a frontend framework and component dependency for one local page. Server-rendered HTML and native CSS satisfy the task with fewer failure modes.
 - I did not treat successful-looking empty responses as zero. Declared totals, stored rows, identity, and pagination must agree first.
-- I stopped the live Zepto run at one page per scope after observing rate limits instead of submitting uneven coverage or hammering the endpoint.
 - I kept the dashboard template server-only instead of pretending it was a standalone HTML artifact.
 
 ## Repository map

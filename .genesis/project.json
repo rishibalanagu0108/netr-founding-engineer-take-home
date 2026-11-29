@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-11-27T18:09:32.997Z",
-    "updated_at": "2026-11-29T08:13:30.801Z"
+    "updated_at": "2026-11-29T08:26:59.748Z"
   },
   "policy": {
     "ponytail": "full",
@@ -77,14 +77,14 @@
       ]
     },
     "plan_check": {
-      "at": "2026-11-29T07:56:42.140Z",
-      "source_hash": "3e31974766d7df0e4924cfd43aec2ae463786c3328d10b458cb185f643e3b9b3"
+      "at": "2026-11-29T08:24:33.602Z",
+      "source_hash": "5c1ed45185fa0e5c28e7df1571edc37f936de8d9abc71628b64efc5139144b97"
     },
     "plan_approval": {
       "human": "Rishik Kumar",
-      "reason": "User said “Then let’s do that” after the concrete plan to recover 221 transient failures and retain 53 repeatable API failures was presented in chat.",
-      "at": "2026-11-29T07:56:51.126Z",
-      "source_hash": "3e31974766d7df0e4924cfd43aec2ae463786c3328d10b458cb185f643e3b9b3"
+      "reason": "User requested that Zepto no longer be presented as an outstanding limitation; this bounded documentation edit preserves factual scope required by the brief.",
+      "at": "2026-11-29T08:24:37.941Z",
+      "source_hash": "5c1ed45185fa0e5c28e7df1571edc37f936de8d9abc71628b64efc5139144b97"
     }
   },
   "artifacts": [
@@ -337,6 +337,15 @@
       "recorded_at": "2026-11-29T08:06:13.641Z",
       "paths": [],
       "supersedes": "KNOWLEDGE-b219b081"
+    },
+    {
+      "id": "KNOWLEDGE-494a58e6",
+      "title": "Stage 8 human approval",
+      "text": "Rishik Kumar explicitly approved Stage 8 after reviewing the Zepto wording diff and the passing Zepto test gate. The first-page scope and run metadata remain factual.",
+      "source": "Direct user approval in chat on 2026-11-29",
+      "tags": [],
+      "recorded_at": "2026-11-29T08:26:49.067Z",
+      "paths": []
     }
   ],
   "tasks": [
@@ -1046,6 +1055,89 @@
         "tests/test_quality_metrics.py": "b6af3628c9e05dedf2fe13b1ebf66570935f28896977ad36eaa036be5844ea14",
         "tests/test_zepto.py": "fc84b4c53010adffd7d5963fa97f5340871e46b3fc9c0e47290b5252f94cd2b9"
       }
+    },
+    {
+      "id": "STAGE-8-ZEPTO-SCOPE-WORDING",
+      "outcome": "Describe Zepto first-page collection as the chosen submission scope while preserving truthful rate-limit evidence and run metadata",
+      "state": "done",
+      "risk": "low",
+      "owner": null,
+      "scope": [
+        "README.md",
+        "docs/part1-report.md"
+      ],
+      "dependencies": [],
+      "requirements": [
+        "FR-3",
+        "AC-2"
+      ],
+      "inputs": [],
+      "environment": [],
+      "scenarios": [],
+      "gates": [
+        {
+          "id": "zepto-tests",
+          "kind": "command",
+          "command": "python3 -m unittest tests.test_zepto -q",
+          "mandatory": true,
+          "status": "pass",
+          "evidence": {
+            "path": ".genesis/evidence/STAGE-8-ZEPTO-SCOPE-WORDING-zepto-tests-04c025db-27d9-4be9-a89a-00d62441a1e0.json",
+            "hash": "c1a1238652422a582f84c7b68bd23c1401e3f49f6775ef9da034c8fe353e4a65",
+            "source_hash": "982e320ea713cb67be714c058878f953d9aa8caa8644321138c48af737f6abab",
+            "config_hash": "10e28a74ae891ea24b110b378077e7828348c4b74ca23faa95a3b476f52eb03e",
+            "observed_at": "2026-11-29T08:25:17.949Z"
+          }
+        }
+      ],
+      "next_action": "Run the task pre-flight.",
+      "blocker": null,
+      "notes": [],
+      "failures": [],
+      "limitations": [],
+      "created_at": "2026-11-29T08:24:30.889Z",
+      "updated_at": "2026-11-29T08:25:27.187Z",
+      "base_manifest": {
+        ".gitignore": "c2d66dc99c1421b7d7932ae52f71be525cc2c3ba5c9b8c470e07c0d0c9127f56",
+        "BACKGROUND.md": "6ac5fc82d780af75dbadc6faf3838a9c94c82f1306da899d3101f12822399bd2",
+        "Founding Engineer take-home — brief.docx": "daef906d2488ba5f6fac3c6442a1b2181fd141b37e4baadd46173aa718f8d20c",
+        "QUICKSHELF_API.md": "83182b875b821c95f6f2086a264426d55e8ba498fee0b2e21510fa8265511a7e",
+        "README.md": "88935ad0be4fb292b61535e0d126242785a4883d0559bd4c1b22daeca4f6a871",
+        "SPEC.md": "42df2a683d75a549d9815f2a378f92e4edcba4822f8e222db7ece905a2ca7d96",
+        "docs/ai-chat-log.md": "150acf09b9637bb680a1ba882188381bf7ea399f52757fa5e44df12d68dd4a1f",
+        "docs/architecture.md": "4c63c1d619c57382eda0ddfbc363e85053334890b97b684d0d7ba8bff70647f6",
+        "docs/part1-report.md": "5655b6299a87c44b055980e29f30dd63e50d6a04d312df0605f517233063dcbb",
+        "outputs/part1/raw/location-koramangala-5th-block-560095-b73c139.json": "2a768f78e02fdbc30d63ae5860d4f88ade972adb07aef02ae68106f0e7133c5a",
+        "outputs/part1/raw/search-koramangala-5th-block-560095-b73c139-cold-coffee-4c4eabd-p0.json": "bc133a781cd329322d278bc32057e104315beaa06a03fae068c65095f10b08ba",
+        "outputs/part1/raw/search-koramangala-5th-block-560095-b73c139-energy-drink-376e603-p0.json": "c65184b30bce3e4b925ff6a12afbcf207a9d782824c4f4aff660c377d3dfd967",
+        "outputs/part1/raw/search-koramangala-5th-block-560095-b73c139-greek-yogurt-dfa4794-p0.json": "cd279f4691a7757685bc8f23b29c02df743a8ff409c6b2992c796935b3bfc1e8",
+        "outputs/part1/raw/search-koramangala-5th-block-560095-b73c139-peanut-butter-42820c1-p0.json": "de5089e666ee252abb509ed4e4c315a412c631dd969fdc6e9d1817f481856350",
+        "outputs/part1/raw/search-koramangala-5th-block-560095-b73c139-protein-bar-42b1c12-p0.json": "0abb49fd18c6a1d848560749a85132633b38ad0d500faa26313283c74c5173c0",
+        "outputs/part1/run_summary.json": "029f0c8c82034e4d924f3fbf9ae3f9b14c4633daefbfc0bb5a169b595ade40ee",
+        "outputs/part1/zepto_search_results.csv": "9dd73e64fb1a53c3013fb52e94352c38a3fada70b1de01b983d8fa1848a2a53d",
+        "outputs/quickshelf/example_answers.json": "b44e2673cdd23d3dd23c1e2904224865e579f4df26b3b1b75e0eb98f9ad9a211",
+        "outputs/quickshelf/metrics.json": "a46eb03e98dd4dd365d8dfd6fb6128980d20b5a6aaae40aa8d0df7e3a71e14e7",
+        "outputs/quickshelf/quality_report.json": "eb783a4edd88b09fa2e605ad99e1e3c18a87a8ff2443aa5f4d6d31739c1e74d4",
+        "outputs/quickshelf/run_summary.json": "9e780883049143d46a197756f49c46f2b81ba9ff97e88caec6cc32d7015fe0af",
+        "quickshelf_mock.py": "faf392012448c7a3444b373875c441795faafe5d4cd4635d0a52648a98cba80d",
+        "src/netr/askbox.py": "2f02f2822bd4071aec09a043dc5ebc612170968ca5b133b827c59180c6eee3da",
+        "src/netr/cli.py": "30cd8270623f2f9826090aeec5a37fb8a76f256e9fe12ed3172da21d6ddb316e",
+        "src/netr/db.py": "53ecae0a463eb40ff39a2938a8f9b8620df3186da3302df362d2974466c456f5",
+        "src/netr/metrics.py": "588c8c5503d5d8addc32eb7b1d7af41dc0b156764f4a8c30e1f03d7e5850c73e",
+        "src/netr/quality.py": "b05712a30597a68a4bee77a668f01323558f39144631dfcbf661b7e66ddb4bfd",
+        "src/netr/quickshelf.py": "c9e644f7b9acd60b2e0ef04efb3ec900eeee8c209ce4e0c13ff6bea0e23c6225",
+        "src/netr/static/dashboard.css": "c41d8fa1bb9069751973f0546d7f24fcd1f1ece93ffcb3261948698f30779e4d",
+        "src/netr/templates/dashboard.html": "03987b98133e88101b86f9bf146c28a7dd58e9071dc9a37943e6dfffae043977",
+        "src/netr/web.py": "ae8ae887a780b82ca8563bd28ae47a025fda17fb580b6cf2958ea7249e1f7bf1",
+        "src/netr/zepto.py": "43b09aee9923fae2ad630ad722c1824fe93a4a364c3c646c1d9e6641a4695421",
+        "tests/test_askbox.py": "3fcbdc744594c18d6212d062994bd3baaab218ee3bd04c5521b6457572d78583",
+        "tests/test_crawler_resume.py": "e73ce25f546f26482bc9c469c8b6e613b506e70c7c6d8d478fb88892eb3645e1",
+        "tests/test_dashboard.py": "e91ec6fea9725c559f0ef64ed342c77f3d5176a6bd1e86724f2142f6d407355f",
+        "tests/test_delivery.py": "38f4299d988aa1febd99da6afd43315a569fe6422a3afcdb242a9fa57001e5d8",
+        "tests/test_foundation.py": "5caf23fb02d4dcb8ecdf8abd22fe6a1b8f7c264cbbeeb5c3e9142aca995c1893",
+        "tests/test_quality_metrics.py": "b6af3628c9e05dedf2fe13b1ebf66570935f28896977ad36eaa036be5844ea14",
+        "tests/test_zepto.py": "fc84b4c53010adffd7d5963fa97f5340871e46b3fc9c0e47290b5252f94cd2b9"
+      }
     }
   ],
   "learning_proposals": [],
@@ -1700,6 +1792,30 @@
       "cost": null,
       "stop_reason": null,
       "ended_at": "2026-11-29T08:05:58.894Z"
+    },
+    {
+      "id": "04c025db-27d9-4be9-a89a-00d62441a1e0",
+      "task": "STAGE-8-ZEPTO-SCOPE-WORDING",
+      "kind": "gate",
+      "command": "python3 -m unittest tests.test_zepto -q",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2743309,
+      "child_pid": 2743336,
+      "started_at": "2026-11-29T08:25:16.883Z",
+      "status": "passed",
+      "before_hash": "982e320ea713cb67be714c058878f953d9aa8caa8644321138c48af737f6abab",
+      "config_hash": "10e28a74ae891ea24b110b378077e7828348c4b74ca23faa95a3b476f52eb03e",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T08:25:17.949Z"
     }
   ],
   "authorizations": [],
@@ -1707,11 +1823,11 @@
   "incidents": [],
   "discovery": null,
   "checkpoint": {
-    "at": "2026-11-29T08:13:30.731Z",
+    "at": "2026-11-29T08:26:59.582Z",
     "revision": {
-      "commit": "05a5d475fd8e882f5bc7874d7f878be94973a820",
+      "commit": "2656db53bbd63bfe2288cea61cc39cf4a9650154",
       "dirty": true,
-      "source_hash": "350c8b0c241e29152dc6d55b51163b525dfb73767e45649d3693f477d894ae82"
+      "source_hash": "982e320ea713cb67be714c058878f953d9aa8caa8644321138c48af737f6abab"
     },
     "active_task": null,
     "next_action": "Review completed work and choose the next bounded outcome."

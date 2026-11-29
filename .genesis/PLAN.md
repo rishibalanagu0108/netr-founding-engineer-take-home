@@ -4,7 +4,7 @@
 
 - workflow: new-product
 - phase: verify
-- plan approval: Rishik Kumar at 2026-11-29T07:56:51.126Z
+- plan approval: Rishik Kumar at 2026-11-29T08:24:37.941Z
 
 ## Tasks
 
@@ -63,4 +63,12 @@
 - scope: not bounded
 - gates: crawler-tests: python -m unittest tests.test_crawler_resume -v, independent-review: pass
 - next: Present diff, tests, and 97.27% coverage result to Rishik Kumar for independent review; obtain explicit approval before commit or push.
+
+### STAGE-8-ZEPTO-SCOPE-WORDING — Describe Zepto first-page collection as the chosen submission scope while preserving truthful rate-limit evidence and run metadata
+
+- state/risk: done / low
+- requirements: FR-3, AC-2
+- scope: README.md, docs/part1-report.md
+- gates: zepto-tests: python3 -m unittest tests.test_zepto -q
+- next: Run the task pre-flight.
 
