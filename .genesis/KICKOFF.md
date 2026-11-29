@@ -15,9 +15,9 @@ Load Genesis and official Ponytail full, then run `genesis brief .` for the curr
 Fetch full records with `genesis context . --id ID` only when needed. Do not load project.json or historical proof wholesale.
 Ask the index before reading code: `genesis query . search|scope|callers|callees|impact|path` (`--json` for parsing). Run `genesis query . impact PATH` before editing shared code. Answers are advisory static analysis; `ambiguous` means candidates were not ruled out, so confirm in source.
 Run `genesis serve .` for a live map of the repository when structure is unclear; it reindexes on save and is read-only. Run `genesis index .` if the index is stale and nothing is watching.
-Context fingerprint: 375c1e4285a9b6ccb92ed40a6960c3196c48bf91d5817a726dad5c246cd690f9. Use --since only after receiving that full packet; kickoff is not the packet.
+Context fingerprint: c7f25ef1df9c27bdab1961c2df127edb49fb1f387d88e8d80fa1d811081d8484. Use --since only after receiving that full packet; kickoff is not the packet.
+- KNOWLEDGE-3546e3e1: Project chat transcript source inventory
 - KNOWLEDGE-494a58e6: Stage 8 human approval
 - KNOWLEDGE-659339ab: QuickShelf recovery result and persistent outage
-- DECISION-d2eb171f: Use Google Gemini for ask-box planning
 Applicable invariants, active rules, authorization and proof references are in the packet. Truncated summaries are retrieval pointers, not the full evidence.
 Reuse fresh gates with --reuse. Reconcile interrupted attempts before replaying commands. Report state → evidence → blocker → next action; checkpoint before stopping.

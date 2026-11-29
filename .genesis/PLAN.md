@@ -4,7 +4,7 @@
 
 - workflow: new-product
 - phase: verify
-- plan approval: Rishik Kumar at 2026-11-29T08:24:37.941Z
+- plan approval: Rishik Kumar at 2026-11-29T08:33:00.166Z
 
 ## Tasks
 
@@ -71,4 +71,12 @@
 - scope: README.md, docs/part1-report.md
 - gates: zepto-tests: python3 -m unittest tests.test_zepto -q
 - next: Run the task pre-flight.
+
+### STAGE-9-CHAT-LOGS — Archive the complete available project Codex dialogue, attachment, and provenance in the submission without exposing credentials
+
+- state/risk: done / medium
+- requirements: FR-15, AC-13
+- scope: docs/ai-chat-log.md, docs/ai-chat-transcript.md, docs/chat-assets, README.md
+- gates: full-tests: python3 -m unittest discover -s tests -q, independent-review: pass
+- next: Present the complete two-chat transcript, attachment, privacy scan, and passing tests for Rishik Kumar independent review before commit or push.
 

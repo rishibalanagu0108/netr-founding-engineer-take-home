@@ -7,6 +7,8 @@ This repository contains two deliverables:
 
 The application uses Python's standard library and SQLite. There is no frontend build or required third-party package.
 
+The [full AI chat transcript](docs/ai-chat-transcript.md) and [decision summary](docs/ai-chat-log.md) are included with the submission.
+
 ## Setup
 
 Python 3.10 or newer is required.

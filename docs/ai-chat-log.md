@@ -2,6 +2,8 @@
 
 This repository was developed with an AI coding agent under explicit human stage approvals. The log below records the consequential prompts, challenges, and decisions without including secrets or local session data.
 
+The [full chronological transcript](ai-chat-transcript.md) contains 80 completed turns from the two available Codex chats used for this project through 2026-11-29 08:28 UTC: 82 user messages, 269 assistant messages, and the loader reference image. This page is a short decision summary.
+
 ## Specification and plan
 
 - Human: build the Netr founding engineer take-home and use a specification-first Genesis workflow.
@@ -41,6 +43,14 @@ This repository was developed with an AI coding agent under explicit human stage
 
 - Agent: constrained the optional model to an allowlisted structured query plan. Deterministic Python functions remain the source of every answer and evidence value.
 - Agent: added a no-key rule planner, a one-process crawl command, final setup and scaling documentation, and end-to-end validation.
+- Human: selected Google Gemini, requested a floating conversation UI with operation-specific progress, and challenged an incorrect competitor answer.
+- Agent: added the chat UI, evidence panels, competitor ranking behaviour, and Gemini-backed planning; Human approved Stage 6.
+
+## Final recovery and submission wording
+
+- Human: asked why 274 QuickShelf scopes failed and approved recovery work.
+- Agent: retried incomplete responses and failed jobs; 55 repeatable mock API 502 scopes remained unavailable while trusted coverage rose to 97.27%. Human approved Stage 7.
+- Human: asked to remove Zepto's first-page collection from the list of pending assignment limitations. Agent updated the wording while preserving the recorded page scope; Human approved Stage 8.
 
 ## Explicit disagreements with generated approaches
 

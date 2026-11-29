@@ -1,0 +1,30 @@
+{
+  "task": "STAGE-9-CHAT-LOGS",
+  "gate": "full-tests",
+  "kind": "command",
+  "attempt": "6cce17b8-b720-48d4-bb67-ce2e79486a61",
+  "command": "python3 -m unittest discover -s tests -q",
+  "started_at": "2026-11-29T08:37:28.181Z",
+  "observed_at": "2026-11-29T08:37:32.653Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "",
+  "stderr": "----------------------------------------------------------------------\nRan 33 tests in 3.614s\n\nOK\n",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "427a6cd29a339b7b59562e38f11d7e3263a76fff",
+    "dirty": true
+  },
+  "source_hash": "1b0791deb8afd76a404e0cdb8c0069dffb28deb50d85738ff85380b9ae6d4e6e",
+  "before_hash": "1b0791deb8afd76a404e0cdb8c0069dffb28deb50d85738ff85380b9ae6d4e6e",
+  "config_hash": "406aec2e9241375c454502361c10b53c544673259d3068d30b1ad8b35e6613d3",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "edec431b52254917a64843477c5e054ba2d21346278532c3fb8bcebd1f1f49fc"
+}
