@@ -1,0 +1,13 @@
+{
+  "task": "STAGE-6-ASKBOX-DELIVERY",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "fc295255-42da-4c6e-a044-2d77430a5d16",
+  "human": "Rishik Kumar",
+  "reason": "Explicit Stage 6 approval after local test evidence, browser checks, and assignment coverage audit on 2026-11-29.",
+  "observed_at": "2026-11-29T07:39:49.969Z",
+  "source_hash": "2cdf5e59e4d6f86365f9214dbd5f4e6970f8cc5902914203cc4a269cc938828b",
+  "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+  "reviewed_proofs": "60107fb2ed652019ac1231f6f655e4ef93ee96a47253603366dc4d89cb2b44e9",
+  "hash": "abb7af273713cfdace4e14dc2b11a2811a325ea9780cecc37d0ec1df42733540"
+}

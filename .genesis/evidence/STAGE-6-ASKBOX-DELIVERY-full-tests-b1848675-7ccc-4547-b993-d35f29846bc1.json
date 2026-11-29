@@ -1,0 +1,30 @@
+{
+  "task": "STAGE-6-ASKBOX-DELIVERY",
+  "gate": "full-tests",
+  "kind": "command",
+  "attempt": "b1848675-7ccc-4547-b993-d35f29846bc1",
+  "command": "python -m unittest discover -s tests -v",
+  "started_at": "2026-11-29T07:41:16.492Z",
+  "observed_at": "2026-11-29T07:41:17.342Z",
+  "exit_code": 127,
+  "signal": null,
+  "stdout": "",
+  "stderr": "/bin/sh: 1: python: not found\n",
+  "failure": "command-failed",
+  "receipt": null,
+  "revision": {
+    "commit": "a360475bf8116939936e9124b43b65e7db7c65cf",
+    "dirty": true
+  },
+  "source_hash": "2cdf5e59e4d6f86365f9214dbd5f4e6970f8cc5902914203cc4a269cc938828b",
+  "before_hash": "2cdf5e59e4d6f86365f9214dbd5f4e6970f8cc5902914203cc4a269cc938828b",
+  "config_hash": "3aa71c0d60b07908fc481ca18646dc2a67164030b978c228b0dc4366232ddc2f",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "e40a21e2dd80841719b92631728ec338ac76ac57973676c30ec7c5f5cb673641"
+}

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "Netr_Founding_Engineer_Take_Home",
-  "revision": "5f93cb83170eb0bbf3783e678e3a85a899014b1f",
-  "sourceHash": "82661fbf949e855d6843c6a2ab3da53148130a5b50ff54b5be0fa8e21d45ad44",
+  "revision": "a360475bf8116939936e9124b43b65e7db7c65cf",
+  "sourceHash": "f97e7a12f4e883b61a0314361002e616c6bd82a9ed8c5ec231c6ccbcf3dbcd50",
   "provenance": {
     "tool": "genesis-graphizer",
     "method": "static-analysis",
@@ -20,6 +20,16 @@
       "contentHash": "c902233d89b91d0847c7c5b3c89e2365f79e87b37292ba9e80beb4131a943983"
     },
     {
+      "id": "file:src/netr/askbox.py",
+      "type": "file",
+      "label": "src/netr/askbox.py",
+      "path": "src/netr/askbox.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "39c314d6b29223bc34f39fd6904f9a5a3de8ad3bafcfa08e84a11952ab048e3e"
+    },
+    {
       "id": "file:src/netr/cli.py",
       "type": "file",
       "label": "src/netr/cli.py",
@@ -27,7 +37,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "a0011433d93975a56ca6085982de13ea973fe739e7931418eb66e4275f6185d5"
+      "contentHash": "f935d31f758976c82800d5574aa589f9266f06886ab9849df91a85f41be0da4b"
     },
     {
       "id": "file:src/netr/db.py",
@@ -77,7 +87,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "ae2592fea6af6113d8508747088fbdbacbbf8b843139370255f6c20afbfd003d"
+      "contentHash": "6a1a054f06ec4de900492760711487d28fa0175ecc9445488ea561b07cc5ffb2"
     },
     {
       "id": "file:src/netr/zepto.py",
@@ -88,6 +98,16 @@
       "confidence": 1,
       "extractor": "filesystem",
       "contentHash": "28f6d0df66e54ff9c020774eb0daa3404eec67daf658dbfa6048423e7974a9b6"
+    },
+    {
+      "id": "file:tests/test_askbox.py",
+      "type": "file",
+      "label": "tests/test_askbox.py",
+      "path": "tests/test_askbox.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "7c994f6870ad29b0a5faa8b43dd256d4c524355fc7b3ba76330e946a14fef0d3"
     },
     {
       "id": "file:tests/test_crawler_resume.py",
@@ -107,7 +127,17 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "bb9f6306b376986c5e5f7d43d5f3c5d4e77a9553a7781a3a134fb5d5cb27da98"
+      "contentHash": "d28221a582582f82968868d6c46199767251cd496819c5d564402acf9140d1d3"
+    },
+    {
+      "id": "file:tests/test_delivery.py",
+      "type": "file",
+      "label": "tests/test_delivery.py",
+      "path": "tests/test_delivery.py",
+      "language": "python",
+      "confidence": 1,
+      "extractor": "filesystem",
+      "contentHash": "35cc6154dc347fa63d6a5980a51fa6ea3adef66eeaaa61164af5fb1ea06277f2"
     },
     {
       "id": "file:tests/test_foundation.py",
@@ -147,6 +177,15 @@
       "confidence": 0.85,
       "extractor": "import",
       "contentHash": "7ad812110bae67ff0735ef543b080be2130228f987a626da6c09280af7ed8ab0"
+    },
+    {
+      "id": "package:pypi:netr.askbox",
+      "type": "package",
+      "label": "netr.askbox",
+      "ecosystem": "pypi",
+      "confidence": 0.85,
+      "extractor": "import",
+      "contentHash": "7f11d5358a2e984aa03771789d7619e692fc58b64bd6bbbd709c7f8b104fb4a1"
     },
     {
       "id": "package:pypi:netr.cli",
@@ -239,6 +278,15 @@
       "contentHash": "b38a759571a8eba4f4cef3b0de1fb63b0426a3b3d50b75ec77872e444d0f9f8d"
     },
     {
+      "id": "runtime:python:contextlib",
+      "type": "runtime",
+      "label": "contextlib",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "5c426f81bdec057af82ff44c744abc6d34bfcde7fa47614f131d5dafddf1736e"
+    },
+    {
       "id": "runtime:python:csv",
       "type": "runtime",
       "label": "csv",
@@ -302,6 +350,15 @@
       "contentHash": "97b0ab388a84eca095b03852ae65a6785b41364133ebbf5b5e14963c69104aaa"
     },
     {
+      "id": "runtime:python:io",
+      "type": "runtime",
+      "label": "io",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "8794b91d0551b7fa55f3180f15826439aa0c1828faffcea7fe7d1f21c207145c"
+    },
+    {
       "id": "runtime:python:json",
       "type": "runtime",
       "label": "json",
@@ -309,6 +366,15 @@
       "confidence": 0.85,
       "extractor": "standard-library",
       "contentHash": "6f37f6a05e2fd9821d46f9c71a4ae5642cc4a8392959110f34947e4fecc47d62"
+    },
+    {
+      "id": "runtime:python:logging",
+      "type": "runtime",
+      "label": "logging",
+      "language": "python",
+      "confidence": 0.85,
+      "extractor": "standard-library",
+      "contentHash": "77a05c2e94dc297271842d7ce6d26f257358610e78274ce2ba562f16c187a432"
     },
     {
       "id": "runtime:python:os",
@@ -596,16 +662,184 @@
       "contentHash": "847e231862881c188dc3ca9b3d9cdf1707e2692a88dcf7a43eceb341ebeaef19"
     },
     {
+      "id": "symbol:src/netr/askbox.py#function:_answer_text",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_answer_text",
+      "label": "_answer_text",
+      "path": "src/netr/askbox.py",
+      "line": 222,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "3447879f1c6e60e60425a821f2d5a12bebf9e66cec841a6e1cfaeda52f01b016"
+    },
+    {
+      "id": "symbol:src/netr/askbox.py#function:_extract_google_text",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_extract_google_text",
+      "label": "_extract_google_text",
+      "path": "src/netr/askbox.py",
+      "line": 81,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "df5596fe00e2955d1a7b1008cb2f5736d7e60d0824e983d5d7f8a7684a4505b7"
+    },
+    {
+      "id": "symbol:src/netr/askbox.py#function:_http_transport",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_http_transport",
+      "label": "_http_transport",
+      "path": "src/netr/askbox.py",
+      "line": 29,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b4e07a8e85db5ed4f08842d54aa18681037e4f667f87b3613d311ff311eadc6f"
+    },
+    {
+      "id": "symbol:src/netr/askbox.py#function:_model_plan",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_model_plan",
+      "label": "_model_plan",
+      "path": "src/netr/askbox.py",
+      "line": 103,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "f5285c40c66541dff6510246d5238289ed7d8809f7bf069a96398a02e8e77621"
+    },
+    {
+      "id": "symbol:src/netr/askbox.py#function:_options",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_options",
+      "label": "_options",
+      "path": "src/netr/askbox.py",
+      "line": 41,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "4b0fdfd5196fee640843c15fcc60f93cc163c3ae1a6aad2907666479e2bc6da2"
+    },
+    {
+      "id": "symbol:src/netr/askbox.py#function:_parse_json_object",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_parse_json_object",
+      "label": "_parse_json_object",
+      "path": "src/netr/askbox.py",
+      "line": 91,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "2485da1033823c60db7bf8e4230ce31b219509382aaaa98fb490e0545588c1e4"
+    },
+    {
+      "id": "symbol:src/netr/askbox.py#function:_rules_plan",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_rules_plan",
+      "label": "_rules_plan",
+      "path": "src/netr/askbox.py",
+      "line": 48,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "bde374735b83a045037e6a255be439a437d7ca49620f2ef3ed158d5b31e001f4"
+    },
+    {
+      "id": "symbol:src/netr/askbox.py#function:_validate_plan",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_validate_plan",
+      "label": "_validate_plan",
+      "path": "src/netr/askbox.py",
+      "line": 155,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "2a48d3c8998d36d7f6d5df15511d02072eea576c8df135154f17c5b5b67c32ef"
+    },
+    {
+      "id": "symbol:src/netr/askbox.py#function:answer_question",
+      "type": "symbol",
+      "kind": "function",
+      "name": "answer_question",
+      "label": "answer_question",
+      "path": "src/netr/askbox.py",
+      "line": 278,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "9b241d9fe6793a7fef53c47d1f5278d1ddb815b3cb24a13dbde009916f29f26c"
+    },
+    {
+      "id": "symbol:src/netr/askbox.py#function:competitor_ranking_requested",
+      "type": "symbol",
+      "kind": "function",
+      "name": "competitor_ranking_requested",
+      "label": "competitor_ranking_requested",
+      "path": "src/netr/askbox.py",
+      "line": 25,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "26b83523f7d2b020f0fc53c26a9dd09607ecf2d785422f741ff194cc25d718ad"
+    },
+    {
+      "id": "symbol:src/netr/askbox.py#function:main",
+      "type": "symbol",
+      "kind": "function",
+      "name": "main",
+      "label": "main",
+      "path": "src/netr/askbox.py",
+      "line": 342,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "f583c61a40c09d3bfca9b3e6ef3e28a4f4dfaced58f9b895d0d76c0d77a8dd4c"
+    },
+    {
+      "id": "symbol:src/netr/askbox.py#function:plan_question",
+      "type": "symbol",
+      "kind": "function",
+      "name": "plan_question",
+      "label": "plan_question",
+      "path": "src/netr/askbox.py",
+      "line": 188,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "5ad6f58c060502dac346cc7648bd03947d6e7f60c0e7b6dd6fb828ec00e047e5"
+    },
+    {
       "id": "symbol:src/netr/cli.py#function:build_parser",
       "type": "symbol",
       "kind": "function",
       "name": "build_parser",
       "label": "build_parser",
       "path": "src/netr/cli.py",
-      "line": 81,
+      "line": 123,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "25997e54b5517b60c920a4217b61fe55ebc4636930f07a3e80ba211277c8f136"
+    },
+    {
+      "id": "symbol:src/netr/cli.py#function:command_ask",
+      "type": "symbol",
+      "kind": "function",
+      "name": "command_ask",
+      "label": "command_ask",
+      "path": "src/netr/cli.py",
+      "line": 101,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "bbad776b16aca9169bfeda5f0750fee0042b939c6b792d561cf92afc762c991f"
+    },
+    {
+      "id": "symbol:src/netr/cli.py#function:command_crawl",
+      "type": "symbol",
+      "kind": "function",
+      "name": "command_crawl",
+      "label": "command_crawl",
+      "path": "src/netr/cli.py",
+      "line": 71,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "0c0ebda493e5de298fee40ce1562aa191ac94a263b7c99c3397b87105e05dc99"
     },
     {
       "id": "symbol:src/netr/cli.py#function:command_fetch_one",
@@ -614,7 +848,7 @@
       "name": "command_fetch_one",
       "label": "command_fetch_one",
       "path": "src/netr/cli.py",
-      "line": 39,
+      "line": 40,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "31c467a5213378444b15e566705935510245b69c6848d2d3003e560e1b9c6ce4"
@@ -626,7 +860,7 @@
       "name": "command_init",
       "label": "command_init",
       "path": "src/netr/cli.py",
-      "line": 25,
+      "line": 26,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "0103b1b562472ffbf604955fee310f1dac214515a1dd7746732f901ac54e57d6"
@@ -638,7 +872,7 @@
       "name": "command_status",
       "label": "command_status",
       "path": "src/netr/cli.py",
-      "line": 70,
+      "line": 112,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "b8c5c36bac6d594ea2ebd640b3e3b1cf9bbbecc3fa3ec6518936657ced830333"
@@ -650,7 +884,7 @@
       "name": "crawl_days",
       "label": "crawl_days",
       "path": "src/netr/cli.py",
-      "line": 20,
+      "line": 21,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "893d9e411ea919f6467c83063ed4d5a1f64f2e7362563c3ea4bae5ce7338b3cb"
@@ -662,7 +896,7 @@
       "name": "main",
       "label": "main",
       "path": "src/netr/cli.py",
-      "line": 93,
+      "line": 141,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "f583c61a40c09d3bfca9b3e6ef3e28a4f4dfaced58f9b895d0d76c0d77a8dd4c"
@@ -1046,10 +1280,22 @@
       "name": "handler_for.DashboardHandler",
       "label": "handler_for.DashboardHandler",
       "path": "src/netr/web.py",
-      "line": 147,
+      "line": 198,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "cefc863ec86b1788a1245f1436240e8b59eeb9b4087135ba6685cc41f663fae1"
+    },
+    {
+      "id": "symbol:src/netr/web.py#function:_answer_markup",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_answer_markup",
+      "label": "_answer_markup",
+      "path": "src/netr/web.py",
+      "line": 119,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "1c8c8930fd4e9d120eb9558c4a6cc97082833115bcdcd378d0c1c0cf67ae5365"
     },
     {
       "id": "symbol:src/netr/web.py#function:_change",
@@ -1058,7 +1304,7 @@
       "name": "_change",
       "label": "_change",
       "path": "src/netr/web.py",
-      "line": 26,
+      "line": 37,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "4876180bea6a3faeac1b98ac0ab525d5c11c3fdd9c556b4584d0899c361f0e5c"
@@ -1070,7 +1316,7 @@
       "name": "_competitor_markup",
       "label": "_competitor_markup",
       "path": "src/netr/web.py",
-      "line": 94,
+      "line": 105,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "3d635af105a9168f416834129bdb59f86d159ca0bdbb7a4db9c548974299814f"
@@ -1082,10 +1328,22 @@
       "name": "_driver_markup",
       "label": "_driver_markup",
       "path": "src/netr/web.py",
-      "line": 62,
+      "line": 73,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "0d82c512f2dce3057f666c3518c8e10e7f9f63b901d7f6408ff496a56ea1d32a"
+    },
+    {
+      "id": "symbol:src/netr/web.py#function:_exchange_markup",
+      "type": "symbol",
+      "kind": "function",
+      "name": "_exchange_markup",
+      "label": "_exchange_markup",
+      "path": "src/netr/web.py",
+      "line": 146,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "96df71bc1c51b7c31605a37fe498b7631c59c51af932496147e51cd225bb0a8a"
     },
     {
       "id": "symbol:src/netr/web.py#function:_movement",
@@ -1094,7 +1352,7 @@
       "name": "_movement",
       "label": "_movement",
       "path": "src/netr/web.py",
-      "line": 33,
+      "line": 44,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "03084ce198b09ef9f9ecb325570542ad2c37f5d9a88068b8a4c6b7a9911c1273"
@@ -1106,7 +1364,7 @@
       "name": "_number",
       "label": "_number",
       "path": "src/netr/web.py",
-      "line": 22,
+      "line": 33,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "887b3492198d9c75fa8a1120425e17c260ce11608059e6296b7877cd223cf993"
@@ -1118,7 +1376,7 @@
       "name": "_slice_rows",
       "label": "_slice_rows",
       "path": "src/netr/web.py",
-      "line": 43,
+      "line": 54,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "3656a3a7e8f3cd1dc3d0a4c8ccd67dbe0d64de5eb0aeec7edbec948117b25bb7"
@@ -1130,7 +1388,7 @@
       "name": "_stock_markup",
       "label": "_stock_markup",
       "path": "src/netr/web.py",
-      "line": 78,
+      "line": 89,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "6f4f1db9654139f3bd328e1ca737bcff7441b3f101c389a6337abc21d779267f"
@@ -1142,10 +1400,22 @@
       "name": "handler_for",
       "label": "handler_for",
       "path": "src/netr/web.py",
-      "line": 146,
+      "line": 197,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "28f1837a1cc003cf8c799b295a7f56915784a93d0fe724282a60fb730188ab9e"
+    },
+    {
+      "id": "symbol:src/netr/web.py#function:handler_for.DashboardHandler._ask_error",
+      "type": "symbol",
+      "kind": "function",
+      "name": "handler_for.DashboardHandler._ask_error",
+      "label": "handler_for.DashboardHandler._ask_error",
+      "path": "src/netr/web.py",
+      "line": 281,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "26380d88583c70e86ad1f243cf08cd6ee0b535b02aab9c2fad9c03e26a14361b"
     },
     {
       "id": "symbol:src/netr/web.py#function:handler_for.DashboardHandler._send",
@@ -1154,10 +1424,22 @@
       "name": "handler_for.DashboardHandler._send",
       "label": "handler_for.DashboardHandler._send",
       "path": "src/netr/web.py",
-      "line": 169,
+      "line": 291,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "d250d59f5188eec8b72031a1811a31704448519664ccb7fa524b27b3f1c3ba1d"
+    },
+    {
+      "id": "symbol:src/netr/web.py#function:handler_for.DashboardHandler._stream_event",
+      "type": "symbol",
+      "kind": "function",
+      "name": "handler_for.DashboardHandler._stream_event",
+      "label": "handler_for.DashboardHandler._stream_event",
+      "path": "src/netr/web.py",
+      "line": 277,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b2ed6bdae04cb1a815df8adb04d0adb9bdb748570bab0a484196abd048a9eaf2"
     },
     {
       "id": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_GET",
@@ -1166,10 +1448,22 @@
       "name": "handler_for.DashboardHandler.do_GET",
       "label": "handler_for.DashboardHandler.do_GET",
       "path": "src/netr/web.py",
-      "line": 148,
+      "line": 199,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "5ec1ce45982a2ec5c7061e9c569282c753144d9aea0b4cb3d6ac30beba4f9b14"
+    },
+    {
+      "id": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_POST",
+      "type": "symbol",
+      "kind": "function",
+      "name": "handler_for.DashboardHandler.do_POST",
+      "label": "handler_for.DashboardHandler.do_POST",
+      "path": "src/netr/web.py",
+      "line": 220,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "727277e96febd62a0699664427dc00f5f13f60d99787834d37eaec42d7bc038d"
     },
     {
       "id": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.log_message",
@@ -1178,7 +1472,7 @@
       "name": "handler_for.DashboardHandler.log_message",
       "label": "handler_for.DashboardHandler.log_message",
       "path": "src/netr/web.py",
-      "line": 176,
+      "line": 298,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "32c71a2bc6ef534315b67d65f59344db1c0d6a8efc7183aeb65635a27329e5e5"
@@ -1190,7 +1484,7 @@
       "name": "main",
       "label": "main",
       "path": "src/netr/web.py",
-      "line": 182,
+      "line": 304,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "f583c61a40c09d3bfca9b3e6ef3e28a4f4dfaced58f9b895d0d76c0d77a8dd4c"
@@ -1202,7 +1496,7 @@
       "name": "render_dashboard",
       "label": "render_dashboard",
       "path": "src/netr/web.py",
-      "line": 108,
+      "line": 157,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "e49970241deedf1769fb514cfddb2c6a497a499f5e328c988c4c6e88c8a3f745"
@@ -1736,6 +2030,150 @@
       "contentHash": "20689c3277f1db41d27e029d2c699cbeaaa9ea5ed369589ea9200eaf1bc0ab3c"
     },
     {
+      "id": "symbol:tests/test_askbox.py#class:AskBoxTests",
+      "type": "symbol",
+      "kind": "class",
+      "name": "AskBoxTests",
+      "label": "AskBoxTests",
+      "path": "tests/test_askbox.py",
+      "line": 30,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "3a27fdedcb24ed0e9da331d16654860631181c02d3575fec2f12305b83c7a64f"
+    },
+    {
+      "id": "symbol:tests/test_askbox.py#function:AskBoxTests.add_scope",
+      "type": "symbol",
+      "kind": "function",
+      "name": "AskBoxTests.add_scope",
+      "label": "AskBoxTests.add_scope",
+      "path": "tests/test_askbox.py",
+      "line": 47,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "360059d8d1148fc8424aaa25cdd948ba751a17e02a1906e794ba8e51af16caf3"
+    },
+    {
+      "id": "symbol:tests/test_askbox.py#function:AskBoxTests.setUp",
+      "type": "symbol",
+      "kind": "function",
+      "name": "AskBoxTests.setUp",
+      "label": "AskBoxTests.setUp",
+      "path": "tests/test_askbox.py",
+      "line": 31,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "ca5206214513a67536bd3e471ddd50dc414cc13f7b02f4f6e2d218c4ab349be7"
+    },
+    {
+      "id": "symbol:tests/test_askbox.py#function:AskBoxTests.tearDown",
+      "type": "symbol",
+      "kind": "function",
+      "name": "AskBoxTests.tearDown",
+      "label": "AskBoxTests.tearDown",
+      "path": "tests/test_askbox.py",
+      "line": 43,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "bb70bd36a249d3a6b5774873b3115f81cc4d9ab0b8d2e04cd16acaded067c1b0"
+    },
+    {
+      "id": "symbol:tests/test_askbox.py#function:AskBoxTests.test_biggest_competitors_uses_latest_visibility_not_movement",
+      "type": "symbol",
+      "kind": "function",
+      "name": "AskBoxTests.test_biggest_competitors_uses_latest_visibility_not_movement",
+      "label": "AskBoxTests.test_biggest_competitors_uses_latest_visibility_not_movement",
+      "path": "tests/test_askbox.py",
+      "line": 108,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "d7d0b14f95232ea24f68f06f7747394d4329bfcf5f195be1ebf88733fbab017f"
+    },
+    {
+      "id": "symbol:tests/test_askbox.py#function:AskBoxTests.test_fixed_evaluation_set_covers_each_supported_operation",
+      "type": "symbol",
+      "kind": "function",
+      "name": "AskBoxTests.test_fixed_evaluation_set_covers_each_supported_operation",
+      "label": "AskBoxTests.test_fixed_evaluation_set_covers_each_supported_operation",
+      "path": "tests/test_askbox.py",
+      "line": 81,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "04c383f43033699aed1026e84b43858404a03e6922d8bc030f0315c595f9e7f9"
+    },
+    {
+      "id": "symbol:tests/test_askbox.py#function:AskBoxTests.test_invalid_model_plan_falls_back_without_breaking_answers",
+      "type": "symbol",
+      "kind": "function",
+      "name": "AskBoxTests.test_invalid_model_plan_falls_back_without_breaking_answers",
+      "label": "AskBoxTests.test_invalid_model_plan_falls_back_without_breaking_answers",
+      "path": "tests/test_askbox.py",
+      "line": 159,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "12d987ee22250059b3080bb38a5b3a62d198e61d9d14eab94bc2218b23bae841"
+    },
+    {
+      "id": "symbol:tests/test_askbox.py#function:AskBoxTests.test_invalid_model_plan_falls_back_without_breaking_answers.invalid_transport",
+      "type": "symbol",
+      "kind": "function",
+      "name": "AskBoxTests.test_invalid_model_plan_falls_back_without_breaking_answers.invalid_transport",
+      "label": "AskBoxTests.test_invalid_model_plan_falls_back_without_breaking_answers.invalid_transport",
+      "path": "tests/test_askbox.py",
+      "line": 160,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "91e890556f0745b8be0c8c1c6af3de5136b95c3828e3c65d0c8c4dcf36b9c945"
+    },
+    {
+      "id": "symbol:tests/test_askbox.py#function:AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan",
+      "type": "symbol",
+      "kind": "function",
+      "name": "AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan",
+      "label": "AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan",
+      "path": "tests/test_askbox.py",
+      "line": 118,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "790addaeefac37e60df9d8056faecc75e6720d7fa5803c3c5fac24baf54876b6"
+    },
+    {
+      "id": "symbol:tests/test_askbox.py#function:AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan.transport",
+      "type": "symbol",
+      "kind": "function",
+      "name": "AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan.transport",
+      "label": "AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan.transport",
+      "path": "tests/test_askbox.py",
+      "line": 121,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "4d15470f8b15e3553ef013952702d45064c78a385c519ca327c93ad493667caf"
+    },
+    {
+      "id": "symbol:tests/test_askbox.py#function:AskBoxTests.test_no_key_fallback_answers_from_deterministic_metrics_with_evidence",
+      "type": "symbol",
+      "kind": "function",
+      "name": "AskBoxTests.test_no_key_fallback_answers_from_deterministic_metrics_with_evidence",
+      "label": "AskBoxTests.test_no_key_fallback_answers_from_deterministic_metrics_with_evidence",
+      "path": "tests/test_askbox.py",
+      "line": 66,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "d411ad46dba8a0c9caaea2c9b9567dca69353070f06b682bd7c94d8609bd7b75"
+    },
+    {
+      "id": "symbol:tests/test_askbox.py#function:product",
+      "type": "symbol",
+      "kind": "function",
+      "name": "product",
+      "label": "product",
+      "path": "tests/test_askbox.py",
+      "line": 17,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "a716db5851d249a9a9bc872dc7d1f984d0a40426fab0027c04483a2ec1753c00"
+    },
+    {
       "id": "symbol:tests/test_crawler_resume.py#class:CrawlerResumeTests",
       "type": "symbol",
       "kind": "class",
@@ -1910,7 +2348,7 @@
       "name": "DashboardTests",
       "label": "DashboardTests",
       "path": "tests/test_dashboard.py",
-      "line": 29,
+      "line": 36,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "616ecc72b7218505f58a76a635c5bab6e4aab5623fafa6a3e25b3d259c4587fe"
@@ -1922,7 +2360,7 @@
       "name": "DashboardTests.add_scope",
       "label": "DashboardTests.add_scope",
       "path": "tests/test_dashboard.py",
-      "line": 47,
+      "line": 55,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "254bcc6b9323b55278c084fee8e3dbe990a3bd9fbde36b71be42a1227c3e782e"
@@ -1934,7 +2372,7 @@
       "name": "DashboardTests.setUp",
       "label": "DashboardTests.setUp",
       "path": "tests/test_dashboard.py",
-      "line": 30,
+      "line": 37,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "686337af73b2982cd9838bd21d75e5dac521556c5aa874e3220677d0bc4f09b9"
@@ -1946,10 +2384,58 @@
       "name": "DashboardTests.tearDown",
       "label": "DashboardTests.tearDown",
       "path": "tests/test_dashboard.py",
-      "line": 43,
+      "line": 51,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "4e4ed2bf8d6c7090896f569645e77487c26b70c9001c820d493606c1be000788"
+    },
+    {
+      "id": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_api_returns_a_json_answer",
+      "type": "symbol",
+      "kind": "function",
+      "name": "DashboardTests.test_ask_api_returns_a_json_answer",
+      "label": "DashboardTests.test_ask_api_returns_a_json_answer",
+      "path": "tests/test_dashboard.py",
+      "line": 144,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "b8b55621ecd544d5a3b8a181420039a56862f9036e4069f303fdf1177b36792c"
+    },
+    {
+      "id": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_box_renders_answer_and_calculation_evidence",
+      "type": "symbol",
+      "kind": "function",
+      "name": "DashboardTests.test_ask_box_renders_answer_and_calculation_evidence",
+      "label": "DashboardTests.test_ask_box_renders_answer_and_calculation_evidence",
+      "path": "tests/test_dashboard.py",
+      "line": 114,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "416d59da597349273c8802ffbeace3dfb992a26ca98a59da9fdbdbe8cde1dbb9"
+    },
+    {
+      "id": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_stream_labels_competitor_ranking",
+      "type": "symbol",
+      "kind": "function",
+      "name": "DashboardTests.test_ask_stream_labels_competitor_ranking",
+      "label": "DashboardTests.test_ask_stream_labels_competitor_ranking",
+      "path": "tests/test_dashboard.py",
+      "line": 190,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "6116d60aa92f015035428ad3890fbb56f4d901a29e5d27c81dc7549c76a06cbf"
+    },
+    {
+      "id": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_stream_reports_the_selected_operation_before_the_answer",
+      "type": "symbol",
+      "kind": "function",
+      "name": "DashboardTests.test_ask_stream_reports_the_selected_operation_before_the_answer",
+      "label": "DashboardTests.test_ask_stream_reports_the_selected_operation_before_the_answer",
+      "path": "tests/test_dashboard.py",
+      "line": 167,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "3c0f25b66fcc247390465b84ba00bc888bc962d88409f3eaeb5cdf267a708dde"
     },
     {
       "id": "symbol:tests/test_dashboard.py#function:DashboardTests.test_empty_database_renders_an_actionable_empty_state",
@@ -1958,7 +2444,7 @@
       "name": "DashboardTests.test_empty_database_renders_an_actionable_empty_state",
       "label": "DashboardTests.test_empty_database_renders_an_actionable_empty_state",
       "path": "tests/test_dashboard.py",
-      "line": 99,
+      "line": 107,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "92d291f5e0fc06cabd1385bcf3342fa98b0f6efd2a4a99a6b9365dbd62833bb1"
@@ -1970,7 +2456,7 @@
       "name": "DashboardTests.test_morning_page_exposes_change_causes_stock_competitors_and_coverage",
       "label": "DashboardTests.test_morning_page_exposes_change_causes_stock_competitors_and_coverage",
       "path": "tests/test_dashboard.py",
-      "line": 72,
+      "line": 80,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "3a880afb0e55b8598d066c5df4f1e8b007b0df53b5df23e5b0af773fe27469c9"
@@ -1982,7 +2468,7 @@
       "name": "DashboardTests.test_stylesheet_has_mobile_and_dark_mode_fallbacks",
       "label": "DashboardTests.test_stylesheet_has_mobile_and_dark_mode_fallbacks",
       "path": "tests/test_dashboard.py",
-      "line": 106,
+      "line": 209,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "57ec8404764a694d85b5d9c1eb0a533b402ef8ba4529581902502db1b02e90f5"
@@ -1994,10 +2480,70 @@
       "name": "product",
       "label": "product",
       "path": "tests/test_dashboard.py",
-      "line": 16,
+      "line": 23,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "a716db5851d249a9a9bc872dc7d1f984d0a40426fab0027c04483a2ec1753c00"
+    },
+    {
+      "id": "symbol:tests/test_delivery.py#class:DeliveryTests",
+      "type": "symbol",
+      "kind": "class",
+      "name": "DeliveryTests",
+      "label": "DeliveryTests",
+      "path": "tests/test_delivery.py",
+      "line": 21,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "93a26b81cf1c9aaf2ad47d39a6457caaa25d53e0a257d4922060b5a0c33a12a4"
+    },
+    {
+      "id": "symbol:tests/test_delivery.py#class:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient",
+      "type": "symbol",
+      "kind": "class",
+      "name": "DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient",
+      "label": "DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient",
+      "path": "tests/test_delivery.py",
+      "line": 35,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "8f5c9ed1213a3b1510b2c662cadcfa74367847903438d92e55c349585786d6a6"
+    },
+    {
+      "id": "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process",
+      "type": "symbol",
+      "kind": "function",
+      "name": "DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process",
+      "label": "DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process",
+      "path": "tests/test_delivery.py",
+      "line": 22,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "22bdc2d6a3975a1abeb04253d68f08fc5f9b2876b5913bc29afbf03075624521"
+    },
+    {
+      "id": "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.__init__",
+      "type": "symbol",
+      "kind": "function",
+      "name": "DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.__init__",
+      "label": "DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.__init__",
+      "path": "tests/test_delivery.py",
+      "line": 36,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "4031ad6ceb33afbbf20747e05b2cd0a4266aa7d400226eff6548f55fc42abe3b"
+    },
+    {
+      "id": "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.fetch_search",
+      "type": "symbol",
+      "kind": "function",
+      "name": "DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.fetch_search",
+      "label": "DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.fetch_search",
+      "path": "tests/test_delivery.py",
+      "line": 39,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "c0a888f17d10cfc51f7fff95b7cfd0a3276bb64013a26d4ce3dc1f92fb7f158d"
     },
     {
       "id": "symbol:tests/test_foundation.py#class:FakeTransport",
@@ -2432,6 +2978,14 @@
       "contentHash": "1926210c5a947b0728c927d4f1e58641a329dbf3706b994adf52db137102b538"
     },
     {
+      "id": "unresolved:src/netr/askbox.py:.",
+      "type": "unresolved",
+      "label": ".",
+      "confidence": 0.4,
+      "extractor": "import",
+      "contentHash": "e1b2ecaa032c6d97a0fa831d51c42d4d98be6e570c628b8e619b1d90091454b8"
+    },
+    {
       "id": "unresolved:src/netr/cli.py:.",
       "type": "unresolved",
       "label": ".",
@@ -2483,6 +3037,290 @@
       "tier": "ambiguous",
       "candidates": [
         "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:_answer_text",
+      "target": "symbol:src/netr/askbox.py#function:competitor_ranking_requested",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:_model_plan",
+      "target": "symbol:src/netr/askbox.py#function:_extract_google_text",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:_model_plan",
+      "target": "symbol:src/netr/askbox.py#function:_parse_json_object",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:_model_plan",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan.transport",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:tests/test_askbox.py#function:AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan.transport",
+        "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:answer_question",
+      "target": "symbol:src/netr/askbox.py#function:_answer_text",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:answer_question",
+      "target": "symbol:src/netr/askbox.py#function:competitor_ranking_requested",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:answer_question",
+      "target": "symbol:src/netr/askbox.py#function:plan_question",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:answer_question",
+      "target": "symbol:src/netr/metrics.py#function:calculate_metrics",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 0.7,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:main",
+      "target": "symbol:src/netr/askbox.py#function:answer_question",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:main",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:main",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:plan_question",
+      "target": "symbol:src/netr/askbox.py#function:_model_plan",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:plan_question",
+      "target": "symbol:src/netr/askbox.py#function:_options",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:plan_question",
+      "target": "symbol:src/netr/askbox.py#function:_rules_plan",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/askbox.py#function:plan_question",
+      "target": "symbol:src/netr/askbox.py#function:_validate_plan",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_ask",
+      "target": "symbol:src/netr/askbox.py#function:answer_question",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 0.7,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_ask",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_ask",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_crawl",
+      "target": "symbol:src/netr/db.py#function:claim_next_job",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:claim_next_job"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_crawl",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_crawl",
+      "target": "symbol:src/netr/db.py#function:fail_job",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:fail_job"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_crawl",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_crawl",
+      "target": "symbol:src/netr/db.py#function:record_response",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:record_response"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_crawl",
+      "target": "symbol:src/netr/db.py#function:recover_running_jobs",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:recover_running_jobs"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_crawl",
+      "target": "symbol:src/netr/db.py#function:status_counts",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:status_counts"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_crawl",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfClient",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 0.7,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_crawl",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+        "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.fetch_search"
       ],
       "resolved": false,
       "confidence": 0.3,
@@ -2575,7 +3413,8 @@
       "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
       "tier": "ambiguous",
       "candidates": [
-        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search"
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+        "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.fetch_search"
       ],
       "resolved": false,
       "confidence": 0.3,
@@ -2872,9 +3711,10 @@
     {
       "type": "calls",
       "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient._request",
-      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan.transport",
       "tier": "ambiguous",
       "candidates": [
+        "symbol:tests/test_askbox.py#function:AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan.transport",
         "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport"
       ],
       "resolved": false,
@@ -3015,6 +3855,15 @@
     },
     {
       "type": "calls",
+      "source": "symbol:src/netr/web.py#function:_exchange_markup",
+      "target": "symbol:src/netr/web.py#function:_answer_markup",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
       "source": "symbol:src/netr/web.py#function:_slice_rows",
       "target": "symbol:src/netr/metrics.py#function:calculate_metrics",
       "tier": "proven",
@@ -3026,6 +3875,15 @@
       "type": "calls",
       "source": "symbol:src/netr/web.py#function:_stock_markup",
       "target": "symbol:src/netr/web.py#function:_number",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/web.py#function:handler_for.DashboardHandler._ask_error",
+      "target": "symbol:src/netr/web.py#function:handler_for.DashboardHandler._send",
       "tier": "proven",
       "resolved": true,
       "confidence": 1,
@@ -3075,6 +3933,84 @@
     },
     {
       "type": "calls",
+      "source": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_POST",
+      "target": "symbol:src/netr/askbox.py#function:answer_question",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 0.7,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_POST",
+      "target": "symbol:src/netr/askbox.py#function:competitor_ranking_requested",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 0.7,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_POST",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_POST",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_POST",
+      "target": "symbol:src/netr/web.py#function:handler_for.DashboardHandler._ask_error",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_POST",
+      "target": "symbol:src/netr/web.py#function:handler_for.DashboardHandler._send",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_POST",
+      "target": "symbol:src/netr/web.py#function:handler_for.DashboardHandler._stream_event",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_POST",
+      "target": "symbol:src/netr/web.py#function:render_dashboard",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
       "source": "symbol:src/netr/web.py#function:main",
       "target": "symbol:src/netr/web.py#function:handler_for",
       "tier": "proven",
@@ -3113,6 +4049,15 @@
       "type": "calls",
       "source": "symbol:src/netr/web.py#function:render_dashboard",
       "target": "symbol:src/netr/web.py#function:_driver_markup",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/web.py#function:render_dashboard",
+      "target": "symbol:src/netr/web.py#function:_exchange_markup",
       "tier": "proven",
       "resolved": true,
       "confidence": 1,
@@ -3679,9 +4624,10 @@
     {
       "type": "calls",
       "source": "symbol:src/netr/zepto.py#function:ZeptoClient.request_json",
-      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan.transport",
       "tier": "ambiguous",
       "candidates": [
+        "symbol:tests/test_askbox.py#function:AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan.transport",
         "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport"
       ],
       "resolved": false,
@@ -3758,6 +4704,144 @@
       "tier": "proven",
       "resolved": true,
       "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.add_scope",
+      "target": "symbol:src/netr/db.py#function:record_response",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:record_response"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.setUp",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.setUp",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.setUp",
+      "target": "symbol:src/netr/db.py#function:save_discovery",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:save_discovery"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.setUp",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.add_scope",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.setUp",
+      "target": "symbol:tests/test_askbox.py#function:product",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.test_biggest_competitors_uses_latest_visibility_not_movement",
+      "target": "symbol:src/netr/askbox.py#function:answer_question",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/askbox.py#function:answer_question"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.test_fixed_evaluation_set_covers_each_supported_operation",
+      "target": "symbol:src/netr/askbox.py#function:answer_question",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/askbox.py#function:answer_question"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.test_invalid_model_plan_falls_back_without_breaking_answers",
+      "target": "symbol:src/netr/askbox.py#function:answer_question",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/askbox.py#function:answer_question"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.test_invalid_model_plan_falls_back_without_breaking_answers",
+      "target": "symbol:src/netr/askbox.py#function:plan_question",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/askbox.py#function:plan_question"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan",
+      "target": "symbol:src/netr/askbox.py#function:plan_question",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/askbox.py#function:plan_question"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_askbox.py#function:AskBoxTests.test_no_key_fallback_answers_from_deterministic_metrics_with_evidence",
+      "target": "symbol:src/netr/askbox.py#function:answer_question",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/askbox.py#function:answer_question"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
       "extractor": "python-stdlib-ast-calls"
     },
     {
@@ -3916,7 +5000,8 @@
       "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
       "tier": "ambiguous",
       "candidates": [
-        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search"
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+        "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.fetch_search"
       ],
       "resolved": false,
       "confidence": 0.3,
@@ -4054,6 +5139,138 @@
     },
     {
       "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_api_returns_a_json_answer",
+      "target": "symbol:src/netr/web.py#function:handler_for",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/web.py#function:handler_for"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_api_returns_a_json_answer",
+      "target": "symbol:tests/test_dashboard.py#function:DashboardTests.add_scope",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_api_returns_a_json_answer",
+      "target": "symbol:tests/test_dashboard.py#function:product",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_box_renders_answer_and_calculation_evidence",
+      "target": "symbol:src/netr/askbox.py#function:answer_question",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/askbox.py#function:answer_question"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_box_renders_answer_and_calculation_evidence",
+      "target": "symbol:src/netr/web.py#function:render_dashboard",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/web.py#function:render_dashboard"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_box_renders_answer_and_calculation_evidence",
+      "target": "symbol:tests/test_dashboard.py#function:DashboardTests.add_scope",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_box_renders_answer_and_calculation_evidence",
+      "target": "symbol:tests/test_dashboard.py#function:product",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_stream_labels_competitor_ranking",
+      "target": "symbol:src/netr/web.py#function:handler_for",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/web.py#function:handler_for"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_stream_labels_competitor_ranking",
+      "target": "symbol:tests/test_dashboard.py#function:DashboardTests.add_scope",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_stream_labels_competitor_ranking",
+      "target": "symbol:tests/test_dashboard.py#function:product",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_stream_reports_the_selected_operation_before_the_answer",
+      "target": "symbol:src/netr/web.py#function:handler_for",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/web.py#function:handler_for"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_stream_reports_the_selected_operation_before_the_answer",
+      "target": "symbol:tests/test_dashboard.py#function:DashboardTests.add_scope",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_stream_reports_the_selected_operation_before_the_answer",
+      "target": "symbol:tests/test_dashboard.py#function:product",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
       "source": "symbol:tests/test_dashboard.py#function:DashboardTests.test_empty_database_renders_an_actionable_empty_state",
       "target": "symbol:src/netr/web.py#function:render_dashboard",
       "tier": "ambiguous",
@@ -4092,6 +5309,66 @@
       "tier": "proven",
       "resolved": true,
       "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process",
+      "target": "symbol:src/netr/cli.py#function:command_crawl",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/cli.py#function:command_crawl"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process",
+      "target": "symbol:src/netr/db.py#function:connect",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:connect"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process",
+      "target": "symbol:src/netr/db.py#function:create_initial_jobs",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:create_initial_jobs"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process",
+      "target": "symbol:src/netr/db.py#function:init_schema",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:init_schema"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process",
+      "target": "symbol:src/netr/db.py#function:save_discovery",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:save_discovery"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
       "extractor": "python-stdlib-ast-calls"
     },
     {
@@ -4304,7 +5581,8 @@
       "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
       "tier": "ambiguous",
       "candidates": [
-        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search"
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+        "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.fetch_search"
       ],
       "resolved": false,
       "confidence": 0.3,
@@ -4361,7 +5639,8 @@
       "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
       "tier": "ambiguous",
       "candidates": [
-        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search"
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+        "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.fetch_search"
       ],
       "resolved": false,
       "confidence": 0.3,
@@ -4879,9 +6158,135 @@
     },
     {
       "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:_answer_text",
+      "line": 222,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:_extract_google_text",
+      "line": 81,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:_http_transport",
+      "line": 29,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:_model_plan",
+      "line": 103,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:_options",
+      "line": 41,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:_parse_json_object",
+      "line": 91,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:_rules_plan",
+      "line": 48,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:_validate_plan",
+      "line": 155,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:answer_question",
+      "line": 278,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:competitor_ranking_requested",
+      "line": 25,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:main",
+      "line": 342,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/askbox.py",
+      "target": "symbol:src/netr/askbox.py#function:plan_question",
+      "line": 188,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
       "source": "file:src/netr/cli.py",
       "target": "symbol:src/netr/cli.py#function:build_parser",
-      "line": 81,
+      "line": 123,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/cli.py",
+      "target": "symbol:src/netr/cli.py#function:command_ask",
+      "line": 101,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/cli.py",
+      "target": "symbol:src/netr/cli.py#function:command_crawl",
+      "line": 71,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -4890,7 +6295,7 @@
       "type": "defines",
       "source": "file:src/netr/cli.py",
       "target": "symbol:src/netr/cli.py#function:command_fetch_one",
-      "line": 39,
+      "line": 40,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -4899,7 +6304,7 @@
       "type": "defines",
       "source": "file:src/netr/cli.py",
       "target": "symbol:src/netr/cli.py#function:command_init",
-      "line": 25,
+      "line": 26,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -4908,7 +6313,7 @@
       "type": "defines",
       "source": "file:src/netr/cli.py",
       "target": "symbol:src/netr/cli.py#function:command_status",
-      "line": 70,
+      "line": 112,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -4917,7 +6322,7 @@
       "type": "defines",
       "source": "file:src/netr/cli.py",
       "target": "symbol:src/netr/cli.py#function:crawl_days",
-      "line": 20,
+      "line": 21,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -4926,7 +6331,7 @@
       "type": "defines",
       "source": "file:src/netr/cli.py",
       "target": "symbol:src/netr/cli.py#function:main",
-      "line": 93,
+      "line": 141,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5214,7 +6619,16 @@
       "type": "defines",
       "source": "file:src/netr/web.py",
       "target": "symbol:src/netr/web.py#class:handler_for.DashboardHandler",
-      "line": 147,
+      "line": 198,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/web.py",
+      "target": "symbol:src/netr/web.py#function:_answer_markup",
+      "line": 119,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5223,7 +6637,7 @@
       "type": "defines",
       "source": "file:src/netr/web.py",
       "target": "symbol:src/netr/web.py#function:_change",
-      "line": 26,
+      "line": 37,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5232,7 +6646,7 @@
       "type": "defines",
       "source": "file:src/netr/web.py",
       "target": "symbol:src/netr/web.py#function:_competitor_markup",
-      "line": 94,
+      "line": 105,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5241,7 +6655,7 @@
       "type": "defines",
       "source": "file:src/netr/web.py",
       "target": "symbol:src/netr/web.py#function:_driver_markup",
-      "line": 62,
+      "line": 73,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5249,43 +6663,7 @@
     {
       "type": "defines",
       "source": "file:src/netr/web.py",
-      "target": "symbol:src/netr/web.py#function:_movement",
-      "line": 33,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:src/netr/web.py",
-      "target": "symbol:src/netr/web.py#function:_number",
-      "line": 22,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:src/netr/web.py",
-      "target": "symbol:src/netr/web.py#function:_slice_rows",
-      "line": 43,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:src/netr/web.py",
-      "target": "symbol:src/netr/web.py#function:_stock_markup",
-      "line": 78,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:src/netr/web.py",
-      "target": "symbol:src/netr/web.py#function:handler_for",
+      "target": "symbol:src/netr/web.py#function:_exchange_markup",
       "line": 146,
       "resolved": true,
       "confidence": 1,
@@ -5294,8 +6672,71 @@
     {
       "type": "defines",
       "source": "file:src/netr/web.py",
+      "target": "symbol:src/netr/web.py#function:_movement",
+      "line": 44,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/web.py",
+      "target": "symbol:src/netr/web.py#function:_number",
+      "line": 33,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/web.py",
+      "target": "symbol:src/netr/web.py#function:_slice_rows",
+      "line": 54,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/web.py",
+      "target": "symbol:src/netr/web.py#function:_stock_markup",
+      "line": 89,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/web.py",
+      "target": "symbol:src/netr/web.py#function:handler_for",
+      "line": 197,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/web.py",
+      "target": "symbol:src/netr/web.py#function:handler_for.DashboardHandler._ask_error",
+      "line": 281,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/web.py",
       "target": "symbol:src/netr/web.py#function:handler_for.DashboardHandler._send",
-      "line": 169,
+      "line": 291,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/web.py",
+      "target": "symbol:src/netr/web.py#function:handler_for.DashboardHandler._stream_event",
+      "line": 277,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5304,7 +6745,16 @@
       "type": "defines",
       "source": "file:src/netr/web.py",
       "target": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_GET",
-      "line": 148,
+      "line": 199,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/web.py",
+      "target": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.do_POST",
+      "line": 220,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5313,7 +6763,7 @@
       "type": "defines",
       "source": "file:src/netr/web.py",
       "target": "symbol:src/netr/web.py#function:handler_for.DashboardHandler.log_message",
-      "line": 176,
+      "line": 298,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5322,7 +6772,7 @@
       "type": "defines",
       "source": "file:src/netr/web.py",
       "target": "symbol:src/netr/web.py#function:main",
-      "line": 182,
+      "line": 304,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5331,7 +6781,7 @@
       "type": "defines",
       "source": "file:src/netr/web.py",
       "target": "symbol:src/netr/web.py#function:render_dashboard",
-      "line": 108,
+      "line": 157,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5734,6 +7184,114 @@
     },
     {
       "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#class:AskBoxTests",
+      "line": 30,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.add_scope",
+      "line": 47,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.setUp",
+      "line": 31,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.tearDown",
+      "line": 43,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.test_biggest_competitors_uses_latest_visibility_not_movement",
+      "line": 108,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.test_fixed_evaluation_set_covers_each_supported_operation",
+      "line": 81,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.test_invalid_model_plan_falls_back_without_breaking_answers",
+      "line": 159,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.test_invalid_model_plan_falls_back_without_breaking_answers.invalid_transport",
+      "line": 160,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan",
+      "line": 118,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan.transport",
+      "line": 121,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#function:AskBoxTests.test_no_key_fallback_answers_from_deterministic_metrics_with_evidence",
+      "line": 66,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_askbox.py",
+      "target": "symbol:tests/test_askbox.py#function:product",
+      "line": 17,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
       "source": "file:tests/test_crawler_resume.py",
       "target": "symbol:tests/test_crawler_resume.py#class:CrawlerResumeTests",
       "line": 66,
@@ -5862,7 +7420,7 @@
       "type": "defines",
       "source": "file:tests/test_dashboard.py",
       "target": "symbol:tests/test_dashboard.py#class:DashboardTests",
-      "line": 29,
+      "line": 36,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5871,7 +7429,7 @@
       "type": "defines",
       "source": "file:tests/test_dashboard.py",
       "target": "symbol:tests/test_dashboard.py#function:DashboardTests.add_scope",
-      "line": 47,
+      "line": 55,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5880,7 +7438,7 @@
       "type": "defines",
       "source": "file:tests/test_dashboard.py",
       "target": "symbol:tests/test_dashboard.py#function:DashboardTests.setUp",
-      "line": 30,
+      "line": 37,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5889,7 +7447,43 @@
       "type": "defines",
       "source": "file:tests/test_dashboard.py",
       "target": "symbol:tests/test_dashboard.py#function:DashboardTests.tearDown",
-      "line": 43,
+      "line": 51,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_dashboard.py",
+      "target": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_api_returns_a_json_answer",
+      "line": 144,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_dashboard.py",
+      "target": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_box_renders_answer_and_calculation_evidence",
+      "line": 114,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_dashboard.py",
+      "target": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_stream_labels_competitor_ranking",
+      "line": 190,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_dashboard.py",
+      "target": "symbol:tests/test_dashboard.py#function:DashboardTests.test_ask_stream_reports_the_selected_operation_before_the_answer",
+      "line": 167,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5898,7 +7492,7 @@
       "type": "defines",
       "source": "file:tests/test_dashboard.py",
       "target": "symbol:tests/test_dashboard.py#function:DashboardTests.test_empty_database_renders_an_actionable_empty_state",
-      "line": 99,
+      "line": 107,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5907,7 +7501,7 @@
       "type": "defines",
       "source": "file:tests/test_dashboard.py",
       "target": "symbol:tests/test_dashboard.py#function:DashboardTests.test_morning_page_exposes_change_causes_stock_competitors_and_coverage",
-      "line": 72,
+      "line": 80,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5916,7 +7510,7 @@
       "type": "defines",
       "source": "file:tests/test_dashboard.py",
       "target": "symbol:tests/test_dashboard.py#function:DashboardTests.test_stylesheet_has_mobile_and_dark_mode_fallbacks",
-      "line": 106,
+      "line": 209,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -5925,7 +7519,52 @@
       "type": "defines",
       "source": "file:tests/test_dashboard.py",
       "target": "symbol:tests/test_dashboard.py#function:product",
-      "line": 16,
+      "line": 23,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_delivery.py",
+      "target": "symbol:tests/test_delivery.py#class:DeliveryTests",
+      "line": 21,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_delivery.py",
+      "target": "symbol:tests/test_delivery.py#class:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient",
+      "line": 35,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_delivery.py",
+      "target": "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process",
+      "line": 22,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_delivery.py",
+      "target": "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.__init__",
+      "line": 36,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_delivery.py",
+      "target": "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.fetch_search",
+      "line": 39,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6346,10 +7985,130 @@
     },
     {
       "type": "imports",
+      "source": "file:src/netr/askbox.py",
+      "target": "file:src/netr/metrics.py",
+      "specifier": ".metrics",
+      "line": 15,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/askbox.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/askbox.py",
+      "target": "runtime:python:argparse",
+      "specifier": "argparse",
+      "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/askbox.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/askbox.py",
+      "target": "runtime:python:os",
+      "specifier": "os",
+      "line": 7,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/askbox.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 10,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/askbox.py",
+      "target": "runtime:python:re",
+      "specifier": "re",
+      "line": 8,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/askbox.py",
+      "target": "runtime:python:sqlite3",
+      "specifier": "sqlite3",
+      "line": 9,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/askbox.py",
+      "target": "runtime:python:typing",
+      "specifier": "typing",
+      "line": 11,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/askbox.py",
+      "target": "runtime:python:urllib",
+      "specifier": "urllib",
+      "line": 12,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/askbox.py",
+      "target": "unresolved:src/netr/askbox.py:.",
+      "specifier": ".",
+      "line": 14,
+      "resolved": false,
+      "confidence": 0.4,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/cli.py",
+      "target": "file:src/netr/askbox.py",
+      "specifier": ".askbox",
+      "line": 12,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
       "source": "file:src/netr/cli.py",
       "target": "file:src/netr/quickshelf.py",
       "specifier": ".quickshelf",
-      "line": 12,
+      "line": 13,
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
@@ -6637,9 +8396,19 @@
     {
       "type": "imports",
       "source": "file:src/netr/web.py",
+      "target": "file:src/netr/askbox.py",
+      "specifier": ".askbox",
+      "line": 17,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/web.py",
       "target": "file:src/netr/metrics.py",
       "specifier": ".metrics",
-      "line": 14,
+      "line": 18,
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
@@ -6679,6 +8448,26 @@
       "source": "file:src/netr/web.py",
       "target": "runtime:python:http.server",
       "specifier": "http.server",
+      "line": 10,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/web.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 7,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/web.py",
+      "target": "runtime:python:logging",
+      "specifier": "logging",
       "line": 8,
       "resolved": true,
       "confidence": 0.85,
@@ -6689,7 +8478,7 @@
       "source": "file:src/netr/web.py",
       "target": "runtime:python:pathlib",
       "specifier": "pathlib",
-      "line": 9,
+      "line": 11,
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
@@ -6699,7 +8488,7 @@
       "source": "file:src/netr/web.py",
       "target": "runtime:python:sqlite3",
       "specifier": "sqlite3",
-      "line": 7,
+      "line": 9,
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
@@ -6709,7 +8498,7 @@
       "source": "file:src/netr/web.py",
       "target": "runtime:python:string",
       "specifier": "string",
-      "line": 10,
+      "line": 12,
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
@@ -6719,7 +8508,17 @@
       "source": "file:src/netr/web.py",
       "target": "runtime:python:typing",
       "specifier": "typing",
-      "line": 11,
+      "line": 13,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:src/netr/web.py",
+      "target": "runtime:python:urllib",
+      "specifier": "urllib",
+      "line": 14,
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
@@ -6729,7 +8528,7 @@
       "source": "file:src/netr/web.py",
       "target": "unresolved:src/netr/web.py:.",
       "specifier": ".",
-      "line": 13,
+      "line": 16,
       "resolved": false,
       "confidence": 0.4,
       "extractor": "python-imports"
@@ -6916,6 +8715,86 @@
     },
     {
       "type": "imports",
+      "source": "file:tests/test_askbox.py",
+      "target": "package:pypi:netr",
+      "specifier": "netr",
+      "line": 13,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_askbox.py",
+      "target": "package:pypi:netr.askbox",
+      "specifier": "netr.askbox",
+      "line": 14,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_askbox.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_askbox.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_askbox.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 7,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_askbox.py",
+      "target": "runtime:python:sys",
+      "specifier": "sys",
+      "line": 4,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_askbox.py",
+      "target": "runtime:python:tempfile",
+      "specifier": "tempfile",
+      "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_askbox.py",
+      "target": "runtime:python:unittest",
+      "specifier": "unittest",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
       "source": "file:tests/test_crawler_resume.py",
       "target": "package:pypi:netr",
       "specifier": "netr",
@@ -7009,7 +8888,17 @@
       "source": "file:tests/test_dashboard.py",
       "target": "package:pypi:netr",
       "specifier": "netr",
-      "line": 12,
+      "line": 18,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_dashboard.py",
+      "target": "package:pypi:netr.askbox",
+      "specifier": "netr.askbox",
+      "line": 19,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -7019,7 +8908,7 @@
       "source": "file:tests/test_dashboard.py",
       "target": "package:pypi:netr.web",
       "specifier": "netr.web",
-      "line": 13,
+      "line": 20,
       "resolved": false,
       "confidence": 0.5,
       "extractor": "python-imports"
@@ -7037,9 +8926,39 @@
     {
       "type": "imports",
       "source": "file:tests/test_dashboard.py",
+      "target": "runtime:python:http.server",
+      "specifier": "http.server",
+      "line": 9,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_dashboard.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_dashboard.py",
+      "target": "runtime:python:os",
+      "specifier": "os",
+      "line": 4,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_dashboard.py",
       "target": "runtime:python:pathlib",
       "specifier": "pathlib",
-      "line": 6,
+      "line": 10,
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
@@ -7049,7 +8968,7 @@
       "source": "file:tests/test_dashboard.py",
       "target": "runtime:python:sys",
       "specifier": "sys",
-      "line": 3,
+      "line": 5,
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
@@ -7059,7 +8978,17 @@
       "source": "file:tests/test_dashboard.py",
       "target": "runtime:python:tempfile",
       "specifier": "tempfile",
-      "line": 4,
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_dashboard.py",
+      "target": "runtime:python:threading",
+      "specifier": "threading",
+      "line": 7,
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
@@ -7069,7 +8998,127 @@
       "source": "file:tests/test_dashboard.py",
       "target": "runtime:python:unittest",
       "specifier": "unittest",
+      "line": 11,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_dashboard.py",
+      "target": "runtime:python:urllib",
+      "specifier": "urllib",
+      "line": 12,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_delivery.py",
+      "target": "package:pypi:netr",
+      "specifier": "netr",
+      "line": 17,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_delivery.py",
+      "target": "package:pypi:netr.cli",
+      "specifier": "netr.cli",
+      "line": 18,
+      "resolved": false,
+      "confidence": 0.5,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_delivery.py",
+      "target": "runtime:python:__future__",
+      "specifier": "__future__",
+      "line": 1,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_delivery.py",
+      "target": "runtime:python:argparse",
+      "specifier": "argparse",
+      "line": 3,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_delivery.py",
+      "target": "runtime:python:contextlib",
+      "specifier": "contextlib",
+      "line": 4,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_delivery.py",
+      "target": "runtime:python:io",
+      "specifier": "io",
       "line": 5,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_delivery.py",
+      "target": "runtime:python:json",
+      "specifier": "json",
+      "line": 6,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_delivery.py",
+      "target": "runtime:python:pathlib",
+      "specifier": "pathlib",
+      "line": 10,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_delivery.py",
+      "target": "runtime:python:sys",
+      "specifier": "sys",
+      "line": 7,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_delivery.py",
+      "target": "runtime:python:tempfile",
+      "specifier": "tempfile",
+      "line": 8,
+      "resolved": true,
+      "confidence": 0.85,
+      "extractor": "python-imports"
+    },
+    {
+      "type": "imports",
+      "source": "file:tests/test_delivery.py",
+      "target": "runtime:python:unittest",
+      "specifier": "unittest",
+      "line": 11,
       "resolved": true,
       "confidence": 0.85,
       "extractor": "python-imports"
@@ -7382,6 +9431,6 @@
   ],
   "warnings": [],
   "stats": {
-    "unresolvedCalls": 448
+    "unresolvedCalls": 608
   }
 }

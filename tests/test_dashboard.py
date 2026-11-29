@@ -1,16 +1,23 @@
 from __future__ import annotations
 
+import json
+import os
 import sys
 import tempfile
+import threading
 import unittest
+from http.server import ThreadingHTTPServer
 from pathlib import Path
+from unittest import mock
+from urllib import parse, request
 
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from netr import db  # noqa: E402
-from netr.web import STYLESHEET_PATH, render_dashboard  # noqa: E402
+from netr.askbox import answer_question  # noqa: E402
+from netr.web import STYLESHEET_PATH, handler_for, render_dashboard  # noqa: E402
 
 
 def product(position, brand, *, sponsored=False, in_stock=True):
@@ -29,7 +36,8 @@ def product(position, brand, *, sponsored=False, in_stock=True):
 class DashboardTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
-        self.connection = db.connect(Path(self.temp.name) / "test.db")
+        self.database = Path(self.temp.name) / "test.db"
+        self.connection = db.connect(self.database)
         db.init_schema(self.connection)
         db.save_discovery(
             self.connection,
@@ -103,8 +111,112 @@ class DashboardTests(unittest.TestCase):
         self.assertIn("No trusted measurements yet", page)
         self.assertIn("Run or resume the QuickShelf crawler", page)
 
+    def test_ask_box_renders_answer_and_calculation_evidence(self):
+        self.add_scope("S1", "2026-11-01", [product(1, "Peakfuel"), product(2, "Rival")])
+        question = "Can I trust the data?"
+        answer = answer_question(self.connection, question, google_api_key="")
+
+        page = render_dashboard(self.connection, question=question, answer=answer)
+
+        self.assertIn('action="/ask"', page)
+        self.assertIn('class="ask-launcher"', page)
+        self.assertIn('data-open="true"', page)
+        self.assertIn('aria-expanded="true"', page)
+        self.assertIn('<strong>Ask Netr</strong>', page)
+        self.assertIn(f'class="user-message">{question}</div>', page)
+        self.assertIn('class="assistant-message"', page)
+        self.assertIn("activity-card", page)
+        self.assertIn("activity-steps", page)
+        self.assertIn("Understanding your question…", page)
+        self.assertIn("fetch('/api/ask/stream'", page)
+        self.assertIn("sessionStorage", page)
+        self.assertIn("netr-ask-history-v1", page)
+        self.assertIn("submit.disabled = busy", page)
+        self.assertIn("question.value = ''", page)
+        self.assertIn("Trusted coverage is 100.0%", page)
+        self.assertIn("Verify answer", page)
+        self.assertIn('class="answer-supporting"', page)
+        self.assertLess(page.index("</details>\n      <details class=\"answer-supporting\">"), page.index("Supported operations"))
+        self.assertIn("Supported operations", page)
+        self.assertNotIn("$ask_answer", page)
+        self.assertNotIn("Peakfuel analyst", page)
+
+    def test_ask_api_returns_a_json_answer(self):
+        self.add_scope("S1", "2026-11-01", [product(1, "Peakfuel"), product(2, "Rival")])
+        server = ThreadingHTTPServer(("127.0.0.1", 0), handler_for(self.database))
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        payload = parse.urlencode({"question": "Can I trust the data?"}).encode()
+        http_request = request.Request(
+            f"http://127.0.0.1:{server.server_port}/api/ask",
+            data=payload,
+            headers={"Content-Type": "application/x-www-form-urlencoded"},
+        )
+        try:
+            with mock.patch.dict(os.environ, {"GOOGLE_API_KEY": ""}):
+                with request.urlopen(http_request) as response:
+                    body = json.load(response)
+            self.assertEqual(200, response.status)
+            self.assertEqual("Can I trust the data?", body["question"])
+            self.assertIn("Trusted coverage is 100.0%", body["result"]["answer"])
+        finally:
+            server.shutdown()
+            server.server_close()
+            thread.join()
+
+    def test_ask_stream_reports_the_selected_operation_before_the_answer(self):
+        self.add_scope("S1", "2026-11-01", [product(1, "Peakfuel"), product(2, "Rival")])
+        server = ThreadingHTTPServer(("127.0.0.1", 0), handler_for(self.database))
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        payload = parse.urlencode({"question": "Can I trust the data?"}).encode()
+        http_request = request.Request(
+            f"http://127.0.0.1:{server.server_port}/api/ask/stream", data=payload,
+        )
+        try:
+            with mock.patch.dict(os.environ, {"GOOGLE_API_KEY": ""}):
+                with request.urlopen(http_request) as response:
+                    events = [json.loads(line) for line in response]
+            self.assertEqual("Understanding your question…", events[0]["status"])
+            self.assertEqual("coverage", events[1]["operation"])
+            self.assertEqual("Checking data coverage…", events[1]["status"])
+            self.assertEqual("Preparing your answer…", events[2]["status"])
+            self.assertIn("Trusted coverage", events[3]["result"]["answer"])
+        finally:
+            server.shutdown()
+            server.server_close()
+            thread.join()
+
+    def test_ask_stream_labels_competitor_ranking(self):
+        self.add_scope("S1", "2026-11-01", [product(1, "Peakfuel"), product(2, "Rival")])
+        server = ThreadingHTTPServer(("127.0.0.1", 0), handler_for(self.database))
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        payload = parse.urlencode({"question": "Who are my biggest competitors for my product?"}).encode()
+        try:
+            with mock.patch.dict(os.environ, {"GOOGLE_API_KEY": ""}):
+                with request.urlopen(request.Request(
+                    f"http://127.0.0.1:{server.server_port}/api/ask/stream", data=payload,
+                )) as response:
+                    events = [json.loads(line) for line in response]
+            self.assertEqual("Ranking competitors by visibility…", events[1]["status"])
+            self.assertIn("By latest first-screen visibility", events[3]["result"]["answer"])
+        finally:
+            server.shutdown()
+            server.server_close()
+            thread.join()
+
     def test_stylesheet_has_mobile_and_dark_mode_fallbacks(self):
         stylesheet = STYLESHEET_PATH.read_text()
+        self.assertIn(".ask-launcher", stylesheet)
+        self.assertIn(".ask-header", stylesheet)
+        self.assertIn(".user-message", stylesheet)
+        self.assertIn(".assistant-message", stylesheet)
+        self.assertIn(".activity-card", stylesheet)
+        self.assertIn(".activity-step.is-complete", stylesheet)
+        self.assertIn(".answer-supporting", stylesheet)
+        self.assertIn("@keyframes activity-pulse", stylesheet)
+        self.assertIn("position: fixed", stylesheet)
         self.assertIn("@media (max-width: 680px)", stylesheet)
         self.assertIn("@media (prefers-color-scheme: dark)", stylesheet)
 

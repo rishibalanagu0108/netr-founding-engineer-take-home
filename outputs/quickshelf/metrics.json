@@ -1,0 +1,80 @@
+{
+  "competitors": [
+    {
+      "brand": "Nutrova",
+      "change_pp": 1.79,
+      "latest_visibility_pct": 18.09,
+      "previous_visibility_pct": 16.3
+    },
+    {
+      "brand": "Brawn",
+      "change_pp": 1.38,
+      "latest_visibility_pct": 29.06,
+      "previous_visibility_pct": 27.68
+    },
+    {
+      "brand": "Cocobloom",
+      "change_pp": -0.21,
+      "latest_visibility_pct": 8.89,
+      "previous_visibility_pct": 9.1
+    },
+    {
+      "brand": "Grainly",
+      "change_pp": -0.33,
+      "latest_visibility_pct": 10.57,
+      "previous_visibility_pct": 10.9
+    },
+    {
+      "brand": "FitFolk",
+      "change_pp": -1.2,
+      "latest_visibility_pct": 6.93,
+      "previous_visibility_pct": 8.13
+    }
+  ],
+  "coverage": {
+    "counts": {
+      "complete": 1672,
+      "failed": 274,
+      "incomplete": 0,
+      "suspicious": 0,
+      "valid_empty": 70
+    },
+    "coverage_pct": 86.41,
+    "requested_scopes": 2016,
+    "trusted_scopes": 1742
+  },
+  "scope": {
+    "brand": "Peakfuel",
+    "end_day": null,
+    "keywords": [],
+    "start_day": null,
+    "store_ids": []
+  },
+  "stock": {
+    "availability_pct": 91.16,
+    "observed_brand_listings": 3909
+  },
+  "trend": {
+    "change_pp": -1.39,
+    "latest_coverage": {
+      "coverage_pct": 88.89,
+      "requested_scopes": 144,
+      "trusted_scopes": 128
+    },
+    "latest_day": "2026-11-14",
+    "latest_visibility_pct": 26.17,
+    "previous_coverage": {
+      "coverage_pct": 86.81,
+      "requested_scopes": 144,
+      "trusted_scopes": 125
+    },
+    "previous_day": "2026-11-13",
+    "previous_visibility_pct": 27.56
+  },
+  "visibility": {
+    "definition": "search-volume-weighted share of available positions 1-8",
+    "organic_pct": 35.79,
+    "overall_pct": 28.74,
+    "sponsored_pct": 7.6
+  }
+}

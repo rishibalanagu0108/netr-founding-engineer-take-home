@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "complete": 1672,
+    "failed": 274,
+    "incomplete": 0,
+    "suspicious": 0,
+    "valid_empty": 70
+  },
+  "coverage_pct": 86.41,
+  "total_scopes": 2016,
+  "trusted_scopes": 1742
+}

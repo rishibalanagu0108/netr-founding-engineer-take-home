@@ -4,19 +4,30 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
+import logging
 import sqlite3
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from string import Template
 from typing import Sequence
+from urllib import parse
 
 from . import db
+from .askbox import answer_question, competitor_ranking_requested
 from .metrics import calculate_metrics
 
 
 PACKAGE_DIR = Path(__file__).resolve().parent
 TEMPLATE_PATH = PACKAGE_DIR / "templates" / "dashboard.html"
 STYLESHEET_PATH = PACKAGE_DIR / "static" / "dashboard.css"
+PROGRESS_LABELS = {
+    "summary": "Preparing your search summary…",
+    "visibility": "Calculating visibility…",
+    "stock": "Checking stock availability…",
+    "competitors": "Comparing competitor movement…",
+    "coverage": "Checking data coverage…",
+}
 
 
 def _number(value: float | None, suffix: str = "%") -> str:
@@ -105,7 +116,45 @@ def _competitor_markup(items: list[dict]) -> str:
     )
 
 
-def render_dashboard(connection: sqlite3.Connection) -> str:
+def _answer_markup(result: dict | None) -> str:
+    if result is None:
+        return ""
+    evidence = result["evidence"]
+    filters = evidence["filters"]
+    scope = ", ".join(filters["store_ids"] + filters["keywords"]) or "All stores and keywords"
+    dates = evidence["date_range"]
+    date_range = f"{dates['start'] or 'earliest'} to {dates['end'] or 'latest'}"
+    values = html.escape(json.dumps(evidence["supporting_values"], indent=2, sort_keys=True))
+    return f"""
+      <div class="answer-copy">{html.escape(result['answer'])}</div>
+      <details class="answer-proof">
+        <summary>Verify answer</summary>
+        <dl class="answer-evidence">
+          <div><dt>Scope</dt><dd>{html.escape(scope)}</dd></div>
+          <div><dt>Date range</dt><dd>{html.escape(date_range)}</dd></div>
+          <div><dt>Coverage</dt><dd>{evidence['coverage']['coverage_pct']:.1f}%</dd></div>
+          <div><dt>Planner</dt><dd>{html.escape(evidence['planner'])}</dd></div>
+        </dl>
+        <p class="configuration">{html.escape(evidence['configuration'])}</p>
+      </details>
+      <details class="answer-supporting">
+        <summary>Supporting values</summary><pre>{values}</pre>
+      </details>
+    """
+
+
+def _exchange_markup(question: str, result: dict | None) -> str:
+    if result is None:
+        return ""
+    return f"""
+      <div class="chat-turn">
+        <div class="user-message">{html.escape(question)}</div>
+        <div class="assistant-message">{_answer_markup(result)}</div>
+      </div>
+    """
+
+
+def render_dashboard(connection: sqlite3.Connection, *, question: str = "", answer: dict | None = None) -> str:
     metrics = calculate_metrics(connection)
     trend = metrics["trend"]
     coverage = metrics["coverage"]
@@ -140,6 +189,8 @@ def render_dashboard(connection: sqlite3.Connection) -> str:
         store_drivers=_driver_markup(store_rows, "No trusted store comparison yet."),
         stock_risks=_stock_markup(store_rows),
         competitors=_competitor_markup(metrics["competitors"]),
+        ask_exchange=_exchange_markup(question, answer),
+        ask_open="true" if answer is not None else "false",
     )
 
 
@@ -165,6 +216,77 @@ def handler_for(database: Path):
                 self._send(500, "text/plain; charset=utf-8", message)
             finally:
                 connection.close()
+
+        def do_POST(self):
+            if self.path not in {"/ask", "/api/ask", "/api/ask/stream"}:
+                self._send(404, "text/plain; charset=utf-8", b"Not found")
+                return
+            api_request = self.path != "/ask"
+            try:
+                length = int(self.headers.get("Content-Length", "0"))
+            except ValueError:
+                self._ask_error(400, "Invalid request length", api_request)
+                return
+            if length > 4096:
+                self._ask_error(413, "Question too long", api_request)
+                return
+            form = parse.parse_qs(self.rfile.read(length).decode())
+            question = (form.get("question") or [""])[0].strip()
+            if not question:
+                self._ask_error(400, "Question is required", api_request)
+                return
+            connection = db.connect(database)
+            try:
+                db.init_schema(connection)
+                if self.path == "/api/ask/stream":
+                    self.send_response(200)
+                    self.send_header("Content-Type", "application/x-ndjson; charset=utf-8")
+                    self.send_header("Cache-Control", "no-store")
+                    self.end_headers()
+                    self._stream_event({"status": "Understanding your question…"})
+                    try:
+                        answer = answer_question(
+                            connection, question,
+                            on_plan=lambda plan: self._stream_event({
+                                "status": "Ranking competitors by visibility…"
+                                if plan["operation"] == "competitors" and competitor_ranking_requested(question)
+                                else PROGRESS_LABELS[plan["operation"]],
+                                "operation": plan["operation"],
+                            }),
+                            on_metrics=lambda: self._stream_event({"status": "Preparing your answer…"}),
+                        )
+                        self._stream_event({"question": question, "result": answer})
+                    except Exception:
+                        logging.exception("Ask stream failed")
+                        self._stream_event({"error": "Unable to answer this question."})
+                    return
+                answer = answer_question(connection, question)
+                if api_request:
+                    body = json.dumps({"question": question, "result": answer}).encode()
+                    self._send(200, "application/json; charset=utf-8", body)
+                else:
+                    body = render_dashboard(connection, question=question, answer=answer).encode()
+                    self._send(200, "text/html; charset=utf-8", body)
+            except ValueError as exc:
+                self._ask_error(400, str(exc), api_request)
+            except Exception as exc:
+                self._ask_error(500, f"Ask-box unavailable: {exc}", api_request)
+            finally:
+                connection.close()
+
+        def _stream_event(self, event: dict) -> None:
+            self.wfile.write(json.dumps(event).encode() + b"\n")
+            self.wfile.flush()
+
+        def _ask_error(self, status: int, message: str, api_request: bool) -> None:
+            if api_request:
+                self._send(
+                    status,
+                    "application/json; charset=utf-8",
+                    json.dumps({"error": message}).encode(),
+                )
+            else:
+                self._send(status, "text/plain; charset=utf-8", message.encode())
 
         def _send(self, status: int, content_type: str, body: bytes) -> None:
             self.send_response(status)

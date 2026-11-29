@@ -89,10 +89,226 @@
       <h2>No trusted measurements yet</h2>
       <p>Run or resume the QuickShelf crawler, then refresh this page.</p>
     </section>
+
+    <button class="ask-launcher" id="ask-launcher" type="button"
+            aria-controls="ask-popover" aria-expanded="$ask_open">
+      <span class="ask-launcher-icon" aria-hidden="true">?</span>
+      <span>Ask Netr</span>
+    </button>
+
+    <section class="ask-popover" id="ask-popover" role="dialog" aria-modal="false"
+             aria-label="Ask Netr" data-open="$ask_open" hidden>
+      <header class="ask-header">
+        <strong>Ask Netr</strong>
+        <button class="ask-close" id="ask-close" type="button" aria-label="Close Ask Netr">&times;</button>
+      </header>
+      <div class="ask-conversation" id="ask-conversation" aria-live="polite">$ask_exchange</div>
+      <form method="post" action="/ask" id="ask-form">
+        <label class="sr-only" for="question">Question</label>
+        <div class="ask-controls">
+          <input id="question" name="question" value="" maxlength="500" required
+                 placeholder="Ask about your search performance…">
+          <button class="ask-submit" type="submit">
+            <span class="ask-send-icon" aria-hidden="true">&uarr;</span>
+            <span class="ask-submit-label sr-only">Send</span>
+          </button>
+        </div>
+      </form>
+      <div class="ask-operations" aria-label="Supported operations">
+        <span>Visibility</span>
+        <span>Stock</span>
+        <span>Competitors</span>
+        <span>Coverage</span>
+        <span>Summary</span>
+      </div>
+    </section>
   </main>
 
   <footer>
     <p>Visibility is the search-volume-weighted share of available positions 1-8. Untrusted measurements are excluded.</p>
   </footer>
+  <script>
+    (() => {
+      const launcher = document.getElementById('ask-launcher');
+      const popover = document.getElementById('ask-popover');
+      const close = document.getElementById('ask-close');
+      const question = document.getElementById('question');
+      const form = document.getElementById('ask-form');
+      const submit = form.querySelector('.ask-submit');
+      const conversation = document.getElementById('ask-conversation');
+      const storageKey = 'netr-ask-history-v1';
+      let history = [];
+
+      const node = (tag, className, text) => {
+        const item = document.createElement(tag);
+        if (className) item.className = className;
+        if (text !== undefined) item.textContent = text;
+        return item;
+      };
+      const addEvidence = (list, term, value) => {
+        const item = node('div');
+        item.append(node('dt', '', term), node('dd', '', value));
+        list.append(item);
+      };
+      const answerContent = result => {
+        const root = document.createDocumentFragment();
+        root.append(node('div', 'answer-copy', result.answer));
+
+        const proof = node('details', 'answer-proof');
+        proof.append(node('summary', '', 'Verify answer'));
+        const evidence = result.evidence;
+        const values = evidence.filters.store_ids.concat(evidence.filters.keywords);
+        const scope = values.join(', ') || 'All stores and keywords';
+        const start = evidence.date_range.start || 'earliest';
+        const end = evidence.date_range.end || 'latest';
+        const list = node('dl', 'answer-evidence');
+        addEvidence(list, 'Scope', scope);
+        addEvidence(list, 'Date range', start + ' to ' + end);
+        addEvidence(list, 'Coverage', evidence.coverage.coverage_pct.toFixed(1) + '%');
+        addEvidence(list, 'Planner', evidence.planner);
+        proof.append(list);
+
+        const supporting = node('details', 'answer-supporting');
+        supporting.append(node('summary', '', 'Supporting values'));
+        supporting.append(node('pre', '', JSON.stringify(evidence.supporting_values, null, 2)));
+        proof.append(node('p', 'configuration', evidence.configuration));
+        root.append(proof, supporting);
+        return root;
+      };
+      const activityCard = (statuses, complete = false) => {
+        const card = node('div', 'activity-card');
+        card.append(node('div', 'activity-heading', complete ? 'Analysis complete' : 'Analyzing'));
+        const steps = node('ol', 'activity-steps');
+        statuses.forEach((status, index) => {
+          steps.append(node('li', 'activity-step ' + (complete || index < statuses.length - 1 ? 'is-complete' : 'is-active'), status));
+        });
+        card.append(steps);
+        return card;
+      };
+      const appendExchange = (questionText, result, statuses = []) => {
+        const turn = node('div', 'chat-turn');
+        turn.append(node('div', 'user-message', questionText));
+        const assistant = node('div', 'assistant-message');
+        if (statuses.length) assistant.append(activityCard(statuses, true));
+        const answer = node('div', 'answer-result');
+        answer.append(answerContent(result));
+        assistant.append(answer);
+        turn.append(assistant);
+        conversation.append(turn);
+      };
+      const appendPending = questionText => {
+        const turn = node('div', 'chat-turn');
+        turn.append(node('div', 'user-message', questionText));
+        const assistant = node('div', 'assistant-message assistant-loading');
+        assistant.setAttribute('role', 'status');
+        assistant.append(activityCard(['Understanding your question…']));
+        turn.append(assistant);
+        conversation.append(turn);
+        conversation.scrollTop = conversation.scrollHeight;
+        return assistant;
+      };
+      const advanceActivity = (assistant, status) => {
+        const steps = assistant.querySelector('.activity-steps');
+        const active = steps.querySelector('.is-active');
+        if (active.textContent === status) return;
+        active.classList.replace('is-active', 'is-complete');
+        steps.append(node('li', 'activity-step is-active', status));
+        conversation.scrollTop = conversation.scrollHeight;
+      };
+      const saveHistory = () => {
+        try { sessionStorage.setItem(storageKey, JSON.stringify(history.slice(-8))); } catch (error) {}
+      };
+      const restoreHistory = () => {
+        if (conversation.children.length) return;
+        try {
+          const saved = JSON.parse(sessionStorage.getItem(storageKey) || '[]');
+          if (!Array.isArray(saved)) return;
+          history = saved.filter(item => item && typeof item.question === 'string' && item.result && (!item.statuses || Array.isArray(item.statuses)));
+          history.forEach(item => appendExchange(item.question, item.result, item.statuses));
+        } catch (error) {
+          sessionStorage.removeItem(storageKey);
+        }
+      };
+      const setBusy = busy => {
+        if (busy) popover.setAttribute('aria-busy', 'true');
+        else popover.removeAttribute('aria-busy');
+        submit.disabled = busy;
+        question.disabled = busy;
+      };
+
+      const openAsk = (focusQuestion = true) => {
+        popover.hidden = false;
+        launcher.setAttribute('aria-expanded', 'true');
+        if (focusQuestion) question.focus();
+      };
+      const closeAsk = () => {
+        popover.hidden = true;
+        launcher.setAttribute('aria-expanded', 'false');
+        launcher.focus();
+      };
+
+      launcher.addEventListener('click', () => popover.hidden ? openAsk() : closeAsk());
+      close.addEventListener('click', closeAsk);
+      form.addEventListener('submit', async event => {
+        event.preventDefault();
+        const questionText = question.value.trim();
+        if (!questionText) return;
+        question.value = '';
+        setBusy(true);
+        const pending = appendPending(questionText);
+        try {
+          const body = new URLSearchParams({question: questionText});
+          const response = await fetch('/api/ask/stream', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+            body,
+          });
+          if (!response.ok) throw new Error('Unable to answer this question.');
+          const reader = response.body.getReader();
+          const decoder = new TextDecoder();
+          let buffered = '';
+          let data;
+          while (true) {
+            const {value, done} = await reader.read();
+            buffered += decoder.decode(value || new Uint8Array(), {stream: !done});
+            const lines = buffered.split('\n');
+            buffered = lines.pop();
+            for (const line of lines) {
+              if (!line) continue;
+              const event = JSON.parse(line);
+              if (event.error) throw new Error(event.error);
+              if (event.status) advanceActivity(pending, event.status);
+              if (event.result) data = event;
+            }
+            if (done) break;
+          }
+          if (!data) throw new Error('The answer was interrupted. Please try again.');
+          pending.classList.remove('assistant-loading');
+          pending.removeAttribute('role');
+          pending.querySelector('.activity-heading').textContent = 'Analysis complete';
+          pending.querySelector('.is-active').classList.replace('is-active', 'is-complete');
+          const answer = node('div', 'answer-result');
+          answer.append(answerContent(data.result));
+          pending.append(answer);
+          const statuses = [...pending.querySelectorAll('.activity-step')].map(step => step.textContent);
+          history.push({question: questionText, result: data.result, statuses});
+          saveHistory();
+        } catch (error) {
+          pending.classList.remove('assistant-loading');
+          pending.removeAttribute('role');
+          pending.replaceChildren(node('p', 'answer-error', error.message));
+        } finally {
+          setBusy(false);
+          question.focus();
+          conversation.scrollTop = conversation.scrollHeight;
+        }
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && !popover.hidden) closeAsk();
+      });
+      restoreHistory();
+      if (popover.dataset.open === 'true') openAsk(false);
+    })();
+  </script>
 </body>
 </html>

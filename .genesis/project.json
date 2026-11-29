@@ -9,7 +9,7 @@
     "non_goals": [],
     "trust_boundary": "local repository",
     "created_at": "2026-11-27T18:09:32.997Z",
-    "updated_at": "2026-11-28T18:52:39.054Z"
+    "updated_at": "2026-11-29T07:41:39.957Z"
   },
   "policy": {
     "ponytail": "full",
@@ -23,11 +23,11 @@
     }
   },
   "lifecycle": {
-    "phase": "build",
-    "status": "active",
-    "active_task": "STAGE-6-ASKBOX-DELIVERY",
+    "phase": "verify",
+    "status": "ready",
+    "active_task": null,
     "blocker": null,
-    "next_action": "Run the task pre-flight."
+    "next_action": "Review completed work and choose the next bounded outcome."
   },
   "commands": {},
   "workflow": {
@@ -77,14 +77,14 @@
       ]
     },
     "plan_check": {
-      "at": "2026-11-27T18:41:56.642Z",
-      "source_hash": "ab525e968b8934cc78f84ead61926441ac4beb5fa7756f2e24002e2450ea06a4"
+      "at": "2026-11-29T07:41:14.357Z",
+      "source_hash": "ef4f38327686b6c02f9f0a30a3884485ee624915a71202a0ecb9aab9cd73ec95"
     },
     "plan_approval": {
       "human": "Rishik Kumar",
-      "reason": "Approved the six-stage implementation plan and authorized Stage 1.",
-      "at": "2026-11-27T18:42:51.362Z",
-      "source_hash": "ab525e968b8934cc78f84ead61926441ac4beb5fa7756f2e24002e2450ea06a4"
+      "reason": "Stage 6 approval covers the implemented ask-box UI and web changes; task scope corrected to include those files.",
+      "at": "2026-11-29T07:41:15.516Z",
+      "source_hash": "ef4f38327686b6c02f9f0a30a3884485ee624915a71202a0ecb9aab9cd73ec95"
     }
   },
   "artifacts": [
@@ -210,6 +210,36 @@
       "status": "accepted",
       "source": "Stage 5 implementation and SPEC FR-11/NFR-9/AC-9",
       "recorded_at": "2026-11-28T18:38:04.649Z",
+      "paths": [],
+      "tags": []
+    },
+    {
+      "id": "DECISION-858a5796",
+      "title": "Constrained ask-box planning boundary",
+      "text": "Use the optional OpenAI Responses API only to select one allowlisted analytics operation and literal known filters. Validate the structured plan against discovered stores, keywords, and dates; on any API or validation failure use the deterministic rule planner. SQL, metric calculations, coverage, and all displayed numbers remain in deterministic Python over trusted SQLite measurements, with evidence returned for every answer.",
+      "status": "accepted",
+      "source": "Stage 6 implementation for FR-12 through FR-14 and AC-10 through AC-11",
+      "recorded_at": "2026-11-28T19:09:34.412Z",
+      "paths": [],
+      "tags": []
+    },
+    {
+      "id": "DECISION-ac810ad6",
+      "title": "Use AWS Bedrock Kimi K3.1 for ask-box planning",
+      "text": "Replace the OpenAI-specific planner with a dependency-free Amazon Bedrock Converse integration. Read AWS_BEARER_TOKEN_BEDROCK and AWS_REGION from the environment, default AWS_BEDROCK_MODEL_ID to us.moonshotai.kimi-k3.1, send only the question and allowlisted filter values, validate returned JSON before use, and retain deterministic rule fallback plus Python-owned calculations and evidence.",
+      "status": "accepted",
+      "source": "User-selected AWS Bedrock deployment and Stage 6 implementation",
+      "recorded_at": "2026-11-29T06:02:01.178Z",
+      "paths": [],
+      "tags": []
+    },
+    {
+      "id": "DECISION-d2eb171f",
+      "title": "Use Google Gemini for ask-box planning",
+      "text": "Supersede the AWS Bedrock provider decision. Use the Gemini Interactions API with GOOGLE_API_KEY in the x-goog-api-key header, GOOGLE_MODEL defaulting to gemini-3.8-flash, store=false, and a JSON response schema. Keep the model limited to selecting allowlisted operations and filters; deterministic Python remains responsible for validation, calculations, coverage, evidence, and fallback.",
+      "status": "accepted",
+      "source": "User-selected Google API integration for Stage 6",
+      "recorded_at": "2026-11-29T06:19:46.162Z",
       "paths": [],
       "tags": []
     }
@@ -789,11 +819,15 @@
     {
       "id": "STAGE-6-ASKBOX-DELIVERY",
       "outcome": "Add a constrained evidence-backed ask-box and complete reproducible tests, documentation, scaling notes, chat logs, and final packaging.",
-      "state": "active",
+      "state": "done",
       "risk": "medium",
       "owner": null,
       "scope": [
         "src/netr/askbox.py",
+        "src/netr/cli.py",
+        "src/netr/web.py",
+        "src/netr/templates",
+        "src/netr/static",
         "tests",
         "README.md",
         "docs",
@@ -833,16 +867,28 @@
           "kind": "command",
           "command": "python -m unittest discover -s tests -v",
           "mandatory": true,
-          "status": "pending",
-          "evidence": null
+          "status": "pass",
+          "evidence": {
+            "path": ".genesis/evidence/STAGE-6-ASKBOX-DELIVERY-full-tests-bc416ac1-66f2-4759-878e-c34d3427dab0.json",
+            "hash": "6f8105311be569da63f56bd2ab46e0291e2e56ba0d24612cb54225e5f479683e",
+            "source_hash": "2cdf5e59e4d6f86365f9214dbd5f4e6970f8cc5902914203cc4a269cc938828b",
+            "config_hash": "3aa71c0d60b07908fc481ca18646dc2a67164030b978c228b0dc4366232ddc2f",
+            "observed_at": "2026-11-29T07:41:38.309Z"
+          }
         },
         {
           "id": "independent-review",
           "kind": "review",
           "command": "",
           "mandatory": true,
-          "status": "pending",
-          "evidence": null
+          "status": "pass",
+          "evidence": {
+            "path": ".genesis/evidence/STAGE-6-ASKBOX-DELIVERY-independent-review-67a71bc0-5e0b-46c3-b4e2-4db7a00cb82a.json",
+            "hash": "931237fd839dd15995922f08ad25b0e64550fea114feca29f202ee81af3190b0",
+            "source_hash": "2cdf5e59e4d6f86365f9214dbd5f4e6970f8cc5902914203cc4a269cc938828b",
+            "config_hash": "3aa71c0d60b07908fc481ca18646dc2a67164030b978c228b0dc4366232ddc2f",
+            "observed_at": "2026-11-29T07:41:38.848Z"
+          }
         }
       ],
       "next_action": "Run the task pre-flight.",
@@ -851,7 +897,7 @@
       "failures": [],
       "limitations": [],
       "created_at": "2026-11-27T18:41:50.962Z",
-      "updated_at": "2026-11-27T18:41:50.963Z",
+      "updated_at": "2026-11-29T07:41:39.499Z",
       "base_manifest": {
         ".gitignore": "c2d66dc99c1421b7d7932ae52f71be525cc2c3ba5c9b8c470e07c0d0c9127f56",
         "BACKGROUND.md": "6ac5fc82d780af75dbadc6faf3838a9c94c82f1306da899d3101f12822399bd2",
@@ -922,6 +968,33 @@
       "task": "STAGE-4-TRUST-METRICS",
       "human": "Rishik Kumar",
       "reason": "Rishik Kumar explicitly approved Stage 4 after reviewing its trust classification and analytics functionality and passing test evidence on 2026-11-29.",
+      "revision": null
+    },
+    {
+      "id": "fc295255-42da-4c6e-a044-2d77430a5d16",
+      "at": "2026-11-29T07:39:49.969Z",
+      "action": "approve",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "human": "Rishik Kumar",
+      "reason": "Explicit Stage 6 approval after local test evidence, browser checks, and assignment coverage audit on 2026-11-29.",
+      "revision": null
+    },
+    {
+      "id": "46f20617-d031-4313-bf97-e4a8e504d952",
+      "at": "2026-11-29T07:41:15.948Z",
+      "action": "resume",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "human": "Rishik Kumar",
+      "reason": "Resume Stage 6 after scope correction to match approved work.",
+      "revision": null
+    },
+    {
+      "id": "67a71bc0-5e0b-46c3-b4e2-4db7a00cb82a",
+      "at": "2026-11-29T07:41:38.848Z",
+      "action": "approve",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "human": "Rishik Kumar",
+      "reason": "Explicit Stage 6 approval after tests, browser checks and coverage audit; scope corrected to include the approved UI and web files.",
       "revision": null
     }
   ],
@@ -1141,6 +1214,318 @@
       "cost": null,
       "stop_reason": null,
       "ended_at": "2026-11-28T18:38:05.834Z"
+    },
+    {
+      "id": "dab7d106-dea3-41be-94b5-4693681ccfef",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2230341,
+      "child_pid": 2230453,
+      "started_at": "2026-11-29T02:50:02.156Z",
+      "status": "passed",
+      "before_hash": "d238926edfe97d55bb2c0e3fb1dc3c0f1134657f2caee04ccd1aa0dc0fa4d3b2",
+      "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T02:50:04.464Z"
+    },
+    {
+      "id": "1ac55634-289b-46f3-a53d-1b206068595b",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2512471,
+      "child_pid": 2512800,
+      "started_at": "2026-11-29T06:02:10.370Z",
+      "status": "passed",
+      "before_hash": "9101982fe3c296c25ae0c6e2c84597e7725e71b5334bff3edba207fbad33f011",
+      "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T06:02:13.097Z"
+    },
+    {
+      "id": "9c4f7f4d-f646-4a74-bf11-31647c28e1b1",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2542146,
+      "child_pid": 2542243,
+      "started_at": "2026-11-29T06:19:47.059Z",
+      "status": "passed",
+      "before_hash": "d4df406fa0c7c2cfed49ad60c9a5131199e5b07759205487432654720c23ec46",
+      "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T06:19:49.586Z"
+    },
+    {
+      "id": "e8bc0bf7-640d-4e55-9cae-21027619b570",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2560321,
+      "child_pid": 2560360,
+      "started_at": "2026-11-29T06:31:02.634Z",
+      "status": "passed",
+      "before_hash": "12572b579a91db033ae53cf9af4b2832415c5be61724bc6950bcc66c7533e4ea",
+      "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T06:31:05.528Z"
+    },
+    {
+      "id": "27ac925e-927c-4206-8cf0-075965613555",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2565395,
+      "child_pid": 2565423,
+      "started_at": "2026-11-29T06:34:07.266Z",
+      "status": "passed",
+      "before_hash": "59bd6c721cc066311952507f468cbe18617768104ca227bb92b75aa49fc2bb4a",
+      "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T06:34:10.093Z"
+    },
+    {
+      "id": "fc81972a-9b18-43a4-a41f-4c17ab6891ce",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2577033,
+      "child_pid": 2577059,
+      "started_at": "2026-11-29T06:41:28.314Z",
+      "status": "passed",
+      "before_hash": "ad1814996d4a7b199077b86b35585e6193f1db498297cb465e1092d534ab7773",
+      "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T06:41:31.123Z"
+    },
+    {
+      "id": "d7890e76-1506-4032-8260-7bd8e52913eb",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2592869,
+      "child_pid": 2592924,
+      "started_at": "2026-11-29T06:51:26.239Z",
+      "status": "passed",
+      "before_hash": "311571c2261fe6c74736735787036601b13a6fc9e30aa8cd647367953a1f19d5",
+      "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T06:51:29.345Z"
+    },
+    {
+      "id": "19ce394d-079c-4585-8c17-30a2c21f608d",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2603212,
+      "child_pid": 2603239,
+      "started_at": "2026-11-29T06:57:51.285Z",
+      "status": "passed",
+      "before_hash": "700233c1e506a64001b67f703d110ee0ee14d9e0a223b7f3cf3b8c560e9bad27",
+      "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T06:57:54.483Z"
+    },
+    {
+      "id": "c7e9b938-622c-40b6-87c1-306d940c95a3",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2621367,
+      "child_pid": 2621393,
+      "started_at": "2026-11-29T07:09:29.191Z",
+      "status": "passed",
+      "before_hash": "129740c0bc51300ef67571b9ef7a2a92e27b49ba57094f59a591a7a1aeb97d58",
+      "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T07:09:32.956Z"
+    },
+    {
+      "id": "88d662dd-0d0d-46b4-b76c-0cd2fb85acbc",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2629737,
+      "child_pid": 2629767,
+      "started_at": "2026-11-29T07:14:37.581Z",
+      "status": "passed",
+      "before_hash": "90699223d4d23de6a766911300dd06875336916366113b5cb6be33076d7f7758",
+      "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T07:14:42.151Z"
+    },
+    {
+      "id": "0727c7db-0311-44a4-bf79-ea36578c6c0a",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2636866,
+      "child_pid": 2636891,
+      "started_at": "2026-11-29T07:18:56.652Z",
+      "status": "passed",
+      "before_hash": "2cdf5e59e4d6f86365f9214dbd5f4e6970f8cc5902914203cc4a269cc938828b",
+      "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T07:19:00.912Z"
+    },
+    {
+      "id": "b1848675-7ccc-4547-b993-d35f29846bc1",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2671438,
+      "child_pid": 2671699,
+      "started_at": "2026-11-29T07:41:16.492Z",
+      "status": "failed",
+      "before_hash": "2cdf5e59e4d6f86365f9214dbd5f4e6970f8cc5902914203cc4a269cc938828b",
+      "config_hash": "3aa71c0d60b07908fc481ca18646dc2a67164030b978c228b0dc4366232ddc2f",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": "command-failed",
+      "ended_at": "2026-11-29T07:41:17.342Z"
+    },
+    {
+      "id": "bc416ac1-66f2-4759-878e-c34d3427dab0",
+      "task": "STAGE-6-ASKBOX-DELIVERY",
+      "kind": "gate",
+      "command": "python -m unittest discover -s tests -v",
+      "timeout": 120000,
+      "authorization": null,
+      "pid": 2672275,
+      "child_pid": 2672349,
+      "started_at": "2026-11-29T07:41:33.821Z",
+      "status": "passed",
+      "before_hash": "2cdf5e59e4d6f86365f9214dbd5f4e6970f8cc5902914203cc4a269cc938828b",
+      "config_hash": "3aa71c0d60b07908fc481ca18646dc2a67164030b978c228b0dc4366232ddc2f",
+      "environment": {
+        "node": "v24.13.0",
+        "platform": "linux",
+        "arch": "x64",
+        "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+        "variables": {}
+      },
+      "cost": null,
+      "stop_reason": null,
+      "ended_at": "2026-11-29T07:41:38.309Z"
     }
   ],
   "authorizations": [],
@@ -1148,14 +1533,14 @@
   "incidents": [],
   "discovery": null,
   "checkpoint": {
-    "at": "2026-11-28T18:52:39.016Z",
+    "at": "2026-11-29T07:41:39.918Z",
     "revision": {
-      "commit": "5f93cb83170eb0bbf3783e678e3a85a899014b1f",
+      "commit": "a360475bf8116939936e9124b43b65e7db7c65cf",
       "dirty": true,
-      "source_hash": "915ad2512ec66076d1f0832f94691918d678e0ee48dfeb68daed12dfc5cd3b94"
+      "source_hash": "2cdf5e59e4d6f86365f9214dbd5f4e6970f8cc5902914203cc4a269cc938828b"
     },
-    "active_task": "STAGE-6-ASKBOX-DELIVERY",
-    "next_action": "Run the task pre-flight."
+    "active_task": null,
+    "next_action": "Review completed work and choose the next bounded outcome."
   },
   "legacy": null
 }

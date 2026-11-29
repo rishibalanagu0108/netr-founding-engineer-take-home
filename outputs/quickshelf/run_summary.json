@@ -1,0 +1,39 @@
+{
+  "crawl_exit": {
+    "code": 1,
+    "reason": "Expected safety signal: one or more durable failed jobs remain."
+  },
+  "database": {
+    "committed": false,
+    "local_path": "data/quickshelf.db",
+    "reason": "Raw responses and the reproducible SQLite working database are intentionally gitignored."
+  },
+  "date_range": {
+    "end": "2026-11-14",
+    "start": "2026-11-01"
+  },
+  "generated_at": "2026-11-29T02:48:12.522219+00:00",
+  "quality": {
+    "counts": {
+      "complete": 1672,
+      "failed": 274,
+      "incomplete": 0,
+      "suspicious": 0,
+      "valid_empty": 70
+    },
+    "coverage_pct": 86.41,
+    "total_scopes": 2016,
+    "trusted_scopes": 1742
+  },
+  "source": "Supplied local QuickShelf synthetic server",
+  "status": {
+    "failed": 274,
+    "jobs": 5441,
+    "keywords": 12,
+    "pending": 0,
+    "results": 36584,
+    "running": 0,
+    "stores": 12,
+    "succeeded": 5167
+  }
+}

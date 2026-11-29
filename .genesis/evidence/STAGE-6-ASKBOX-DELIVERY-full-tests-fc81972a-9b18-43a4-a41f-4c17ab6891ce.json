@@ -1,0 +1,30 @@
+{
+  "task": "STAGE-6-ASKBOX-DELIVERY",
+  "gate": "full-tests",
+  "kind": "command",
+  "attempt": "fc81972a-9b18-43a4-a41f-4c17ab6891ce",
+  "command": "python -m unittest discover -s tests -v",
+  "started_at": "2026-11-29T06:41:28.314Z",
+  "observed_at": "2026-11-29T06:41:31.123Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "",
+  "stderr": "test_fixed_evaluation_set_covers_each_supported_operation (test_askbox.AskBoxTests.test_fixed_evaluation_set_covers_each_supported_operation) ... ok\ntest_invalid_model_plan_falls_back_without_breaking_answers (test_askbox.AskBoxTests.test_invalid_model_plan_falls_back_without_breaking_answers) ... ok\ntest_model_can_only_return_a_validated_allowlisted_plan (test_askbox.AskBoxTests.test_model_can_only_return_a_validated_allowlisted_plan) ... ok\ntest_no_key_fallback_answers_from_deterministic_metrics_with_evidence (test_askbox.AskBoxTests.test_no_key_fallback_answers_from_deterministic_metrics_with_evidence) ... ok\ntest_client_spaces_requests (test_crawler_resume.CrawlerResumeTests.test_client_spaces_requests) ... ok\ntest_pagination_restart_and_raw_evidence_are_idempotent (test_crawler_resume.CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent) ... ok\ntest_rate_limit_and_transient_errors_retry_with_bounds (test_crawler_resume.CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds) ... ok\ntest_ask_box_renders_answer_and_calculation_evidence (test_dashboard.DashboardTests.test_ask_box_renders_answer_and_calculation_evidence) ... ok\ntest_empty_database_renders_an_actionable_empty_state (test_dashboard.DashboardTests.test_empty_database_renders_an_actionable_empty_state) ... ok\ntest_morning_page_exposes_change_causes_stock_competitors_and_coverage (test_dashboard.DashboardTests.test_morning_page_exposes_change_causes_stock_competitors_and_coverage) ... ok\ntest_stylesheet_has_mobile_and_dark_mode_fallbacks (test_dashboard.DashboardTests.test_stylesheet_has_mobile_and_dark_mode_fallbacks) ... ok\ntest_crawl_command_completes_dynamic_pages_in_one_process (test_delivery.DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process) ... ok\ntest_discovery_creates_all_initial_jobs_idempotently (test_foundation.FoundationTests.test_discovery_creates_all_initial_jobs_idempotently) ... ok\ntest_interrupted_job_is_recovered_without_duplicate_work (test_foundation.FoundationTests.test_interrupted_job_is_recovered_without_duplicate_work) ... ok\ntest_one_fetch_cycle_commits_job_and_results_together (test_foundation.FoundationTests.test_one_fetch_cycle_commits_job_and_results_together) ... ok\ntest_response_storage_is_idempotent (test_foundation.FoundationTests.test_response_storage_is_idempotent) ... ok\ntest_metrics_are_weighted_deterministic_and_exclude_suspicious_data (test_quality_metrics.QualityMetricTests.test_metrics_are_weighted_deterministic_and_exclude_suspicious_data) ... ok\ntest_quality_report_separates_trusted_and_untrusted_scopes (test_quality_metrics.QualityMetricTests.test_quality_report_separates_trusted_and_untrusted_scopes) ... ok\ntest_csv_has_assignment_columns (test_zepto.NormalisationTests.test_csv_has_assignment_columns) ... ok\ntest_normalises_and_deduplicates_products (test_zepto.NormalisationTests.test_normalises_and_deduplicates_products) ... ok\ntest_normalises_production_style_nested_product (test_zepto.NormalisationTests.test_normalises_production_style_nested_product) ... ok\ntest_pagination_uses_explicit_end_marker (test_zepto.NormalisationTests.test_pagination_uses_explicit_end_marker) ... ok\ntest_sanitises_nested_session_values (test_zepto.NormalisationTests.test_sanitises_nested_session_values) ... ok\ntest_loads_allowlisted_headers_without_executing_curl (test_zepto.ZeptoClientTests.test_loads_allowlisted_headers_without_executing_curl) ... ok\ntest_retries_are_bounded_and_honour_retry_after (test_zepto.ZeptoClientTests.test_retries_are_bounded_and_honour_retry_after) ... ok\ntest_search_falls_back_to_post_only_after_get_400 (test_zepto.ZeptoClientTests.test_search_falls_back_to_post_only_after_get_400) ... ok\ntest_waf_challenge_is_reported_without_retrying (test_zepto.ZeptoClientTests.test_waf_challenge_is_reported_without_retrying) ... ok\n\n----------------------------------------------------------------------\nRan 27 tests in 1.837s\n\nOK\n",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "a360475bf8116939936e9124b43b65e7db7c65cf",
+    "dirty": true
+  },
+  "source_hash": "ad1814996d4a7b199077b86b35585e6193f1db498297cb465e1092d534ab7773",
+  "before_hash": "ad1814996d4a7b199077b86b35585e6193f1db498297cb465e1092d534ab7773",
+  "config_hash": "cb242ede11553daea86ac3f84ea2be099612bf0251ea0ec1cc172dafcc577588",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "5386a18a0cdea550641baf7ac5ad2a8e30216e993f79c249971bb02e71975455"
+}
