@@ -132,18 +132,22 @@ class QuickShelfClient:
         return stores, keywords
 
     def fetch_search(self, job: Mapping[str, Any]) -> dict[str, Any]:
-        payload = self.get_json(
-            "/v1/search",
-            {
-                "store": job["store_id"],
-                "keyword": job["keyword"],
-                "day": job["day"],
-                "page": job["page"],
-            },
-        )
         required = {"store_id", "keyword", "day", "page", "total", "has_next", "results"}
-        if not isinstance(payload, dict) or not required.issubset(payload):
-            raise QuickShelfShapeError("search response is incomplete")
+        for attempt in range(self.max_attempts):
+            payload = self.get_json(
+                "/v1/search",
+                {
+                    "store": job["store_id"],
+                    "keyword": job["keyword"],
+                    "day": job["day"],
+                    "page": job["page"],
+                },
+            )
+            if isinstance(payload, dict) and required.issubset(payload):
+                break
+            if attempt + 1 == self.max_attempts:
+                raise QuickShelfShapeError("search response is incomplete")
+            self.sleep(self.backoff_base * (2**attempt))
         if not isinstance(payload["results"], list):
             raise QuickShelfShapeError("search results must be a list")
         for field in ("keyword", "day", "page"):

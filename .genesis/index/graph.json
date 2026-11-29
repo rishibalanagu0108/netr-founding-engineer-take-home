@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "project": "Netr_Founding_Engineer_Take_Home",
-  "revision": "a360475bf8116939936e9124b43b65e7db7c65cf",
-  "sourceHash": "f97e7a12f4e883b61a0314361002e616c6bd82a9ed8c5ec231c6ccbcf3dbcd50",
+  "revision": "05a5d475fd8e882f5bc7874d7f878be94973a820",
+  "sourceHash": "0689bb40e8a6103807854af06da690958397710e7c89dbcbf0f94113fd90a558",
   "provenance": {
     "tool": "genesis-graphizer",
     "method": "static-analysis",
@@ -37,7 +37,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "f935d31f758976c82800d5574aa589f9266f06886ab9849df91a85f41be0da4b"
+      "contentHash": "303020cb72fa7ad87617e2caea9429f3b20db7369199c3ae3ac52eb2807b48aa"
     },
     {
       "id": "file:src/netr/db.py",
@@ -47,7 +47,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "43f103a0819102df7b22740db99d2dc4311990fe2ad55d7f7e660743ea0988d0"
+      "contentHash": "7a0790a298a5e387ad99931bce6565beca0de620567428d959d5bbd26951c052"
     },
     {
       "id": "file:src/netr/metrics.py",
@@ -77,7 +77,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "24ea4f91eaf2d1bb704bfad4af1cb0dca49ca437a1583edefa6fabe984733561"
+      "contentHash": "a77f75ae596fca5d69c6c5c6ef21b227f1f9ac1097cbf80fff68ab89934ca938"
     },
     {
       "id": "file:src/netr/web.py",
@@ -117,7 +117,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "de42d2a150ea3c0f549173f5b470c24af18490f0a1149145f46054b609685209"
+      "contentHash": "d3962e14cab9825e9c4738af7584270d2b8583d11f94400ccc2c10905621cadd"
     },
     {
       "id": "file:tests/test_dashboard.py",
@@ -137,7 +137,7 @@
       "language": "python",
       "confidence": 1,
       "extractor": "filesystem",
-      "contentHash": "35cc6154dc347fa63d6a5980a51fa6ea3adef66eeaaa61164af5fb1ea06277f2"
+      "contentHash": "a8c0e5bfbdfc76ec942c1dba614d193c1626c294550969e297a0502f180283c9"
     },
     {
       "id": "file:tests/test_foundation.py",
@@ -812,7 +812,7 @@
       "name": "build_parser",
       "label": "build_parser",
       "path": "src/netr/cli.py",
-      "line": 123,
+      "line": 125,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "25997e54b5517b60c920a4217b61fe55ebc4636930f07a3e80ba211277c8f136"
@@ -824,7 +824,7 @@
       "name": "command_ask",
       "label": "command_ask",
       "path": "src/netr/cli.py",
-      "line": 101,
+      "line": 103,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "bbad776b16aca9169bfeda5f0750fee0042b939c6b792d561cf92afc762c991f"
@@ -872,7 +872,7 @@
       "name": "command_status",
       "label": "command_status",
       "path": "src/netr/cli.py",
-      "line": 112,
+      "line": 114,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "b8c5c36bac6d594ea2ebd640b3e3b1cf9bbbecc3fa3ec6518936657ced830333"
@@ -896,7 +896,7 @@
       "name": "main",
       "label": "main",
       "path": "src/netr/cli.py",
-      "line": 141,
+      "line": 144,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "f583c61a40c09d3bfca9b3e6ef3e28a4f4dfaced58f9b895d0d76c0d77a8dd4c"
@@ -908,7 +908,7 @@
       "name": "claim_next_job",
       "label": "claim_next_job",
       "path": "src/netr/db.py",
-      "line": 164,
+      "line": 177,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "ef7eff6ba5226d219daa921204202397c9f4aecbd132744e68bffa71117a89e4"
@@ -944,7 +944,7 @@
       "name": "fail_job",
       "label": "fail_job",
       "path": "src/netr/db.py",
-      "line": 296,
+      "line": 309,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "d34632858b7c74966f17701129e35226b8d74aafa49c4e534d52381a471ea2a1"
@@ -968,7 +968,7 @@
       "name": "record_response",
       "label": "record_response",
       "path": "src/netr/db.py",
-      "line": 203,
+      "line": 216,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "69df782b9d31dc9c3bf695043dec851cbc3b66ec102fadec22956246ac823e67"
@@ -984,6 +984,18 @@
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "f590a7c009f97c740f493ceab2bb2ee1eccf4019727f0b9f09a37635fde13508"
+    },
+    {
+      "id": "symbol:src/netr/db.py#function:requeue_failed_jobs",
+      "type": "symbol",
+      "kind": "function",
+      "name": "requeue_failed_jobs",
+      "label": "requeue_failed_jobs",
+      "path": "src/netr/db.py",
+      "line": 164,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "a043fcc30c6bfe890a4a23d153be591737c25a4ef855d8cb9662bf6c476ab9fc"
     },
     {
       "id": "symbol:src/netr/db.py#function:save_discovery",
@@ -1004,7 +1016,7 @@
       "name": "status_counts",
       "label": "status_counts",
       "path": "src/netr/db.py",
-      "line": 308,
+      "line": 321,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "addb3170a182b31a142de8a53f6dbd8e879b6cd98dd7b50a1b04e307b4dffe43"
@@ -2180,7 +2192,7 @@
       "name": "CrawlerResumeTests",
       "label": "CrawlerResumeTests",
       "path": "tests/test_crawler_resume.py",
-      "line": 66,
+      "line": 67,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "b6c766f91a1da352063ccf69b0be3741f6d78a36d967368bcaf2a7d8e96f8419"
@@ -2192,7 +2204,7 @@
       "name": "FakeClock",
       "label": "FakeClock",
       "path": "tests/test_crawler_resume.py",
-      "line": 53,
+      "line": 54,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "261b727eee5f8e0de40e68e437d9cc7bd07755a6cee15511254712888b140f61"
@@ -2204,7 +2216,7 @@
       "name": "CrawlerResumeTests.setUp",
       "label": "CrawlerResumeTests.setUp",
       "path": "tests/test_crawler_resume.py",
-      "line": 67,
+      "line": 68,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "366d296525c826fb298b10a3e643b5760d4570f44f50c18a2f386e02bbf17d85"
@@ -2216,7 +2228,7 @@
       "name": "CrawlerResumeTests.tearDown",
       "label": "CrawlerResumeTests.tearDown",
       "path": "tests/test_crawler_resume.py",
-      "line": 74,
+      "line": 75,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "a4cb85724cfbfe380bf18b8b67e05c90413b4a546c6102f13e145b24d5516636"
@@ -2228,10 +2240,46 @@
       "name": "CrawlerResumeTests.test_client_spaces_requests",
       "label": "CrawlerResumeTests.test_client_spaces_requests",
       "path": "tests/test_crawler_resume.py",
-      "line": 116,
+      "line": 117,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "bd03f519646c22215280a6a504b9e9d3fc211a80b8ff64272ec60ce16e5aa229"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed",
+      "type": "symbol",
+      "kind": "function",
+      "name": "CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed",
+      "label": "CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed",
+      "path": "tests/test_crawler_resume.py",
+      "line": 164,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "832be08948274f30d2708eb519c1cf1925b2ac547f49e17d461e80b57d01c99b"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds",
+      "type": "symbol",
+      "kind": "function",
+      "name": "CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds",
+      "label": "CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds",
+      "path": "tests/test_crawler_resume.py",
+      "line": 132,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "d92a5e1d1a40935dc73b788fcad7afa412a4fdb92239cef425bea6d3f39a5e3a"
+    },
+    {
+      "id": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds.incomplete",
+      "type": "symbol",
+      "kind": "function",
+      "name": "CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds.incomplete",
+      "label": "CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds.incomplete",
+      "path": "tests/test_crawler_resume.py",
+      "line": 149,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast",
+      "contentHash": "696f0d891e1423b55f66ad84dfb8d2496cc43dea945e30f747f115bd60f58e90"
     },
     {
       "id": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
@@ -2240,7 +2288,7 @@
       "name": "CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
       "label": "CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
       "path": "tests/test_crawler_resume.py",
-      "line": 131,
+      "line": 176,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "b44d039c7f29a2e713b59abd2cecc80c07bac68025249ef70aee30f9c3a6f0de"
@@ -2252,7 +2300,7 @@
       "name": "CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
       "label": "CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
       "path": "tests/test_crawler_resume.py",
-      "line": 134,
+      "line": 179,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "66ba6e6ceb7686f71118722c0e5512a672d17de690f7f4a415beb48f3939a829"
@@ -2264,7 +2312,7 @@
       "name": "CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
       "label": "CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
       "path": "tests/test_crawler_resume.py",
-      "line": 78,
+      "line": 79,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "335ea1e139163f668813079b40ebf1c36781fcc942096847176a70a3ff719904"
@@ -2276,7 +2324,7 @@
       "name": "CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds.always_fails",
       "label": "CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds.always_fails",
       "path": "tests/test_crawler_resume.py",
-      "line": 100,
+      "line": 101,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "ef8a8f2984a1934b3a11bf88ee6380b2a2a982438751ad499371f599174f0c76"
@@ -2288,7 +2336,7 @@
       "name": "FakeClock.__call__",
       "label": "FakeClock.__call__",
       "path": "tests/test_crawler_resume.py",
-      "line": 58,
+      "line": 59,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "e4bf99d6c10e0261e2a68ceec2eaa89d8a962241caae76c9172adb897f329464"
@@ -2300,7 +2348,7 @@
       "name": "FakeClock.__init__",
       "label": "FakeClock.__init__",
       "path": "tests/test_crawler_resume.py",
-      "line": 54,
+      "line": 55,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "77dfdb421aa6a3a6443295edd6951735a4ac117ee8af1db9bd704618c0f7b814"
@@ -2312,7 +2360,7 @@
       "name": "FakeClock.sleep",
       "label": "FakeClock.sleep",
       "path": "tests/test_crawler_resume.py",
-      "line": 61,
+      "line": 62,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "7b83dee7f3e8615253ea7172d1e3825d8b62e4dd275e4a519c3719aef70a4f78"
@@ -2324,7 +2372,7 @@
       "name": "response",
       "label": "response",
       "path": "tests/test_crawler_resume.py",
-      "line": 26,
+      "line": 27,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "ae2e781083fc5885ff2cad54180f1ad00a6419b91aad85092e066ea87ec157ac"
@@ -2336,7 +2384,7 @@
       "name": "search_payload",
       "label": "search_payload",
       "path": "tests/test_crawler_resume.py",
-      "line": 30,
+      "line": 31,
       "confidence": 1,
       "extractor": "python-stdlib-ast",
       "contentHash": "f434759be41d1804a88142e4f3f58835758375f9d53fa0b121ac3d97090863cd"
@@ -3295,6 +3343,18 @@
     {
       "type": "calls",
       "source": "symbol:src/netr/cli.py#function:command_crawl",
+      "target": "symbol:src/netr/db.py#function:requeue_failed_jobs",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:requeue_failed_jobs"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/cli.py#function:command_crawl",
       "target": "symbol:src/netr/db.py#function:status_counts",
       "tier": "ambiguous",
       "candidates": [
@@ -3611,6 +3671,15 @@
     },
     {
       "type": "calls",
+      "source": "symbol:src/netr/db.py#function:requeue_failed_jobs",
+      "target": "symbol:src/netr/db.py#function:utc_now",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
       "source": "symbol:src/netr/metrics.py#function:calculate_metrics",
       "target": "symbol:src/netr/metrics.py#function:_weighted_average",
       "tier": "proven",
@@ -3767,6 +3836,18 @@
       "tier": "proven",
       "resolved": true,
       "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+      "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
       "extractor": "python-stdlib-ast-calls"
     },
     {
@@ -4928,6 +5009,148 @@
     {
       "type": "calls",
       "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests",
+      "target": "symbol:tests/test_crawler_resume.py#function:response",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed",
+      "target": "symbol:src/netr/db.py#function:claim_next_job",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:claim_next_job"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed",
+      "target": "symbol:src/netr/db.py#function:fail_job",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:fail_job"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed",
+      "target": "symbol:src/netr/db.py#function:record_response",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:record_response"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed",
+      "target": "symbol:src/netr/db.py#function:requeue_failed_jobs",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:requeue_failed_jobs"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed",
+      "target": "symbol:src/netr/db.py#function:status_counts",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:status_counts"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed",
+      "target": "symbol:tests/test_crawler_resume.py#function:search_payload",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds",
+      "target": "symbol:src/netr/db.py#function:claim_next_job",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/db.py#function:claim_next_job"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds",
+      "target": "symbol:src/netr/quickshelf.py#class:QuickShelfClient",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#class:QuickShelfClient"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds",
+      "target": "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+      "tier": "ambiguous",
+      "candidates": [
+        "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search",
+        "symbol:tests/test_delivery.py#function:DeliveryTests.test_crawl_command_completes_dynamic_pages_in_one_process.FakeClient.fetch_search"
+      ],
+      "resolved": false,
+      "confidence": 0.3,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds",
+      "target": "symbol:tests/test_crawler_resume.py#class:FakeClock",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds",
+      "target": "symbol:tests/test_crawler_resume.py#function:response",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds",
+      "target": "symbol:tests/test_crawler_resume.py#function:search_payload",
+      "tier": "proven",
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast-calls"
+    },
+    {
+      "type": "calls",
+      "source": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds.incomplete",
       "target": "symbol:tests/test_crawler_resume.py#function:response",
       "tier": "proven",
       "resolved": true,
@@ -6268,7 +6491,7 @@
       "type": "defines",
       "source": "file:src/netr/cli.py",
       "target": "symbol:src/netr/cli.py#function:build_parser",
-      "line": 123,
+      "line": 125,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6277,7 +6500,7 @@
       "type": "defines",
       "source": "file:src/netr/cli.py",
       "target": "symbol:src/netr/cli.py#function:command_ask",
-      "line": 101,
+      "line": 103,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6313,7 +6536,7 @@
       "type": "defines",
       "source": "file:src/netr/cli.py",
       "target": "symbol:src/netr/cli.py#function:command_status",
-      "line": 112,
+      "line": 114,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6331,7 +6554,7 @@
       "type": "defines",
       "source": "file:src/netr/cli.py",
       "target": "symbol:src/netr/cli.py#function:main",
-      "line": 141,
+      "line": 144,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6340,7 +6563,7 @@
       "type": "defines",
       "source": "file:src/netr/db.py",
       "target": "symbol:src/netr/db.py#function:claim_next_job",
-      "line": 164,
+      "line": 177,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6367,7 +6590,7 @@
       "type": "defines",
       "source": "file:src/netr/db.py",
       "target": "symbol:src/netr/db.py#function:fail_job",
-      "line": 296,
+      "line": 309,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6385,7 +6608,7 @@
       "type": "defines",
       "source": "file:src/netr/db.py",
       "target": "symbol:src/netr/db.py#function:record_response",
-      "line": 203,
+      "line": 216,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6395,6 +6618,15 @@
       "source": "file:src/netr/db.py",
       "target": "symbol:src/netr/db.py#function:recover_running_jobs",
       "line": 150,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:src/netr/db.py",
+      "target": "symbol:src/netr/db.py#function:requeue_failed_jobs",
+      "line": 164,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -6412,7 +6644,7 @@
       "type": "defines",
       "source": "file:src/netr/db.py",
       "target": "symbol:src/netr/db.py#function:status_counts",
-      "line": 308,
+      "line": 321,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -7294,24 +7526,6 @@
       "type": "defines",
       "source": "file:tests/test_crawler_resume.py",
       "target": "symbol:tests/test_crawler_resume.py#class:CrawlerResumeTests",
-      "line": 66,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:tests/test_crawler_resume.py",
-      "target": "symbol:tests/test_crawler_resume.py#class:FakeClock",
-      "line": 53,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:tests/test_crawler_resume.py",
-      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.setUp",
       "line": 67,
       "resolved": true,
       "confidence": 1,
@@ -7320,70 +7534,7 @@
     {
       "type": "defines",
       "source": "file:tests/test_crawler_resume.py",
-      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.tearDown",
-      "line": 74,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:tests/test_crawler_resume.py",
-      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests",
-      "line": 116,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:tests/test_crawler_resume.py",
-      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
-      "line": 131,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:tests/test_crawler_resume.py",
-      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
-      "line": 134,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:tests/test_crawler_resume.py",
-      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
-      "line": 78,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:tests/test_crawler_resume.py",
-      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds.always_fails",
-      "line": 100,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:tests/test_crawler_resume.py",
-      "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.__call__",
-      "line": 58,
-      "resolved": true,
-      "confidence": 1,
-      "extractor": "python-stdlib-ast"
-    },
-    {
-      "type": "defines",
-      "source": "file:tests/test_crawler_resume.py",
-      "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.__init__",
+      "target": "symbol:tests/test_crawler_resume.py#class:FakeClock",
       "line": 54,
       "resolved": true,
       "confidence": 1,
@@ -7392,8 +7543,116 @@
     {
       "type": "defines",
       "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.setUp",
+      "line": 68,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.tearDown",
+      "line": 75,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests",
+      "line": 117,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed",
+      "line": 164,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds",
+      "line": 132,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds.incomplete",
+      "line": 149,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",
+      "line": 176,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",
+      "line": 179,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",
+      "line": 79,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds.always_fails",
+      "line": 101,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.__call__",
+      "line": 59,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
+      "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.__init__",
+      "line": 55,
+      "resolved": true,
+      "confidence": 1,
+      "extractor": "python-stdlib-ast"
+    },
+    {
+      "type": "defines",
+      "source": "file:tests/test_crawler_resume.py",
       "target": "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep",
-      "line": 61,
+      "line": 62,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -7402,7 +7661,7 @@
       "type": "defines",
       "source": "file:tests/test_crawler_resume.py",
       "target": "symbol:tests/test_crawler_resume.py#function:response",
-      "line": 26,
+      "line": 27,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -7411,7 +7670,7 @@
       "type": "defines",
       "source": "file:tests/test_crawler_resume.py",
       "target": "symbol:tests/test_crawler_resume.py#function:search_payload",
-      "line": 30,
+      "line": 31,
       "resolved": true,
       "confidence": 1,
       "extractor": "python-stdlib-ast"
@@ -9431,6 +9690,6 @@
   ],
   "warnings": [],
   "stats": {
-    "unresolvedCalls": 608
+    "unresolvedCalls": 616
   }
 }

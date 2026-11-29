@@ -12,28 +12,28 @@
     "end": "2026-11-14",
     "start": "2026-11-01"
   },
-  "generated_at": "2026-11-29T02:48:12.522219+00:00",
+  "generated_at": "2026-11-29T08:05:07.771127+00:00",
   "quality": {
     "counts": {
-      "complete": 1672,
-      "failed": 274,
+      "complete": 1891,
+      "failed": 55,
       "incomplete": 0,
       "suspicious": 0,
       "valid_empty": 70
     },
-    "coverage_pct": 86.41,
+    "coverage_pct": 97.27,
     "total_scopes": 2016,
-    "trusted_scopes": 1742
+    "trusted_scopes": 1961
   },
   "source": "Supplied local QuickShelf synthetic server",
   "status": {
-    "failed": 274,
-    "jobs": 5441,
+    "failed": 55,
+    "jobs": 5657,
     "keywords": 12,
     "pending": 0,
-    "results": 36584,
+    "results": 39496,
     "running": 0,
     "stores": 12,
-    "succeeded": 5167
+    "succeeded": 5602
   }
 }

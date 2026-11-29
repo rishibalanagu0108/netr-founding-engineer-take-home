@@ -74,6 +74,7 @@ def command_crawl(args: argparse.Namespace) -> int:
     try:
         db.init_schema(connection)
         recovered = db.recover_running_jobs(connection)
+        requeued = db.requeue_failed_jobs(connection) if args.retry_failed else 0
         client = QuickShelfClient(args.base_url, timeout=args.timeout)
         while args.max_jobs is None or processed < args.max_jobs:
             job = db.claim_next_job(connection)
@@ -91,6 +92,7 @@ def command_crawl(args: argparse.Namespace) -> int:
             "succeeded_this_run": succeeded,
             "failed_this_run": failed,
             "recovered": recovered,
+            "requeued": requeued,
         }
     finally:
         connection.close()
@@ -130,6 +132,7 @@ def build_parser() -> argparse.ArgumentParser:
     subparsers.add_parser("fetch-one").set_defaults(handler=command_fetch_one)
     crawl = subparsers.add_parser("crawl")
     crawl.add_argument("--max-jobs", type=int)
+    crawl.add_argument("--retry-failed", action="store_true")
     crawl.set_defaults(handler=command_crawl)
     ask = subparsers.add_parser("ask")
     ask.add_argument("question", nargs="+")

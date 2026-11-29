@@ -1,0 +1,30 @@
+{
+  "task": "STAGE-7-RECOVER-CRAWL",
+  "gate": "crawler-tests",
+  "kind": "command",
+  "attempt": "12bf697a-bb9a-4c7c-aed3-3c27b893cf1b",
+  "command": "python -m unittest tests.test_crawler_resume -v",
+  "started_at": "2026-11-29T08:05:58.020Z",
+  "observed_at": "2026-11-29T08:05:58.894Z",
+  "exit_code": 0,
+  "signal": null,
+  "stdout": "",
+  "stderr": "test_client_spaces_requests (tests.test_crawler_resume.CrawlerResumeTests.test_client_spaces_requests) ... ok\ntest_failed_job_can_be_requeued_and_completed (tests.test_crawler_resume.CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed) ... ok\ntest_incomplete_search_response_retries_with_bounds (tests.test_crawler_resume.CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds) ... ok\ntest_pagination_restart_and_raw_evidence_are_idempotent (tests.test_crawler_resume.CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent) ... ok\ntest_rate_limit_and_transient_errors_retry_with_bounds (tests.test_crawler_resume.CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.178s\n\nOK\n",
+  "failure": null,
+  "receipt": null,
+  "revision": {
+    "commit": "05a5d475fd8e882f5bc7874d7f878be94973a820",
+    "dirty": true
+  },
+  "source_hash": "350c8b0c241e29152dc6d55b51163b525dfb73767e45649d3693f477d894ae82",
+  "before_hash": "350c8b0c241e29152dc6d55b51163b525dfb73767e45649d3693f477d894ae82",
+  "config_hash": "c7cd3a3f452d774cf22c21c806da54e6f58d6936f39e9726d6e185e1d3e32ec2",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "0ac641ded7df8d42cb53581354242d6075bb765c09244f9588323a45c0fe0204"
+}

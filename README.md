@@ -48,6 +48,14 @@ python -m netr.cli --db data/quickshelf.db crawl
 
 The crawler reuses one rate-limited client, creates later-page jobs transactionally, retries transient HTTP failures, and stores each raw JSON response. A completed batch returns a non-zero status when durable failed jobs remain so missing coverage cannot look successful.
 
+To retry previously failed jobs, including incomplete API responses, run:
+
+```bash
+python -m netr.cli --db data/quickshelf.db crawl --retry-failed
+```
+
+The supplied mock deliberately returns 502 for some page-2 requests; those jobs remain failed after a retry and are excluded from trusted metrics.
+
 To demonstrate restart behaviour, interrupt `crawl` with `Ctrl+C`, then run the same command again:
 
 ```bash

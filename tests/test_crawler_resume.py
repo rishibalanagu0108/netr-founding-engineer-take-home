@@ -16,6 +16,7 @@ from netr.quickshelf import (  # noqa: E402
     HTTPResponse,
     QuickShelfClient,
     QuickShelfHTTPError,
+    QuickShelfShapeError,
 )
 
 
@@ -127,6 +128,50 @@ class CrawlerResumeTests(unittest.TestCase):
         client.get_json("/two")
 
         self.assertEqual([0.25], clock.sleeps)
+
+    def test_incomplete_search_response_retries_with_bounds(self):
+        clock = FakeClock()
+        responses = [response({"results": []}), response(search_payload(1, has_next=False))]
+        client = QuickShelfClient(
+            "http://example.test",
+            transport=lambda url, timeout: responses.pop(0),
+            max_attempts=3,
+            min_interval=0,
+            sleep=clock.sleep,
+            clock=clock,
+        )
+        job = db.claim_next_job(self.connection)
+        self.assertEqual(1, client.fetch_search(job)["page"])
+        self.assertEqual([0.5], clock.sleeps)
+
+        calls = []
+
+        def incomplete(url, timeout):
+            calls.append(url)
+            return response({"results": []})
+
+        client = QuickShelfClient(
+            "http://example.test",
+            transport=incomplete,
+            max_attempts=3,
+            min_interval=0,
+            sleep=lambda seconds: None,
+        )
+        with self.assertRaises(QuickShelfShapeError):
+            client.fetch_search(job)
+        self.assertEqual(3, len(calls))
+
+    def test_failed_job_can_be_requeued_and_completed(self):
+        job = db.claim_next_job(self.connection)
+        db.fail_job(self.connection, job["job_id"], "search response is incomplete")
+        self.assertEqual(1, db.requeue_failed_jobs(self.connection))
+        self.assertEqual(0, db.requeue_failed_jobs(self.connection))
+
+        retried = db.claim_next_job(self.connection)
+        self.assertEqual(job["job_id"], retried["job_id"])
+        self.assertEqual(2, retried["attempts"])
+        db.record_response(self.connection, retried, search_payload(1, has_next=False))
+        self.assertEqual(1, db.status_counts(self.connection)["succeeded"])
 
     def test_pagination_restart_and_raw_evidence_are_idempotent(self):
         requested_pages = []

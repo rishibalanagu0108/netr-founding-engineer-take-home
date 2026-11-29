@@ -1,19 +1,19 @@
 [
   {
-    "answer": "Peakfuel latest first-screen visibility is 26.2%; daily movement is -1.4 points.",
+    "answer": "Peakfuel latest first-screen visibility is 26.2%; daily movement is -0.6 points.",
     "evidence": {
       "configuration": "Deterministic planner active. Set GOOGLE_API_KEY to enable Gemini planning.",
       "coverage": {
         "counts": {
-          "complete": 1672,
-          "failed": 274,
+          "complete": 1891,
+          "failed": 55,
           "incomplete": 0,
           "suspicious": 0,
           "valid_empty": 70
         },
-        "coverage_pct": 86.41,
+        "coverage_pct": 97.27,
         "requested_scopes": 2016,
-        "trusted_scopes": 1742
+        "trusted_scopes": 1961
       },
       "date_range": {
         "end": null,
@@ -36,81 +36,81 @@
         "competitors": [
           {
             "brand": "Nutrova",
-            "change_pp": 1.79,
-            "latest_visibility_pct": 18.09,
-            "previous_visibility_pct": 16.3
+            "change_pp": 1.61,
+            "latest_visibility_pct": 17.82,
+            "previous_visibility_pct": 16.21
           },
           {
             "brand": "Brawn",
-            "change_pp": 1.38,
-            "latest_visibility_pct": 29.06,
-            "previous_visibility_pct": 27.68
-          },
-          {
-            "brand": "Cocobloom",
-            "change_pp": -0.21,
-            "latest_visibility_pct": 8.89,
-            "previous_visibility_pct": 9.1
+            "change_pp": 1.23,
+            "latest_visibility_pct": 29.11,
+            "previous_visibility_pct": 27.88
           },
           {
             "brand": "Grainly",
-            "change_pp": -0.33,
-            "latest_visibility_pct": 10.57,
-            "previous_visibility_pct": 10.9
+            "change_pp": -0.2,
+            "latest_visibility_pct": 11.1,
+            "previous_visibility_pct": 11.3
+          },
+          {
+            "brand": "Cocobloom",
+            "change_pp": -0.6,
+            "latest_visibility_pct": 8.68,
+            "previous_visibility_pct": 9.28
           },
           {
             "brand": "FitFolk",
-            "change_pp": -1.2,
-            "latest_visibility_pct": 6.93,
-            "previous_visibility_pct": 8.13
+            "change_pp": -1.49,
+            "latest_visibility_pct": 6.82,
+            "previous_visibility_pct": 8.31
           }
         ],
         "stock": {
-          "availability_pct": 91.16,
-          "observed_brand_listings": 3909
+          "availability_pct": 91.35,
+          "observed_brand_listings": 4415
         },
         "trend": {
-          "change_pp": -1.39,
+          "change_pp": -0.55,
           "latest_coverage": {
-            "coverage_pct": 88.89,
+            "coverage_pct": 100.0,
             "requested_scopes": 144,
-            "trusted_scopes": 128
+            "trusted_scopes": 144
           },
           "latest_day": "2026-11-14",
-          "latest_visibility_pct": 26.17,
+          "latest_visibility_pct": 26.21,
           "previous_coverage": {
-            "coverage_pct": 86.81,
+            "coverage_pct": 100.0,
             "requested_scopes": 144,
-            "trusted_scopes": 125
+            "trusted_scopes": 144
           },
           "previous_day": "2026-11-13",
-          "previous_visibility_pct": 27.56
+          "previous_visibility_pct": 26.76
         },
         "visibility": {
           "definition": "search-volume-weighted share of available positions 1-8",
-          "organic_pct": 35.79,
-          "overall_pct": 28.74,
-          "sponsored_pct": 7.6
+          "organic_pct": 35.72,
+          "overall_pct": 28.63,
+          "sponsored_pct": 7.35
         }
       }
     },
     "question": "How did Peakfuel visibility change?"
   },
   {
-    "answer": "Peakfuel stock availability is 91.2% across 3909 trusted first-screen listings.",
+    "answer": "Peakfuel stock availability is 91.3% across 4415 trusted first-screen listings.",
     "evidence": {
       "configuration": "Deterministic planner active. Set GOOGLE_API_KEY to enable Gemini planning.",
       "coverage": {
         "counts": {
-          "complete": 1672,
-          "failed": 274,
+          "complete": 1891,
+          "failed": 55,
           "incomplete": 0,
           "suspicious": 0,
           "valid_empty": 70
         },
-        "coverage_pct": 86.41,
+        "coverage_pct": 97.27,
         "requested_scopes": 2016,
-        "trusted_scopes": 1742
+        "trusted_scopes": 1961
       },
       "date_range": {
         "end": null,
@@ -133,81 +133,81 @@
         "competitors": [
           {
             "brand": "Nutrova",
-            "change_pp": 1.79,
-            "latest_visibility_pct": 18.09,
-            "previous_visibility_pct": 16.3
+            "change_pp": 1.61,
+            "latest_visibility_pct": 17.82,
+            "previous_visibility_pct": 16.21
           },
           {
             "brand": "Brawn",
-            "change_pp": 1.38,
-            "latest_visibility_pct": 29.06,
-            "previous_visibility_pct": 27.68
-          },
-          {
-            "brand": "Cocobloom",
-            "change_pp": -0.21,
-            "latest_visibility_pct": 8.89,
-            "previous_visibility_pct": 9.1
+            "change_pp": 1.23,
+            "latest_visibility_pct": 29.11,
+            "previous_visibility_pct": 27.88
           },
           {
             "brand": "Grainly",
-            "change_pp": -0.33,
-            "latest_visibility_pct": 10.57,
-            "previous_visibility_pct": 10.9
+            "change_pp": -0.2,
+            "latest_visibility_pct": 11.1,
+            "previous_visibility_pct": 11.3
+          },
+          {
+            "brand": "Cocobloom",
+            "change_pp": -0.6,
+            "latest_visibility_pct": 8.68,
+            "previous_visibility_pct": 9.28
           },
           {
             "brand": "FitFolk",
-            "change_pp": -1.2,
-            "latest_visibility_pct": 6.93,
-            "previous_visibility_pct": 8.13
+            "change_pp": -1.49,
+            "latest_visibility_pct": 6.82,
+            "previous_visibility_pct": 8.31
           }
         ],
         "stock": {
-          "availability_pct": 91.16,
-          "observed_brand_listings": 3909
+          "availability_pct": 91.35,
+          "observed_brand_listings": 4415
         },
         "trend": {
-          "change_pp": -1.39,
+          "change_pp": -0.55,
           "latest_coverage": {
-            "coverage_pct": 88.89,
+            "coverage_pct": 100.0,
             "requested_scopes": 144,
-            "trusted_scopes": 128
+            "trusted_scopes": 144
           },
           "latest_day": "2026-11-14",
-          "latest_visibility_pct": 26.17,
+          "latest_visibility_pct": 26.21,
           "previous_coverage": {
-            "coverage_pct": 86.81,
+            "coverage_pct": 100.0,
             "requested_scopes": 144,
-            "trusted_scopes": 125
+            "trusted_scopes": 144
           },
           "previous_day": "2026-11-13",
-          "previous_visibility_pct": 27.56
+          "previous_visibility_pct": 26.76
         },
         "visibility": {
           "definition": "search-volume-weighted share of available positions 1-8",
-          "organic_pct": 35.79,
-          "overall_pct": 28.74,
-          "sponsored_pct": 7.6
+          "organic_pct": 35.72,
+          "overall_pct": 28.63,
+          "sponsored_pct": 7.35
         }
       }
     },
     "question": "What is Peakfuel stock availability?"
   },
   {
-    "answer": "Competitors that gained visibility are Nutrova +1.8 points, Brawn +1.4 points.",
+    "answer": "Competitors that gained visibility are Nutrova +1.6 points, Brawn +1.2 points.",
     "evidence": {
       "configuration": "Deterministic planner active. Set GOOGLE_API_KEY to enable Gemini planning.",
       "coverage": {
         "counts": {
-          "complete": 1672,
-          "failed": 274,
+          "complete": 1891,
+          "failed": 55,
           "incomplete": 0,
           "suspicious": 0,
           "valid_empty": 70
         },
-        "coverage_pct": 86.41,
+        "coverage_pct": 97.27,
         "requested_scopes": 2016,
-        "trusted_scopes": 1742
+        "trusted_scopes": 1961
       },
       "date_range": {
         "end": null,
@@ -230,81 +230,81 @@
         "competitors": [
           {
             "brand": "Nutrova",
-            "change_pp": 1.79,
-            "latest_visibility_pct": 18.09,
-            "previous_visibility_pct": 16.3
+            "change_pp": 1.61,
+            "latest_visibility_pct": 17.82,
+            "previous_visibility_pct": 16.21
           },
           {
             "brand": "Brawn",
-            "change_pp": 1.38,
-            "latest_visibility_pct": 29.06,
-            "previous_visibility_pct": 27.68
-          },
-          {
-            "brand": "Cocobloom",
-            "change_pp": -0.21,
-            "latest_visibility_pct": 8.89,
-            "previous_visibility_pct": 9.1
+            "change_pp": 1.23,
+            "latest_visibility_pct": 29.11,
+            "previous_visibility_pct": 27.88
           },
           {
             "brand": "Grainly",
-            "change_pp": -0.33,
-            "latest_visibility_pct": 10.57,
-            "previous_visibility_pct": 10.9
+            "change_pp": -0.2,
+            "latest_visibility_pct": 11.1,
+            "previous_visibility_pct": 11.3
+          },
+          {
+            "brand": "Cocobloom",
+            "change_pp": -0.6,
+            "latest_visibility_pct": 8.68,
+            "previous_visibility_pct": 9.28
           },
           {
             "brand": "FitFolk",
-            "change_pp": -1.2,
-            "latest_visibility_pct": 6.93,
-            "previous_visibility_pct": 8.13
+            "change_pp": -1.49,
+            "latest_visibility_pct": 6.82,
+            "previous_visibility_pct": 8.31
           }
         ],
         "stock": {
-          "availability_pct": 91.16,
-          "observed_brand_listings": 3909
+          "availability_pct": 91.35,
+          "observed_brand_listings": 4415
         },
         "trend": {
-          "change_pp": -1.39,
+          "change_pp": -0.55,
           "latest_coverage": {
-            "coverage_pct": 88.89,
+            "coverage_pct": 100.0,
             "requested_scopes": 144,
-            "trusted_scopes": 128
+            "trusted_scopes": 144
           },
           "latest_day": "2026-11-14",
-          "latest_visibility_pct": 26.17,
+          "latest_visibility_pct": 26.21,
           "previous_coverage": {
-            "coverage_pct": 86.81,
+            "coverage_pct": 100.0,
             "requested_scopes": 144,
-            "trusted_scopes": 125
+            "trusted_scopes": 144
           },
           "previous_day": "2026-11-13",
-          "previous_visibility_pct": 27.56
+          "previous_visibility_pct": 26.76
         },
         "visibility": {
           "definition": "search-volume-weighted share of available positions 1-8",
-          "organic_pct": 35.79,
-          "overall_pct": 28.74,
-          "sponsored_pct": 7.6
+          "organic_pct": 35.72,
+          "overall_pct": 28.63,
+          "sponsored_pct": 7.35
         }
       }
     },
     "question": "Which competitors gained visibility?"
   },
   {
-    "answer": "Competitors that lost visibility are FitFolk -1.2 points, Grainly -0.3 points, Cocobloom -0.2 points.",
+    "answer": "Competitors that lost visibility are FitFolk -1.5 points, Cocobloom -0.6 points, Grainly -0.2 points.",
     "evidence": {
       "configuration": "Deterministic planner active. Set GOOGLE_API_KEY to enable Gemini planning.",
       "coverage": {
         "counts": {
-          "complete": 1672,
-          "failed": 274,
+          "complete": 1891,
+          "failed": 55,
           "incomplete": 0,
           "suspicious": 0,
           "valid_empty": 70
         },
-        "coverage_pct": 86.41,
+        "coverage_pct": 97.27,
         "requested_scopes": 2016,
-        "trusted_scopes": 1742
+        "trusted_scopes": 1961
       },
       "date_range": {
         "end": null,
@@ -327,81 +327,81 @@
         "competitors": [
           {
             "brand": "Nutrova",
-            "change_pp": 1.79,
-            "latest_visibility_pct": 18.09,
-            "previous_visibility_pct": 16.3
+            "change_pp": 1.61,
+            "latest_visibility_pct": 17.82,
+            "previous_visibility_pct": 16.21
           },
           {
             "brand": "Brawn",
-            "change_pp": 1.38,
-            "latest_visibility_pct": 29.06,
-            "previous_visibility_pct": 27.68
-          },
-          {
-            "brand": "Cocobloom",
-            "change_pp": -0.21,
-            "latest_visibility_pct": 8.89,
-            "previous_visibility_pct": 9.1
+            "change_pp": 1.23,
+            "latest_visibility_pct": 29.11,
+            "previous_visibility_pct": 27.88
           },
           {
             "brand": "Grainly",
-            "change_pp": -0.33,
-            "latest_visibility_pct": 10.57,
-            "previous_visibility_pct": 10.9
+            "change_pp": -0.2,
+            "latest_visibility_pct": 11.1,
+            "previous_visibility_pct": 11.3
+          },
+          {
+            "brand": "Cocobloom",
+            "change_pp": -0.6,
+            "latest_visibility_pct": 8.68,
+            "previous_visibility_pct": 9.28
           },
           {
             "brand": "FitFolk",
-            "change_pp": -1.2,
-            "latest_visibility_pct": 6.93,
-            "previous_visibility_pct": 8.13
+            "change_pp": -1.49,
+            "latest_visibility_pct": 6.82,
+            "previous_visibility_pct": 8.31
           }
         ],
         "stock": {
-          "availability_pct": 91.16,
-          "observed_brand_listings": 3909
+          "availability_pct": 91.35,
+          "observed_brand_listings": 4415
         },
         "trend": {
-          "change_pp": -1.39,
+          "change_pp": -0.55,
           "latest_coverage": {
-            "coverage_pct": 88.89,
+            "coverage_pct": 100.0,
             "requested_scopes": 144,
-            "trusted_scopes": 128
+            "trusted_scopes": 144
           },
           "latest_day": "2026-11-14",
-          "latest_visibility_pct": 26.17,
+          "latest_visibility_pct": 26.21,
           "previous_coverage": {
-            "coverage_pct": 86.81,
+            "coverage_pct": 100.0,
             "requested_scopes": 144,
-            "trusted_scopes": 125
+            "trusted_scopes": 144
           },
           "previous_day": "2026-11-13",
-          "previous_visibility_pct": 27.56
+          "previous_visibility_pct": 26.76
         },
         "visibility": {
           "definition": "search-volume-weighted share of available positions 1-8",
-          "organic_pct": 35.79,
-          "overall_pct": 28.74,
-          "sponsored_pct": 7.6
+          "organic_pct": 35.72,
+          "overall_pct": 28.63,
+          "sponsored_pct": 7.35
         }
       }
     },
     "question": "Which competitors lost visibility?"
   },
   {
-    "answer": "Trusted coverage is 86.4% (1742 of 2016 requested scopes).",
+    "answer": "Trusted coverage is 97.3% (1961 of 2016 requested scopes).",
     "evidence": {
       "configuration": "Deterministic planner active. Set GOOGLE_API_KEY to enable Gemini planning.",
       "coverage": {
         "counts": {
-          "complete": 1672,
-          "failed": 274,
+          "complete": 1891,
+          "failed": 55,
           "incomplete": 0,
           "suspicious": 0,
           "valid_empty": 70
         },
-        "coverage_pct": 86.41,
+        "coverage_pct": 97.27,
         "requested_scopes": 2016,
-        "trusted_scopes": 1742
+        "trusted_scopes": 1961
       },
       "date_range": {
         "end": null,
@@ -424,61 +424,61 @@
         "competitors": [
           {
             "brand": "Nutrova",
-            "change_pp": 1.79,
-            "latest_visibility_pct": 18.09,
-            "previous_visibility_pct": 16.3
+            "change_pp": 1.61,
+            "latest_visibility_pct": 17.82,
+            "previous_visibility_pct": 16.21
           },
           {
             "brand": "Brawn",
-            "change_pp": 1.38,
-            "latest_visibility_pct": 29.06,
-            "previous_visibility_pct": 27.68
-          },
-          {
-            "brand": "Cocobloom",
-            "change_pp": -0.21,
-            "latest_visibility_pct": 8.89,
-            "previous_visibility_pct": 9.1
+            "change_pp": 1.23,
+            "latest_visibility_pct": 29.11,
+            "previous_visibility_pct": 27.88
           },
           {
             "brand": "Grainly",
-            "change_pp": -0.33,
-            "latest_visibility_pct": 10.57,
-            "previous_visibility_pct": 10.9
+            "change_pp": -0.2,
+            "latest_visibility_pct": 11.1,
+            "previous_visibility_pct": 11.3
+          },
+          {
+            "brand": "Cocobloom",
+            "change_pp": -0.6,
+            "latest_visibility_pct": 8.68,
+            "previous_visibility_pct": 9.28
           },
           {
             "brand": "FitFolk",
-            "change_pp": -1.2,
-            "latest_visibility_pct": 6.93,
-            "previous_visibility_pct": 8.13
+            "change_pp": -1.49,
+            "latest_visibility_pct": 6.82,
+            "previous_visibility_pct": 8.31
           }
         ],
         "stock": {
-          "availability_pct": 91.16,
-          "observed_brand_listings": 3909
+          "availability_pct": 91.35,
+          "observed_brand_listings": 4415
         },
         "trend": {
-          "change_pp": -1.39,
+          "change_pp": -0.55,
           "latest_coverage": {
-            "coverage_pct": 88.89,
+            "coverage_pct": 100.0,
             "requested_scopes": 144,
-            "trusted_scopes": 128
+            "trusted_scopes": 144
           },
           "latest_day": "2026-11-14",
-          "latest_visibility_pct": 26.17,
+          "latest_visibility_pct": 26.21,
           "previous_coverage": {
-            "coverage_pct": 86.81,
+            "coverage_pct": 100.0,
             "requested_scopes": 144,
-            "trusted_scopes": 125
+            "trusted_scopes": 144
           },
           "previous_day": "2026-11-13",
-          "previous_visibility_pct": 27.56
+          "previous_visibility_pct": 26.76
         },
         "visibility": {
           "definition": "search-volume-weighted share of available positions 1-8",
-          "organic_pct": 35.79,
-          "overall_pct": 28.74,
-          "sponsored_pct": 7.6
+          "organic_pct": 35.72,
+          "overall_pct": 28.63,
+          "sponsored_pct": 7.35
         }
       }
     },

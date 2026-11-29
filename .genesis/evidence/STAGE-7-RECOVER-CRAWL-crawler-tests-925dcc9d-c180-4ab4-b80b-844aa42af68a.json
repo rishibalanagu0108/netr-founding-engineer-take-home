@@ -1,0 +1,30 @@
+{
+  "task": "STAGE-7-RECOVER-CRAWL",
+  "gate": "crawler-tests",
+  "kind": "command",
+  "attempt": "925dcc9d-c180-4ab4-b80b-844aa42af68a",
+  "command": "python -m unittest tests.test_crawler_resume -v",
+  "started_at": "2026-11-29T08:05:32.836Z",
+  "observed_at": "2026-11-29T08:05:33.483Z",
+  "exit_code": 127,
+  "signal": null,
+  "stdout": "",
+  "stderr": "/bin/sh: 1: python: not found\n",
+  "failure": "command-failed",
+  "receipt": null,
+  "revision": {
+    "commit": "05a5d475fd8e882f5bc7874d7f878be94973a820",
+    "dirty": true
+  },
+  "source_hash": "350c8b0c241e29152dc6d55b51163b525dfb73767e45649d3693f477d894ae82",
+  "before_hash": "350c8b0c241e29152dc6d55b51163b525dfb73767e45649d3693f477d894ae82",
+  "config_hash": "c7cd3a3f452d774cf22c21c806da54e6f58d6936f39e9726d6e185e1d3e32ec2",
+  "environment": {
+    "node": "v24.13.0",
+    "platform": "linux",
+    "arch": "x64",
+    "verifier": "358371454f03eb4fdfd3eda3cb1d18cb1dd8fe9445404bb3d3047267b3977eb9",
+    "variables": {}
+  },
+  "hash": "aeaaf2035367475988e68ec4d70ccfd5532ca6db608511cca6bfe46b591af814"
+}

@@ -1,0 +1,13 @@
+{
+  "task": "STAGE-7-RECOVER-CRAWL",
+  "gate": "independent-review",
+  "kind": "review",
+  "attempt": "f2c4d784-c674-480e-a1c9-2213d9929b75",
+  "human": "Rishik Kumar",
+  "reason": "Rishik Kumar approved Stage 7 in this chat after reviewing the recovery behavior, remaining API failures, and passing test evidence.",
+  "observed_at": "2026-11-29T08:13:23.164Z",
+  "source_hash": "350c8b0c241e29152dc6d55b51163b525dfb73767e45649d3693f477d894ae82",
+  "config_hash": "c7cd3a3f452d774cf22c21c806da54e6f58d6936f39e9726d6e185e1d3e32ec2",
+  "reviewed_proofs": "6f63877dc22fbd61d6fb7f05e46844b2a4740e38b2b536666658da83bed20074",
+  "hash": "1d2dd0e574e410ccb80609ef9a44d2151c12a4589f613449204e0f74d5987062"
+}

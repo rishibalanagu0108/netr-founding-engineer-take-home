@@ -62,6 +62,7 @@ class DeliveryTests(unittest.TestCase):
                 base_url="http://example.test",
                 timeout=1.0,
                 max_jobs=None,
+                retry_failed=False,
             )
             output = io.StringIO()
             with mock.patch("netr.cli.QuickShelfClient", FakeClient), contextlib.redirect_stdout(output):

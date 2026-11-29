@@ -4,7 +4,7 @@
 
 - workflow: new-product
 - phase: verify
-- plan approval: Rishik Kumar at 2026-11-29T07:41:15.516Z
+- plan approval: Rishik Kumar at 2026-11-29T07:56:51.126Z
 
 ## Tasks
 
@@ -55,4 +55,12 @@
 - scope: src/netr/askbox.py, src/netr/cli.py, src/netr/web.py, src/netr/templates, src/netr/static, tests, README.md, docs, outputs
 - gates: full-tests: python -m unittest discover -s tests -v, independent-review: pass
 - next: Run the task pre-flight.
+
+### STAGE-7-RECOVER-CRAWL — Retry incomplete QuickShelf responses, explicitly requeue failed jobs, and refresh coverage while retaining repeatable API failures
+
+- state/risk: done / medium
+- requirements: FR-6, FR-7
+- scope: not bounded
+- gates: crawler-tests: python -m unittest tests.test_crawler_resume -v, independent-review: pass
+- next: Present diff, tests, and 97.27% coverage result to Rishik Kumar for independent review; obtain explicit approval before commit or push.
 

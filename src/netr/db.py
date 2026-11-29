@@ -161,6 +161,19 @@ def recover_running_jobs(connection: sqlite3.Connection) -> int:
     return cursor.rowcount
 
 
+def requeue_failed_jobs(connection: sqlite3.Connection) -> int:
+    cursor = connection.execute(
+        """
+        UPDATE crawl_jobs
+        SET status='pending', last_error=NULL, started_at=NULL,
+            completed_at=NULL, updated_at=?
+        WHERE status='failed'
+        """,
+        (utc_now(),),
+    )
+    return cursor.rowcount
+
+
 def claim_next_job(connection: sqlite3.Connection) -> dict[str, Any] | None:
     connection.execute("BEGIN IMMEDIATE")
     try:

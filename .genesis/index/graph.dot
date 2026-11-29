@@ -95,6 +95,7 @@ digraph genesis {
   "symbol:src/netr/db.py#function:init_schema" [label="init_schema",class="symbol"];
   "symbol:src/netr/db.py#function:record_response" [label="record_response",class="symbol"];
   "symbol:src/netr/db.py#function:recover_running_jobs" [label="recover_running_jobs",class="symbol"];
+  "symbol:src/netr/db.py#function:requeue_failed_jobs" [label="requeue_failed_jobs",class="symbol"];
   "symbol:src/netr/db.py#function:save_discovery" [label="save_discovery",class="symbol"];
   "symbol:src/netr/db.py#function:status_counts" [label="status_counts",class="symbol"];
   "symbol:src/netr/db.py#function:utc_now" [label="utc_now",class="symbol"];
@@ -199,6 +200,9 @@ digraph genesis {
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.setUp" [label="CrawlerResumeTests.setUp",class="symbol"];
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.tearDown" [label="CrawlerResumeTests.tearDown",class="symbol"];
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests" [label="CrawlerResumeTests.test_client_spaces_requests",class="symbol"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed" [label="CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed",class="symbol"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds" [label="CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds",class="symbol"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds.incomplete" [label="CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds.incomplete",class="symbol"];
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent" [label="CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent",class="symbol"];
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport" [label="CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport",class="symbol"];
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds" [label="CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds",class="symbol"];
@@ -292,6 +296,7 @@ digraph genesis {
   "symbol:src/netr/cli.py#function:command_crawl" -> "symbol:src/netr/db.py#function:init_schema" [label="calls"];
   "symbol:src/netr/cli.py#function:command_crawl" -> "symbol:src/netr/db.py#function:record_response" [label="calls"];
   "symbol:src/netr/cli.py#function:command_crawl" -> "symbol:src/netr/db.py#function:recover_running_jobs" [label="calls"];
+  "symbol:src/netr/cli.py#function:command_crawl" -> "symbol:src/netr/db.py#function:requeue_failed_jobs" [label="calls"];
   "symbol:src/netr/cli.py#function:command_crawl" -> "symbol:src/netr/db.py#function:status_counts" [label="calls"];
   "symbol:src/netr/cli.py#function:command_crawl" -> "symbol:src/netr/quickshelf.py#class:QuickShelfClient" [label="calls"];
   "symbol:src/netr/cli.py#function:command_crawl" -> "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search" [label="calls"];
@@ -321,6 +326,7 @@ digraph genesis {
   "symbol:src/netr/db.py#function:fail_job" -> "symbol:src/netr/db.py#function:utc_now" [label="calls"];
   "symbol:src/netr/db.py#function:record_response" -> "symbol:src/netr/db.py#function:utc_now" [label="calls"];
   "symbol:src/netr/db.py#function:recover_running_jobs" -> "symbol:src/netr/db.py#function:utc_now" [label="calls"];
+  "symbol:src/netr/db.py#function:requeue_failed_jobs" -> "symbol:src/netr/db.py#function:utc_now" [label="calls"];
   "symbol:src/netr/metrics.py#function:calculate_metrics" -> "symbol:src/netr/metrics.py#function:_weighted_average" [label="calls"];
   "symbol:src/netr/metrics.py#function:calculate_metrics" -> "symbol:src/netr/metrics.py#function:calculate_metrics.day_coverage" [label="calls"];
   "symbol:src/netr/metrics.py#function:calculate_metrics" -> "symbol:src/netr/metrics.py#function:calculate_metrics.visibility" [label="calls"];
@@ -338,6 +344,7 @@ digraph genesis {
   "symbol:src/netr/quickshelf.py#function:QuickShelfClient.discover" -> "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json" [label="calls"];
   "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search" -> "symbol:src/netr/quickshelf.py#class:QuickShelfShapeError" [label="calls"];
   "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search" -> "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json" [label="calls"];
+  "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search" -> "symbol:tests/test_crawler_resume.py#function:FakeClock.sleep" [label="calls"];
   "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json" -> "symbol:src/netr/quickshelf.py#class:QuickShelfHTTPError" [label="calls"];
   "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json" -> "symbol:src/netr/quickshelf.py#class:QuickShelfShapeError" [label="calls"];
   "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json" -> "symbol:src/netr/quickshelf.py#function:QuickShelfClient._request" [label="calls"];
@@ -460,6 +467,19 @@ digraph genesis {
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests" -> "symbol:src/netr/quickshelf.py#function:QuickShelfClient.get_json" [label="calls"];
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests" -> "symbol:tests/test_crawler_resume.py#class:FakeClock" [label="calls"];
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests" -> "symbol:tests/test_crawler_resume.py#function:response" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed" -> "symbol:src/netr/db.py#function:claim_next_job" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed" -> "symbol:src/netr/db.py#function:fail_job" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed" -> "symbol:src/netr/db.py#function:record_response" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed" -> "symbol:src/netr/db.py#function:requeue_failed_jobs" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed" -> "symbol:src/netr/db.py#function:status_counts" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed" -> "symbol:tests/test_crawler_resume.py#function:search_payload" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds" -> "symbol:src/netr/db.py#function:claim_next_job" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds" -> "symbol:src/netr/quickshelf.py#class:QuickShelfClient" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds" -> "symbol:src/netr/quickshelf.py#function:QuickShelfClient.fetch_search" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds" -> "symbol:tests/test_crawler_resume.py#class:FakeClock" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds" -> "symbol:tests/test_crawler_resume.py#function:response" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds" -> "symbol:tests/test_crawler_resume.py#function:search_payload" [label="calls"];
+  "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds.incomplete" -> "symbol:tests/test_crawler_resume.py#function:response" [label="calls"];
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent" -> "symbol:src/netr/db.py#function:claim_next_job" [label="calls"];
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent" -> "symbol:src/netr/db.py#function:record_response" [label="calls"];
   "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent" -> "symbol:src/netr/db.py#function:recover_running_jobs" [label="calls"];
@@ -599,6 +619,7 @@ digraph genesis {
   "file:src/netr/db.py" -> "symbol:src/netr/db.py#function:init_schema" [label="defines"];
   "file:src/netr/db.py" -> "symbol:src/netr/db.py#function:record_response" [label="defines"];
   "file:src/netr/db.py" -> "symbol:src/netr/db.py#function:recover_running_jobs" [label="defines"];
+  "file:src/netr/db.py" -> "symbol:src/netr/db.py#function:requeue_failed_jobs" [label="defines"];
   "file:src/netr/db.py" -> "symbol:src/netr/db.py#function:save_discovery" [label="defines"];
   "file:src/netr/db.py" -> "symbol:src/netr/db.py#function:status_counts" [label="defines"];
   "file:src/netr/db.py" -> "symbol:src/netr/db.py#function:utc_now" [label="defines"];
@@ -703,6 +724,9 @@ digraph genesis {
   "file:tests/test_crawler_resume.py" -> "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.setUp" [label="defines"];
   "file:tests/test_crawler_resume.py" -> "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.tearDown" [label="defines"];
   "file:tests/test_crawler_resume.py" -> "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_client_spaces_requests" [label="defines"];
+  "file:tests/test_crawler_resume.py" -> "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_failed_job_can_be_requeued_and_completed" [label="defines"];
+  "file:tests/test_crawler_resume.py" -> "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds" [label="defines"];
+  "file:tests/test_crawler_resume.py" -> "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_incomplete_search_response_retries_with_bounds.incomplete" [label="defines"];
   "file:tests/test_crawler_resume.py" -> "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent" [label="defines"];
   "file:tests/test_crawler_resume.py" -> "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_pagination_restart_and_raw_evidence_are_idempotent.transport" [label="defines"];
   "file:tests/test_crawler_resume.py" -> "symbol:tests/test_crawler_resume.py#function:CrawlerResumeTests.test_rate_limit_and_transient_errors_retry_with_bounds" [label="defines"];
